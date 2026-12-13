@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "title": "İlk Adımlar",
+  "difficulty": 1,
+  "rows": 4,
+  "columns": 6,
+  "words": [
+    { "id": "w01", "clue": "Güneş",      "answer": "SUN",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 1 }, "startPosition": { "row": 1, "column": 1 } },
+    { "id": "w02", "clue": "Gün",        "answer": "DAY",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 3 }, "startPosition": { "row": 1, "column": 3 } },
+    { "id": "w03", "clue": "Buz",        "answer": "ICE",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 4 }, "startPosition": { "row": 1, "column": 4 } },
+    { "id": "w04", "clue": "Otobüs",     "answer": "BUS",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 5 }, "startPosition": { "row": 1, "column": 5 } },
+    { "id": "w05", "clue": "Üzgün",      "answer": "SAD",  "direction": "RIGHT", "cluePosition": { "row": 1, "column": 0 }, "startPosition": { "row": 1, "column": 1 } },
+    { "id": "w06", "clue": "Ton balığı", "answer": "TUNA", "direction": "RIGHT", "cluePosition": { "row": 1, "column": 0 }, "startPosition": { "row": 2, "column": 0 } },
+    { "id": "w07", "clue": "Evet",       "answer": "YES",  "direction": "RIGHT", "cluePosition": { "row": 3, "column": 2 }, "startPosition": { "row": 3, "column": 3 } }
+  ]
+}

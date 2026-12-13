@@ -1,1 +1,3 @@
-# Project-specific R8 rules. kotlinx.serialization rules will be added in Phase 1.
+# kotlinx.serialization ships its own R8 rules in the library; level DTOs live in data.model.
+-keep,includedescriptorclasses class com.wordala.app.data.model.**$$serializer { *; }
+-keepclassmembers class com.wordala.app.data.model.** { *** Companion; }
