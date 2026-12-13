@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WordAla</string>
+    <string name="splash_art_description">WordAla açılış görseli</string>
+    <string name="splash_loading_description">Yükleniyor</string>
+</resources>
