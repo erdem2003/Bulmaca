@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_art_description">Wordala açılış görseli</string>
+    <string name="splash_loading_description">Yükleniyor</string>
+    <string name="nav_map">HARİTA</string>
+    <string name="nav_events">ETKİNLİK</string>
+    <string name="nav_shop">MAĞAZA</string>
+</resources>
