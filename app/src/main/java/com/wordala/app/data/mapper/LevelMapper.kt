@@ -18,27 +18,31 @@ class LevelFormatException(message: String) : IllegalArgumentException(message)
  * [ClueType]. Rule checks (bounds, arrows, intersections) belong to LevelValidator.
  */
 object LevelMapper {
-    const val SUPPORTED_SCHEMA_VERSION = 1
+    const val SUPPORTED_SCHEMA_VERSION = 2
 
-    fun toDomain(dto: LevelDto): Puzzle {
+    /** Languages every clue must be written in; the first one is the fallback. */
+    val CLUE_LANGUAGES = listOf("en", "tr", "es", "pt", "fr", "de", "it")
+
+    /** @param language ISO 639-1 code of the app language, e.g. `tr`; unsupported ones get English clues. */
+    fun toDomain(dto: LevelDto, language: String): Puzzle {
         if (dto.schemaVersion != SUPPORTED_SCHEMA_VERSION) {
             throw LevelFormatException("Unsupported schemaVersion ${dto.schemaVersion} in level ${dto.id}")
         }
         return Puzzle(
             id = dto.id,
-            title = dto.title,
             difficulty = dto.difficulty,
             rows = dto.rows,
             columns = dto.columns,
-            words = dto.words.map { it.toDomain(dto.id) },
+            words = dto.words.map { it.toDomain(dto.id, language) },
         )
     }
 
     fun normalizeAnswer(raw: String): String = raw.trim().uppercase()
 
-    private fun WordDto.toDomain(levelId: Int) = PuzzleWord(
+    private fun WordDto.toDomain(levelId: Int, language: String) = PuzzleWord(
         id = id,
-        clue = clue,
+        clue = clues[language] ?: clues[CLUE_LANGUAGES.first()]
+            ?: throw LevelFormatException("Level $levelId, word $id: no clue for \"$language\" or English"),
         clueType = clueType?.let { parseEnum<ClueType>(it, "clueType", levelId) } ?: ClueType.DEFAULT,
         answer = normalizeAnswer(answer),
         direction = parseEnum<Direction>(direction, "direction", levelId),

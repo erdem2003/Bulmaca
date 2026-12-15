@@ -14,7 +14,7 @@ class PuzzleWordTest {
     ) = PuzzleWord(
         id = "w",
         clue = "x",
-        clueType = ClueType.TR_MEANING,
+        clueType = ClueType.TRANSLATION,
         answer = answer,
         direction = direction,
         cluePosition = clue,

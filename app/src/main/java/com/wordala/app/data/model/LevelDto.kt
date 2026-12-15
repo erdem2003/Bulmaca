@@ -7,7 +7,6 @@ import kotlinx.serialization.Serializable
 data class LevelDto(
     val schemaVersion: Int,
     val id: Int,
-    val title: String,
     val difficulty: Int,
     val rows: Int,
     val columns: Int,
@@ -17,7 +16,8 @@ data class LevelDto(
 @Serializable
 data class WordDto(
     val id: String,
-    val clue: String,
+    /** Clue text per language code (`en`, `tr`, ...); `en` is the fallback. */
+    val clues: Map<String, String>,
     val clueType: String? = null,
     val answer: String,
     val direction: String,

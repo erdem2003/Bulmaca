@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 6,
+  "difficulty": 2,
+  "rows": 7,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Learns quickly", "tr": "Zeki", "es": "Listo, inteligente", "pt": "Esperto", "fr": "Malin", "de": "Schlau", "it": "Furbo"}, "answer": "CLEVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "A king lives in it", "tr": "Kale (yapı)", "es": "Castillo", "pt": "Castelo", "fr": "Château", "de": "Burg", "it": "Castello"}, "answer": "CASTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "A lot of people together", "tr": "Kalabalık", "es": "Multitud", "pt": "Multidão", "fr": "Foule", "de": "Menschenmenge", "it": "Folla"}, "answer": "CROWD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "You sit on it", "tr": "Sandalye", "es": "Silla", "pt": "Cadeira", "fr": "Chaise", "de": "Stuhl", "it": "Sedia"}, "answer": "CHAIR", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "7 + 1", "tr": "7 + 1", "es": "7 + 1", "pt": "7 + 1", "fr": "7 + 1", "de": "7 + 1", "it": "7 + 1"}, "answer": "EIGHT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w06", "clues": {"en": "Food from animals", "tr": "Et", "es": "Carne", "pt": "Carne", "fr": "Viande", "de": "Fleisch", "it": "Carne"}, "answer": "MEAT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "You wear it on your foot", "tr": "Ayakkabı", "es": "Zapato", "pt": "Sapato", "fr": "Chaussure", "de": "Schuh", "it": "Scarpa"}, "answer": "SHOE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 2}, "startPosition": {"row": 2, "column": 3}},
+    {"id": "w08", "clues": {"en": "6 + 1", "tr": "6 + 1", "es": "6 + 1", "pt": "6 + 1", "fr": "6 + 1", "de": "6 + 1", "it": "6 + 1"}, "answer": "SEVEN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w09", "clues": {"en": "Say it again", "tr": "Tekrar etmek", "es": "Decir otra vez", "pt": "Dizer outra vez", "fr": "Redire", "de": "Wiederholen", "it": "Dire di nuovo"}, "answer": "REPEAT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}}
+  ]
+}

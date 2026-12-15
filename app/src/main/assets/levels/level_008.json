@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 8,
+  "difficulty": 2,
+  "rows": 7,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "20 + 10", "tr": "20 + 10", "es": "20 + 10", "pt": "20 + 10", "fr": "20 + 10", "de": "20 + 10", "it": "20 + 10"}, "answer": "THIRTY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "It follows you in the sun", "tr": "Gölge", "es": "Sombra", "pt": "Sombra", "fr": "Ombre", "de": "Schatten", "it": "Ombra"}, "answer": "SHADOW", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "People live in it", "tr": "Ev (bina)", "es": "Casa", "pt": "Casa", "fr": "Maison", "de": "Haus", "it": "Casa"}, "answer": "HOUSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Hot place full of sand", "tr": "Çöl", "es": "Mucha arena y poca agua", "pt": "Muita areia, pouca água", "fr": "Beaucoup de sable", "de": "Wüste", "it": "Tanta sabbia, poca acqua"}, "answer": "DESERT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w05", "clues": {"en": "It goes through a needle", "tr": "İplik", "es": "Hilo", "pt": "Linha de costura", "fr": "Fil", "de": "Faden", "it": "Filo"}, "answer": "THREAD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w06", "clues": {"en": "Clothes for a girl", "tr": "Elbise", "es": "Vestido", "pt": "Vestido", "fr": "Robe", "de": "Kleid", "it": "Vestito"}, "answer": "DRESS", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Big furry forest animal", "tr": "Ayı", "es": "Oso", "pt": "Urso", "fr": "Ours", "de": "Großes Tier, liebt Honig", "it": "Orso"}, "answer": "BEAR", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w08", "clues": {"en": "The coldest season", "tr": "Kış", "es": "Invierno", "pt": "Inverno", "fr": "Hiver", "de": "Kalte Jahreszeit", "it": "Inverno"}, "answer": "WINTER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Cars drive on it", "tr": "Yol", "es": "Carretera", "pt": "Estrada", "fr": "Route", "de": "Straße", "it": "Strada"}, "answer": "ROAD", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}}
+  ]
+}

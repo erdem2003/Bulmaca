@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 5,
+  "difficulty": 1,
+  "rows": 6,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "It is white and cold", "tr": "Kar", "es": "Nieve", "pt": "Neve", "fr": "Neige", "de": "Schnee", "it": "Neve"}, "answer": "SNOW", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "She helps the doctor", "tr": "Hemşire", "es": "Enfermera", "pt": "Enfermeira", "fr": "Infirmière", "de": "Krankenschwester", "it": "Infermiera"}, "answer": "NURSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Use a pen", "tr": "Yazmak", "es": "Escribir", "pt": "Escrever", "fr": "Écrire", "de": "Schreiben", "it": "Scrivere"}, "answer": "WRITE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Red or green fruit", "tr": "Elma", "es": "Manzana", "pt": "Maçã", "fr": "Pomme", "de": "Apfel", "it": "Mela"}, "answer": "APPLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "You pay with it", "tr": "Para", "es": "Dinero", "pt": "Dinheiro", "fr": "Argent", "de": "Geld", "it": "Soldi"}, "answer": "MONEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w06", "clues": {"en": "It runs on rails", "tr": "Tren", "es": "Va por las vías", "pt": "Trem", "fr": "Il roule sur des rails", "de": "Zug", "it": "Treno"}, "answer": "TRAIN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Tall plant", "tr": "Ağaç", "es": "Árbol", "pt": "Árvore", "fr": "Arbre", "de": "Baum", "it": "Albero"}, "answer": "TREE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w08", "clues": {"en": "The opposite of a friend", "tr": "Düşman", "es": "Enemigo", "pt": "Inimigo", "fr": "Ennemi", "de": "Feind", "it": "Nemico"}, "answer": "ENEMY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}}
+  ]
+}

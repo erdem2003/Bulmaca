@@ -1,9 +1,8 @@
 package com.wordala.app.domain.model
 
-/** A level as defined in JSON, after mapping to the domain. Not yet validated. */
+/** A level as defined in JSON, after mapping to the domain. Clues are in one language. Not yet validated. */
 data class Puzzle(
     val id: Int,
-    val title: String,
     val difficulty: Int,
     val rows: Int,
     val columns: Int,

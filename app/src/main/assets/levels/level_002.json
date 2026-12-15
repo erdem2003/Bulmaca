@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "id": 2,
+  "difficulty": 1,
+  "rows": 6,
+  "columns": 6,
+  "words": [
+    {"id": "w01", "clues": {"en": "You read it", "tr": "Kitap", "es": "Libro", "pt": "Livro", "fr": "Livre", "de": "Buch", "it": "Libro"}, "answer": "BOOK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Water from clouds", "tr": "Yağmur", "es": "Lluvia", "pt": "Chuva", "fr": "Pluie", "de": "Regen", "it": "Pioggia"}, "answer": "RAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "It shows the time", "tr": "Duvar saati", "es": "Reloj de pared", "pt": "Relógio de parede", "fr": "Horloge", "de": "Wanduhr", "it": "Orologio"}, "answer": "CLOCK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w04", "clues": {"en": "It cuts food", "tr": "Bıçak", "es": "Cuchillo", "pt": "Faca", "fr": "Couteau", "de": "Messer", "it": "Coltello"}, "answer": "KNIFE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "Color of the night", "tr": "Siyah", "es": "Negro", "pt": "Preto", "fr": "Noir", "de": "Schwarz", "it": "Nero"}, "answer": "BLACK", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Night light in the sky", "tr": "Ay (gökyüzü)", "es": "Luna", "pt": "Lua", "fr": "Lune", "de": "Mond", "it": "Luna"}, "answer": "MOON", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Water with land around", "tr": "Göl", "es": "Lago", "pt": "Lago", "fr": "Lac", "de": "Binnengewässer", "it": "Lago"}, "answer": "LAKE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}}
+  ]
+}

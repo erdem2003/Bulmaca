@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "id": 1,
+  "difficulty": 1,
+  "rows": 4,
+  "columns": 6,
+  "words": [
+    { "id": "w01", "clues": { "en": "It shines in the day", "tr": "Güneş" },          "answer": "SUN",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 1 }, "startPosition": { "row": 1, "column": 1 } },
+    { "id": "w02", "clues": { "en": "It has 24 hours", "tr": "Gün" },                 "answer": "DAY",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 3 }, "startPosition": { "row": 1, "column": 3 } },
+    { "id": "w03", "clues": { "en": "Frozen water", "tr": "Buz" },                    "answer": "ICE",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 4 }, "startPosition": { "row": 1, "column": 4 } },
+    { "id": "w04", "clues": { "en": "It carries many people", "tr": "Otobüs" },       "answer": "BUS",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 5 }, "startPosition": { "row": 1, "column": 5 } },
+    { "id": "w05", "clues": { "en": "Not happy", "tr": "Üzgün" },                     "answer": "SAD",  "direction": "RIGHT", "cluePosition": { "row": 1, "column": 0 }, "startPosition": { "row": 1, "column": 1 } },
+    { "id": "w06", "clues": { "en": "Big sea fish", "tr": "Ton balığı" },             "answer": "TUNA", "direction": "RIGHT", "cluePosition": { "row": 1, "column": 0 }, "startPosition": { "row": 2, "column": 0 } },
+    { "id": "w07", "clues": { "en": "Not no", "tr": "Evet" },                         "answer": "YES",  "direction": "RIGHT", "cluePosition": { "row": 3, "column": 2 }, "startPosition": { "row": 3, "column": 3 } }
+  ]
+}

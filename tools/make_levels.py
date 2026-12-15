@@ -1,0 +1,230 @@
+"""Builds level JSON files from tools/words.psv. Desktop tool, not part of the app.
+
+    python tools/make_levels.py            # writes app/src/main/assets/levels/level_001..010.json
+    python tools/make_levels.py --report   # only prints the difficulty of the existing files
+
+Each row of PLAN fixes the grid size, the number of words and how many come from each CEFR level.
+The generator tries many random layouts per level and keeps the one with the most crossings and
+the fewest empty cells. The same seed always gives the same files.
+"""
+import argparse, json, math, random, sys
+from multiprocessing import Pool
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LEVELS = ROOT / 'app/src/main/assets/levels'
+LANGS = 'en tr es pt fr de it'.split()
+WEIGHT = {'A1': 1.0, 'A2': 2.0, 'B1': 3.2}
+TRIES = 6000  # layouts per level
+SEED = 20261215
+
+# level: rows, columns, {CEFR: words}, longest answer, difficulty label 1-5
+PLAN = {
+    1:  (5, 6, {'A1': 6}, 4, 1),
+    2:  (6, 6, {'A1': 4, 'A2': 3}, 5, 1),
+    3:  (6, 6, {'A1': 2, 'A2': 4, 'B1': 1}, 5, 1),
+    4:  (6, 7, {'A1': 1, 'A2': 5, 'B1': 2}, 6, 2),
+    5:  (6, 7, {'A1': 3, 'A2': 4, 'B1': 1}, 5, 1),    # breather
+    6:  (7, 7, {'A1': 1, 'A2': 4, 'B1': 4}, 6, 2),
+    7:  (8, 7, {'A2': 5, 'B1': 5}, 6, 2),
+    8:  (7, 7, {'A1': 1, 'A2': 5, 'B1': 3}, 6, 2),    # breather before the finale
+    9:  (8, 8, {'A2': 4, 'B1': 7}, 7, 3),
+    10: (9, 8, {'A2': 4, 'B1': 9}, 8, 3),             # end of the world
+}
+
+
+def load_bank():
+    bank = {}
+    for line in (ROOT / 'tools/words.psv').read_text(encoding='utf-8').splitlines():
+        if line and not line.startswith('#'):
+            answer, cefr, *clues = line.split('|')
+            bank[answer] = (cefr, dict(zip(LANGS, clues)))
+    return bank
+
+
+STEP = {'RIGHT': (0, 1), 'DOWN': (1, 0)}
+
+
+class Board:
+    def __init__(self, rows, cols):
+        self.rows, self.cols = rows, cols
+        self.letter, self.used, self.clue, self.words = {}, {}, {}, []
+
+    def inside(self, r, c):
+        return 0 <= r < self.rows and 0 <= c < self.cols
+
+    def check(self, word, d, r, c):
+        """Returns (crossings, stray contacts) or None when the word does not fit."""
+        dr, dc = STEP[d]
+        n = len(word)
+        if not self.inside(r, c) or not self.inside(r + dr * (n - 1), c + dc * (n - 1)):
+            return None
+        # A word must not run on into another one.
+        if (r - dr, c - dc) in self.letter or (r + dr * n, c + dc * n) in self.letter:
+            return None
+        cross = stray = 0
+        for i, ch in enumerate(word):
+            p = (r + dr * i, c + dc * i)
+            if p in self.clue:
+                return None
+            if p in self.letter:
+                if self.letter[p] != ch or d in self.used[p]:
+                    return None
+                cross += 1
+            else:
+                stray += ((p[0] + dc, p[1] + dr) in self.letter) + ((p[0] - dc, p[1] - dr) in self.letter)
+        return cross, stray
+
+    def clue_cells(self, word, d, r, c):
+        dr, dc = STEP[d]
+        own = {(r + dr * i, c + dc * i) for i in range(len(word))}
+        for p in ((r, c - 1), (r - 1, c)):
+            sharing = self.clue.get(p, ())  # start cells of the clues already there
+            if (self.inside(*p) and p not in self.letter and p not in own
+                    and len(sharing) < 2 and (r, c) not in sharing):
+                yield p
+
+    def place(self, word, d, r, c, p):
+        dr, dc = STEP[d]
+        for i, ch in enumerate(word):
+            q = (r + dr * i, c + dc * i)
+            self.letter[q] = ch
+            self.used.setdefault(q, set()).add(d)
+        self.clue.setdefault(p, []).append((r, c))
+        self.words.append((word, d, r, c, p))
+
+
+def build(args):
+    """One random layout. Returns (score, words) or None."""
+    seed, rows, cols, quota, longest, pool = args
+    rng = random.Random(seed)
+    quota = dict(quota)
+    total = sum(quota.values())
+    board = Board(rows, cols)
+    pool = [(w, l) for w, l in pool if len(w) <= longest and quota.get(l)]
+    rng.shuffle(pool)
+    while len(board.words) < total:
+        best, best_score = None, -1e9
+        letters = set(board.letter.values())
+        tried = 0
+        for word, level in pool:
+            if not quota[level] or (board.words and not letters & set(word)):
+                continue
+            if any(word == w[0] for w in board.words):
+                continue
+            spots = []
+            if not board.words:
+                d = rng.choice(('RIGHT', 'DOWN'))
+                spots = [(d, rng.randrange(2), rng.randrange(2))]
+            else:
+                for (r, c), ch in board.letter.items():
+                    if len(board.used[(r, c)]) == 2:
+                        continue
+                    d = 'DOWN' if 'RIGHT' in board.used[(r, c)] else 'RIGHT'
+                    dr, dc = STEP[d]
+                    spots += [(d, r - dr * i, c - dc * i) for i, x in enumerate(word) if x == ch]
+            for d, r, c in spots:
+                fit = board.check(word, d, r, c)
+                if not fit:
+                    continue
+                for p in board.clue_cells(word, d, r, c):
+                    cross, stray = fit
+                    score = cross * 3 - stray * 1.3 + (p in board.clue) * 1.4 + len(word) * .25 + rng.random() * 2.5
+                    if score > best_score:
+                        best, best_score = (word, d, r, c, p, level), score
+            tried += 1
+            if tried >= 45 and best:
+                break
+        if not best:
+            return None
+        board.place(*best[:5])
+        quota[best[5]] -= 1
+    crossings = sum(len(u) == 2 for u in board.used.values())
+    size = rows * cols
+    empty = size - len(board.letter) - len(board.clue)
+    if any(all((r, c) not in board.letter and (r, c) not in board.clue for c in range(cols)) for r in (0, rows - 1)):
+        return None
+    if any(all((r, c) not in board.letter and (r, c) not in board.clue for r in range(rows)) for c in (0, cols - 1)):
+        return None
+    alone = sum(1 for w, d, r, c, _ in board.words
+                if sum(len(board.used[(r + STEP[d][0] * i, c + STEP[d][1] * i)]) == 2 for i in range(len(w))) < 2)
+    return crossings * 2 - empty * 1.6 - alone * 1.2, board.words
+
+
+def to_json(level, rows, cols, label, words, bank):
+    words = sorted(words, key=lambda w: (w[4], w[2]))
+    return {
+        'schemaVersion': 2, 'id': level, 'difficulty': label, 'rows': rows, 'columns': cols,
+        'words': [{
+            'id': f'w{i:02}', 'clues': bank[w][1], 'answer': w, 'direction': d,
+            'cluePosition': {'row': p[0], 'column': p[1]}, 'startPosition': {'row': r, 'column': c},
+        } for i, (w, d, r, c, p) in enumerate(words, 1)],
+    }
+
+
+def dump(data):
+    head = {k: v for k, v in data.items() if k != 'words'}
+    lines = ',\n'.join('    ' + json.dumps(w, ensure_ascii=False) for w in data['words'])
+    return json.dumps(head, ensure_ascii=False, indent=2)[:-2] + ',\n  "words": [\n' + lines + '\n  ]\n}\n'
+
+
+def stats(data, bank):
+    """Difficulty score: harder and longer words, more of them, and less help from crossings."""
+    cells, clue = {}, set()
+    for w in data['words']:
+        r, c = w['startPosition'].values()
+        dr, dc = STEP[w['direction']]
+        for i, ch in enumerate(w['answer']):
+            cells.setdefault((r + dr * i, c + dc * i), []).append(ch)
+        clue.add(tuple(w['cluePosition'].values()))
+    n = len(data['words'])
+    cross = sum(len(v) == 2 for v in cells.values()) / len(cells)
+    size = data['rows'] * data['columns']
+    word = sum(WEIGHT[bank[w['answer']][0]] * (1 + .08 * (len(w['answer']) - 3)) for w in data['words']) / n
+    score = word * math.sqrt(n) * (1.35 - cross)
+    mix = {l: sum(bank[w['answer']][0] == l for w in data['words']) for l in WEIGHT}
+    return score, n, cross, (size - len(cells) - len(clue)) / size, mix
+
+
+def draw(data):
+    grid = [['.'] * data['columns'] for _ in range(data['rows'])]
+    for w in data['words']:
+        r, c = w['startPosition'].values()
+        dr, dc = STEP[w['direction']]
+        for i, ch in enumerate(w['answer']):
+            grid[r + dr * i][c + dc * i] = ch
+        r, c = w['cluePosition'].values()
+        grid[r][c] = '#'
+    return '\n'.join('    ' + ' '.join(row) for row in grid)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--report', action='store_true')
+    report_only = parser.parse_args().report
+    bank = load_bank()
+    if not report_only:
+        LEVELS.mkdir(parents=True, exist_ok=True)
+        used = set()
+        with Pool() as workers:
+            # Hardest first, so that they get first pick of the longer words.
+            for level in sorted(PLAN, reverse=True):
+                rows, cols, quota, longest, label = PLAN[level]
+                pool = [(w, l) for w, (l, _) in bank.items() if w not in used]
+                jobs = ((SEED + level * 100_000 + i, rows, cols, quota, longest, pool) for i in range(TRIES))
+                found = [x for x in workers.imap(build, jobs, chunksize=40) if x]
+                if not found:
+                    sys.exit(f'No layout for level {level}')
+                words = max(found, key=lambda x: x[0])[1]
+                used |= {w[0] for w in words}
+                text = dump(to_json(level, rows, cols, label, words, bank))
+                (LEVELS / f'level_{level:03}.json').write_text(text, encoding='utf-8', newline='\n')
+    for path in sorted(LEVELS.glob('level_*.json')):
+        data = json.loads(path.read_text(encoding='utf-8'))
+        score, n, cross, empty, mix = stats(data, bank)
+        print(f"level {data['id']:3}  score {score:5.2f}  words {n:2}  crossing {cross:4.0%}  empty {empty:4.0%}  {mix}")
+        print(draw(data))
+
+
+if __name__ == '__main__':
+    main()

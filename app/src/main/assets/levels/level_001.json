@@ -1,17 +1,15 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": 1,
-  "title": "İlk Adımlar",
   "difficulty": 1,
-  "rows": 4,
+  "rows": 5,
   "columns": 6,
   "words": [
-    { "id": "w01", "clue": "Güneş",      "answer": "SUN",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 1 }, "startPosition": { "row": 1, "column": 1 } },
-    { "id": "w02", "clue": "Gün",        "answer": "DAY",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 3 }, "startPosition": { "row": 1, "column": 3 } },
-    { "id": "w03", "clue": "Buz",        "answer": "ICE",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 4 }, "startPosition": { "row": 1, "column": 4 } },
-    { "id": "w04", "clue": "Otobüs",     "answer": "BUS",  "direction": "DOWN",  "cluePosition": { "row": 0, "column": 5 }, "startPosition": { "row": 1, "column": 5 } },
-    { "id": "w05", "clue": "Üzgün",      "answer": "SAD",  "direction": "RIGHT", "cluePosition": { "row": 1, "column": 0 }, "startPosition": { "row": 1, "column": 1 } },
-    { "id": "w06", "clue": "Ton balığı", "answer": "TUNA", "direction": "RIGHT", "cluePosition": { "row": 1, "column": 0 }, "startPosition": { "row": 2, "column": 0 } },
-    { "id": "w07", "clue": "Evet",       "answer": "YES",  "direction": "RIGHT", "cluePosition": { "row": 3, "column": 2 }, "startPosition": { "row": 3, "column": 3 } }
+    {"id": "w01", "clues": {"en": "It lives in water", "tr": "Balık", "es": "Pez", "pt": "Peixe", "fr": "Poisson", "de": "Fisch", "it": "Pesce"}, "answer": "FISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You open it to go in", "tr": "Kapı", "es": "Puerta", "pt": "Porta", "fr": "Porte", "de": "Tür", "it": "Porta"}, "answer": "DOOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Not a girl", "tr": "Erkek çocuk", "es": "Niño", "pt": "Menino", "fr": "Garçon", "de": "Junge", "it": "Bambino"}, "answer": "BOY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "It travels on water", "tr": "Tekne", "es": "Barco", "pt": "Barco", "fr": "Bateau", "de": "Boot", "it": "Barca"}, "answer": "BOAT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w05", "clues": {"en": "It shines at night", "tr": "Yıldız", "es": "Estrella", "pt": "Estrela", "fr": "Étoile", "de": "Stern", "it": "Stella"}, "answer": "STAR", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "You wear it on your head", "tr": "Şapka", "es": "Sombrero", "pt": "Chapéu", "fr": "Chapeau", "de": "Hut", "it": "Cappello"}, "answer": "HAT", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}}
   ]
 }

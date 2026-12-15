@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 9,
+  "difficulty": 3,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "You see yourself in it", "tr": "Ayna", "es": "Espejo", "pt": "Espelho", "fr": "Miroir", "de": "Spiegel", "it": "Specchio"}, "answer": "MIRROR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "A girl in your family", "tr": "Kız kardeş", "es": "Hermana", "pt": "Irmã", "fr": "Sœur", "de": "Schwester", "it": "Sorella"}, "answer": "SISTER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Loud noise in a storm", "tr": "Gök gürültüsü", "es": "Trueno", "pt": "Trovão", "fr": "Tonnerre", "de": "Donner", "it": "Tuono"}, "answer": "THUNDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w04", "clues": {"en": "Green plant on the ground", "tr": "Çimen", "es": "Hierba", "pt": "Grama", "fr": "Herbe", "de": "Rasen", "it": "Erba"}, "answer": "GRASS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "The planet we live on", "tr": "Dünya (gezegen)", "es": "Planeta Tierra", "pt": "Planeta Terra", "fr": "Planète Terre", "de": "Unser Planet", "it": "Pianeta Terra"}, "answer": "EARTH", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w06", "clues": {"en": "Says please and thank you", "tr": "Kibar", "es": "Educado", "pt": "Educado", "fr": "Poli", "de": "Höflich", "it": "Educato"}, "answer": "POLITE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w07", "clues": {"en": "Pleased with your success", "tr": "Gururlu", "es": "Orgulloso", "pt": "Orgulhoso", "fr": "Fier", "de": "Stolz", "it": "Orgoglioso"}, "answer": "PROUD", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w08", "clues": {"en": "You eat soup with it", "tr": "Kaşık", "es": "Cuchara", "pt": "Colher", "fr": "Cuillère", "de": "Löffel", "it": "Cucchiaio"}, "answer": "SPOON", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w09", "clues": {"en": "Buying and selling", "tr": "Ticaret", "es": "Comercio", "pt": "Comércio", "fr": "Commerce", "de": "Handel", "it": "Commercio"}, "answer": "TRADE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w10", "clues": {"en": "Make better", "tr": "Geliştirmek", "es": "Mejorar", "pt": "Melhorar", "fr": "Améliorer", "de": "Verbessern", "it": "Migliorare"}, "answer": "IMPROVE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w11", "clues": {"en": "It beats in your chest", "tr": "Kalp", "es": "Corazón", "pt": "Coração", "fr": "Cœur", "de": "Herz", "it": "Cuore"}, "answer": "HEART", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}}
+  ]
+}

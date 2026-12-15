@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 7,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Sport is good for it", "tr": "Sağlık", "es": "Salud", "pt": "Saúde", "fr": "Santé", "de": "Gesundheit", "it": "Salute"}, "answer": "HEALTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Given for good work", "tr": "Ödül", "es": "Recompensa", "pt": "Recompensa", "fr": "Récompense", "de": "Belohnung", "it": "Ricompensa"}, "answer": "REWARD", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "You climb up on it", "tr": "El merdiveni", "es": "Escalera de mano", "pt": "Escada de mão", "fr": "Échelle", "de": "Leiter", "it": "Scala a pioli"}, "answer": "LADDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Help in words", "tr": "Öğüt", "es": "Consejo", "pt": "Conselho", "fr": "Conseil", "de": "Ratschlag", "it": "Consiglio"}, "answer": "ADVICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Small white grains", "tr": "Pirinç", "es": "Arroz", "pt": "Arroz", "fr": "Riz", "de": "Reis", "it": "Riso"}, "answer": "RICE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Strong wind and rain", "tr": "Fırtına", "es": "Tormenta", "pt": "Tempestade", "fr": "Tempête", "de": "Sturm", "it": "Tempesta"}, "answer": "STORM", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "You post it", "tr": "Mektup", "es": "Carta", "pt": "Carta", "fr": "Courrier", "de": "Brief", "it": "Lettera"}, "answer": "LETTER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w08", "clues": {"en": "You can ride it", "tr": "At (hayvan)", "es": "Caballo", "pt": "Cavalo", "fr": "Cheval", "de": "Pferd", "it": "Cavallo"}, "answer": "HORSE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Animals and fields", "tr": "Çiftlik", "es": "Granja", "pt": "Fazenda", "fr": "Ferme", "de": "Bauernhof", "it": "Fattoria"}, "answer": "FARM", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w10", "clues": {"en": "The hottest season", "tr": "Yaz mevsimi", "es": "Verano", "pt": "Verão", "fr": "Été", "de": "Heiße Jahreszeit", "it": "Estate"}, "answer": "SUMMER", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}
