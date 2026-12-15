@@ -16,7 +16,7 @@ import com.wordala.app.presentation.splash.SplashScreen
 
 /**
  * Entry point. Flow: system splash, in-app [SplashScreen] with loading bar, then home.
- * Home shows the bottom navigation bar; tab contents are empty until their designs are approved.
+ * Home shows the level map; the events and shop tabs are empty until their designs are approved.
  */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
