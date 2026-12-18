@@ -22,10 +22,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -43,6 +43,9 @@ import androidx.compose.ui.unit.sp
 import com.wordala.app.R
 import com.wordala.app.domain.model.LevelState
 import com.wordala.app.domain.model.MapProgress
+import com.wordala.app.WordAlaApp
+import com.wordala.app.domain.model.SavedGame
+import com.wordala.app.domain.repository.ProgressRepository
 import com.wordala.app.presentation.game.GameScreen
 import com.wordala.app.presentation.map.LevelMap
 import com.wordala.app.presentation.map.LevelSheet
@@ -50,6 +53,8 @@ import com.wordala.app.presentation.map.MapWorld
 import com.wordala.app.presentation.map.WorldOpening
 import com.wordala.app.presentation.map.WorldOpeningConfig
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import androidx.compose.ui.platform.LocalContext
 
 /** Background of the tabs whose design is not approved yet (events, shop). */
 private val EmptyTabBackground = Color(0xFF5133AF)
@@ -57,29 +62,39 @@ private val MessageBackground = Color(0xEB1E0F46)
 private val StatusBarShade = Color(0xB3140A32)
 private const val MESSAGE_MS = 1_800L
 
-/** Starting hint balance (docs/MONETIZATION.md §4); earning more comes with the ads. */
-private const val INITIAL_HINTS = 3
-
-private val ProgressSaver = Saver<MapProgress, IntArray>(
-    save = { it.stars.toIntArray() },
-    restore = { MapProgress(it.toList()) },
-)
 
 /**
  * Home: the level map with the top bar, and the bottom navigation bar.
  *
- * Progress and hints live in memory only until the save layer exists. "Play" opens the puzzle
- * screen; solving the current level unlocks the next one.
+ * Progress, hints and an unfinished level are kept on the device ([ProgressRepository]) and
+ * read once when home opens. "Play" opens the puzzle screen; solving the current level unlocks
+ * the next one.
  */
 @Composable
 fun HomeScreen(modifier: Modifier = Modifier) {
+    val repository = (LocalContext.current.applicationContext as WordAlaApp).container.progress
+    val saved by produceState<SavedGame?>(null) { value = repository.game.first() }
+    val game = saved
+    if (game == null) {
+        Box(modifier.fillMaxSize().background(EmptyTabBackground))
+        return
+    }
+    HomeContent(game, repository, modifier)
+}
+
+@Composable
+private fun HomeContent(saved: SavedGame, repository: ProgressRepository, modifier: Modifier) {
     var tab by rememberSaveable { mutableStateOf(HomeTab.MAP) }
-    var progress by rememberSaveable(stateSaver = ProgressSaver) { mutableStateOf(MapProgress()) }
+    var progress by remember { mutableStateOf(saved.progress) }
     // What the map shows; lags behind progress while the clouds close over a world change.
-    var shown by rememberSaveable(stateSaver = ProgressSaver) { mutableStateOf(progress) }
+    var shown by remember { mutableStateOf(progress) }
     var openLevel by rememberSaveable { mutableIntStateOf(0) }
     var playing by rememberSaveable { mutableIntStateOf(0) }
-    var hints by rememberSaveable { mutableIntStateOf(INITIAL_HINTS) }
+    var hints by remember { mutableIntStateOf(saved.hints) }
+    var board by remember { mutableStateOf(saved.board) }
+    LaunchedEffect(progress) { repository.saveProgress(progress) }
+    LaunchedEffect(hints) { repository.saveHints(hints) }
+    LaunchedEffect(board) { repository.saveBoard(board) }
     var message by remember { mutableStateOf<String?>(null) }
     val clouds = remember { Animatable(0f) }
     val listState = rememberLazyListState()
@@ -106,9 +121,12 @@ fun HomeScreen(modifier: Modifier = Modifier) {
         GameScreen(
             level = playing,
             hints = hints,
+            savedBoard = board?.takeIf { it.levelId == playing },
+            onBoardChanged = { board = it },
             onHintUsed = { hints = (hints - 1).coerceAtLeast(0) },
             onSolved = { stars ->
-                if (playing == progress.currentLevel) progress = progress.completeCurrent(stars)
+                progress = progress.record(playing, stars)
+                board = null
                 playing = 0
             },
             onExit = { playing = 0 },

@@ -47,4 +47,13 @@ class MapProgressTest {
         assertThrows(IllegalArgumentException::class.java) { MapProgress(listOf(0)) }
         assertThrows(IllegalArgumentException::class.java) { MapProgress(listOf(4)) }
     }
+
+    @Test
+    fun `record unlocks the current level and keeps the best result of a replay`() {
+        val p = MapProgress().record(1, 2)
+        assertEquals(LevelState.CURRENT, p.stateOf(2))
+        assertEquals(3, p.record(1, 3).starsOf(1))
+        assertEquals(2, p.record(1, 1).starsOf(1))
+        assertEquals(p, p.record(5, 3))
+    }
 }

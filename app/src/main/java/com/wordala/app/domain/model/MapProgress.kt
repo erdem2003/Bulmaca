@@ -37,6 +37,16 @@ data class MapProgress(val stars: List<Int> = emptyList()) {
     /** Records the result of the current level and unlocks the next one. */
     fun completeCurrent(earned: Int): MapProgress = if (isFinished) this else copy(stars = stars + earned)
 
+    /**
+     * Records a solved level: the current one unlocks the next, a replayed one keeps its best
+     * result. Locked levels cannot be solved and are ignored.
+     */
+    fun record(level: Int, earned: Int): MapProgress = when (stateOf(level)) {
+        LevelState.CURRENT -> completeCurrent(earned)
+        LevelState.COMPLETED -> copy(stars = stars.mapIndexed { i, s -> if (i == level - 1) maxOf(s, earned) else s })
+        LevelState.LOCKED -> this
+    }
+
     companion object {
         const val LEVELS_PER_WORLD = 10
         const val WORLD_COUNT = 10

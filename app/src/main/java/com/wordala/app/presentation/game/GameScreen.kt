@@ -62,7 +62,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import com.wordala.app.R
-import com.wordala.app.data.repository.LevelRepository
+import com.wordala.app.WordAlaApp
 import com.wordala.app.domain.engine.AnswerChecker
 import com.wordala.app.domain.engine.GameAction
 import com.wordala.app.domain.engine.GameEngine
@@ -73,6 +73,7 @@ import com.wordala.app.domain.model.MapProgress
 import com.wordala.app.domain.model.Position
 import com.wordala.app.domain.model.PuzzleCell
 import com.wordala.app.domain.model.PuzzleGrid
+import com.wordala.app.domain.model.SavedBoard
 import com.wordala.app.domain.model.Selection
 import com.wordala.app.presentation.common.GearIcon
 import com.wordala.app.presentation.common.Notice
@@ -92,6 +93,9 @@ private const val WIN_DELAY_MS = 600L
 private const val LANDSCAPE_PANEL_SHARE = 0.48f
 private val LANDSCAPE_PANEL_MAX = 420.dp
 
+/** Wait after the last change before the board is written to storage. */
+private const val SAVE_DELAY_MS = 400L
+
 /** Check mode until the setting exists (OQ-05). */
 private val DefaultCheckMode = CheckMode.ON_COMPLETE
 
@@ -106,12 +110,16 @@ private sealed interface Loading {
  * [GameEngine]; this screen only shows the board and forwards taps.
  *
  * @param hints the player's hint balance; [onHintUsed] is called for each hint spent.
+ * @param savedBoard this level's unfinished board, if any; [onBoardChanged] gets every change
+ *   (null once the level is solved).
  * @param onSolved called with the stars when the player leaves the win window.
  */
 @Composable
 fun GameScreen(
     level: Int,
     hints: Int,
+    savedBoard: SavedBoard?,
+    onBoardChanged: (SavedBoard?) -> Unit,
     onHintUsed: () -> Unit,
     onSolved: (stars: Int) -> Unit,
     onExit: () -> Unit,
@@ -121,7 +129,7 @@ fun GameScreen(
     DarkSystemBarIcons()
     val context = LocalContext.current
     val language = LocalConfiguration.current.locales[0].language
-    val repository = remember { LevelRepository(context.assets) }
+    val repository = remember { (context.applicationContext as WordAlaApp).container.levels }
     val loading by produceState<Loading>(Loading.InProgress, level, language) {
         value = repository.load(level, language).fold({ Loading.Ready(it) }, { Loading.Failed })
     }
@@ -139,7 +147,7 @@ fun GameScreen(
                         modifier = Modifier.fillMaxWidth().padding(32.dp),
                     )
                 }
-                is Loading.Ready -> Board(level, l.grid, hints, onHintUsed, onSolved, onExit)
+                is Loading.Ready -> Board(level, l.grid, hints, savedBoard, onBoardChanged, onHintUsed, onSolved, onExit)
             }
         }
     }
@@ -150,11 +158,24 @@ private fun Board(
     level: Int,
     grid: PuzzleGrid,
     hints: Int,
+    savedBoard: SavedBoard?,
+    onBoardChanged: (SavedBoard?) -> Unit,
     onHintUsed: () -> Unit,
     onSolved: (Int) -> Unit,
     onExit: () -> Unit,
 ) {
-    var state by rememberSaveable(grid, stateSaver = boardSaver(grid)) { mutableStateOf(GameEngine.start(grid)) }
+    var state by rememberSaveable(grid, stateSaver = boardSaver(grid)) { mutableStateOf(resume(grid, savedBoard)) }
+    // Saves the board a moment after the player stops typing.
+    LaunchedEffect(state) {
+        delay(SAVE_DELAY_MS)
+        onBoardChanged(
+            if (state.isCompleted || (state.entries.isEmpty() && state.hintsUsed == 0)) {
+                null
+            } else {
+                SavedBoard(level, state.entries, state.revealed, state.hintsUsed)
+            },
+        )
+    }
     var notice by remember { mutableStateOf<String?>(null) }
     var showWin by rememberSaveable { mutableStateOf(false) }
     val resources = LocalResources.current
@@ -384,6 +405,18 @@ private fun DarkSystemBarIcons() {
             if (navigation != null) controller.isAppearanceLightNavigationBars = navigation
         }
     }
+}
+
+/** Continues a saved board; letters on cells that are not letter cells of this grid are dropped. */
+private fun resume(grid: PuzzleGrid, saved: SavedBoard?): BoardState {
+    if (saved == null) return GameEngine.start(grid)
+    val cells = grid.letterPositions
+    return GameEngine.start(
+        grid,
+        saved.entries.filterKeys { it in cells },
+        saved.revealed.filter { it in cells }.toSet(),
+        saved.hintsUsed,
+    )
 }
 
 /** Keeps the board across rotation and process death: letters, hints and the selection. */

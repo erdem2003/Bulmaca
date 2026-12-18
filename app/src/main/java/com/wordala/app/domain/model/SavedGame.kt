@@ -1,0 +1,21 @@
+package com.wordala.app.domain.model
+
+/** A level left unfinished: the letters typed, the cells opened with hints and the hints spent. */
+data class SavedBoard(
+    val levelId: Int,
+    val entries: Map<Position, Char>,
+    val revealed: Set<Position>,
+    val hintsUsed: Int,
+)
+
+/** Everything the player keeps between launches. */
+data class SavedGame(
+    val progress: MapProgress = MapProgress(),
+    val hints: Int = STARTING_HINTS,
+    val board: SavedBoard? = null,
+) {
+    companion object {
+        /** Hints a new player starts with (docs/MONETIZATION.md §4). */
+        const val STARTING_HINTS = 3
+    }
+}
