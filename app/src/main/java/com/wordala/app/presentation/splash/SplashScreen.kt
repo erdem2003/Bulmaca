@@ -6,7 +6,10 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -16,6 +19,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -88,11 +92,44 @@ fun SplashScreen(
         )
         currentOnFinished.value()
     }
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .background(SplashConfig.BottomBackground),
-    ) {
+    BoxWithConstraints(modifier.fillMaxSize().background(SplashConfig.BottomBackground)) {
+        if (maxWidth > maxHeight) {
+            WideSplash(progress.value)
+        } else {
+            TallSplash(progress.value)
+        }
+    }
+}
+
+/** Landscape: the whole picture at full height in the middle, the sky stretched behind it. */
+@Composable
+private fun WideSplash(progress: Float) {
+    Box(Modifier.fillMaxSize()) {
+        Image(
+            painter = painterResource(R.drawable.splash_top),
+            contentDescription = null,
+            contentScale = ContentScale.FillBounds,
+            modifier = Modifier.fillMaxSize(),
+        )
+        BoxWithConstraints(Modifier.fillMaxSize().navigationBarsPadding(), contentAlignment = Alignment.Center) {
+            val width = maxHeight * (SplashConfig.DESIGN_WIDTH / SplashConfig.DESIGN_HEIGHT)
+            Box(Modifier.width(width).fillMaxHeight()) {
+                Image(
+                    painter = painterResource(R.drawable.splash_nihai),
+                    contentDescription = stringResource(R.string.splash_art_description),
+                    contentScale = ContentScale.FillBounds,
+                    modifier = Modifier.fillMaxSize(),
+                )
+                LoadingBar(progress = progress, modifier = Modifier.fillMaxSize())
+            }
+        }
+    }
+}
+
+/** Portrait: the picture across the full width, its top rows stretched to fill taller screens. */
+@Composable
+private fun TallSplash(progress: Float) {
+    Column(Modifier.fillMaxSize()) {
         Image(
             painter = painterResource(R.drawable.splash_top),
             contentDescription = null,
@@ -116,7 +153,7 @@ fun SplashScreen(
                     .height(imageHeight),
             )
             LoadingBar(
-                progress = progress.value,
+                progress = progress,
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(imageHeight),

@@ -8,7 +8,9 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
@@ -36,6 +38,7 @@ import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.min
 import androidx.compose.ui.zIndex
 import com.wordala.app.R
 import com.wordala.app.domain.model.LevelState
@@ -54,6 +57,9 @@ private object LevelMapConfig {
 
     /** The current level rests at this fraction of the viewport, measured from the bottom. */
     const val FOCUS_FROM_BOTTOM = 0.48f
+
+    /** Map width as a share of the screen height in landscape. */
+    const val WIDE_SCREEN_RATIO = 1.1f
     val SignText = Color(0xFF5F3416)
 }
 
@@ -71,11 +77,13 @@ fun LevelMap(
     onLevelClick: (Int) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    BoxWithConstraints(modifier.fillMaxSize()) {
-        val unit = maxWidth / MapWorld.MAP_WIDTH
+    BoxWithConstraints(modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        // In landscape the map keeps a portrait shape in the middle; otherwise it would be huge.
+        val width = if (maxWidth > maxHeight) min(maxWidth, maxHeight * LevelMapConfig.WIDE_SCREEN_RATIO) else maxWidth
+        val unit = width / MapWorld.MAP_WIDTH
         FocusCurrentLevel(progress, listState, unit, constraints.maxHeight)
         val openWorlds = progress.openWorld + 1
-        LazyColumn(state = listState, reverseLayout = true, modifier = Modifier.fillMaxSize()) {
+        LazyColumn(state = listState, reverseLayout = true, modifier = Modifier.width(width).fillMaxHeight()) {
             items(count = openWorlds, key = { it }) { index ->
                 WorldSection(
                     index = index,

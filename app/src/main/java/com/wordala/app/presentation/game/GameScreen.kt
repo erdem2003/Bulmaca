@@ -8,6 +8,11 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.displayCutoutPadding
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -46,6 +51,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.Canvas
 import androidx.compose.ui.graphics.Path
@@ -81,6 +87,10 @@ import kotlinx.coroutines.delay
 
 /** Pause between the last correct letter and the win window, so the full board can be seen. */
 private const val WIN_DELAY_MS = 600L
+
+/** In landscape the controls take this share of the width, at most [LANDSCAPE_PANEL_MAX]. */
+private const val LANDSCAPE_PANEL_SHARE = 0.48f
+private val LANDSCAPE_PANEL_MAX = 420.dp
 
 /** Check mode until the setting exists (OQ-05). */
 private val DefaultCheckMode = CheckMode.ON_COMPLETE
@@ -169,50 +179,75 @@ private fun Board(
         play(GameAction.SelectClue(word.cluePosition, clue.wordIds.indexOf(word.id)))
     }
 
-    Box(Modifier.fillMaxSize()) {
-        Column(Modifier.fillMaxSize()) {
-            TopBar(level, StarCalculator.starsFor(state.hintsUsed), onExit) {
-                notice = resources.getString(R.string.map_coming_soon)
+    val stars = StarCalculator.starsFor(state.hintsUsed)
+    val onSettings = { notice = resources.getString(R.string.map_coming_soon) }
+    val board: @Composable (Modifier) -> Unit = { mod ->
+        PuzzleBoard(
+            state = state,
+            onCell = { play(GameAction.SelectCell(it)) },
+            onClue = { position, index -> play(GameAction.SelectClue(position, index)) },
+            modifier = mod,
+        )
+    }
+    val clueBar: @Composable (Modifier) -> Unit = { mod ->
+        ClueBar(word = state.selectedWord, onPrevious = { selectWordAt(-1) }, onNext = { selectWordAt(1) }, modifier = mod)
+    }
+    val actions: @Composable (Modifier) -> Unit = { mod ->
+        GameActions(
+            hints = hints,
+            onCheck = {
+                play(GameAction.Check)
+                val wrong = state.markedWrong.size
+                notice = if (wrong > 0) {
+                    resources.getQuantityString(R.plurals.game_wrong_letters, wrong, wrong)
+                } else {
+                    resources.getString(R.string.game_all_right_so_far)
+                }
+            },
+            onHint = {
+                when {
+                    hints <= 0 -> notice = resources.getString(R.string.game_no_hints)
+                    !GameEngine.canReveal(state) -> notice = resources.getString(R.string.game_word_already_right)
+                    else -> {
+                        play(GameAction.RevealLetter)
+                        onHintUsed()
+                    }
+                }
+            },
+            modifier = mod,
+        )
+    }
+    val keyboard: @Composable () -> Unit = {
+        GameKeyboard(onLetter = { play(GameAction.InputLetter(it)) }, onDelete = { play(GameAction.Delete) })
+    }
+
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val panel = min(maxWidth * LANDSCAPE_PANEL_SHARE, LANDSCAPE_PANEL_MAX)
+        if (maxWidth > maxHeight) {
+            // Landscape: the board fills the left side, everything you tap is on the right.
+            Row(Modifier.fillMaxSize().displayCutoutPadding()) {
+                board(Modifier.weight(1f).fillMaxHeight().statusBarsPadding().navigationBarsPadding().padding(8.dp))
+                Column(
+                    Modifier
+                        .width(panel)
+                        .fillMaxHeight(),
+                    verticalArrangement = Arrangement.Bottom,
+                ) {
+                    TopBar(level, stars, onExit, onSettings)
+                    Spacer(Modifier.weight(1f))
+                    clueBar(Modifier.padding(horizontal = 8.dp))
+                    actions(Modifier.padding(start = 12.dp, end = 12.dp, top = 6.dp, bottom = 6.dp))
+                    keyboard()
+                }
             }
-            PuzzleBoard(
-                state = state,
-                onCell = { play(GameAction.SelectCell(it)) },
-                onClue = { position, index -> play(GameAction.SelectClue(position, index)) },
-                modifier = Modifier.weight(1f).fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp),
-            )
-            ClueBar(
-                word = state.selectedWord,
-                onPrevious = { selectWordAt(-1) },
-                onNext = { selectWordAt(1) },
-                modifier = Modifier.padding(horizontal = 12.dp),
-            )
-            GameActions(
-                hints = hints,
-                onCheck = {
-                    play(GameAction.Check)
-                    val wrong = state.markedWrong.size
-                    notice = if (wrong > 0) {
-                        resources.getQuantityString(R.plurals.game_wrong_letters, wrong, wrong)
-                    } else {
-                        resources.getString(R.string.game_all_right_so_far)
-                    }
-                },
-                onHint = {
-                    when {
-                        hints <= 0 -> notice = resources.getString(R.string.game_no_hints)
-                        !GameEngine.canReveal(state) -> notice = resources.getString(R.string.game_word_already_right)
-                        else -> {
-                            play(GameAction.RevealLetter)
-                            onHintUsed()
-                        }
-                    }
-                },
-                modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp),
-            )
-            GameKeyboard(
-                onLetter = { play(GameAction.InputLetter(it)) },
-                onDelete = { play(GameAction.Delete) },
-            )
+        } else {
+            Column(Modifier.fillMaxSize()) {
+                TopBar(level, stars, onExit, onSettings)
+                board(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp))
+                clueBar(Modifier.padding(horizontal = 12.dp))
+                actions(Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp))
+                keyboard()
+            }
         }
         Notice(notice, onShown = { notice = null }, modifier = Modifier.align(Alignment.TopCenter).padding(top = 110.dp))
         if (showWin) {

@@ -193,7 +193,7 @@ fun GameKeyboard(onLetter: (Char) -> Unit, onDelete: () -> Unit, modifier: Modif
             .fillMaxWidth()
             .background(KeyboardBackground)
             .navigationBarsPadding()
-            .padding(start = 3.dp, end = 3.dp, top = 8.dp, bottom = 6.dp),
+            .padding(start = 3.dp, end = 3.dp, top = 6.dp, bottom = 4.dp),
         verticalArrangement = Arrangement.spacedBy(9.dp),
     ) {
         BoxWithConstraints(Modifier.fillMaxWidth()) {

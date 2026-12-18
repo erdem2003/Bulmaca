@@ -52,6 +52,7 @@ import com.wordala.app.domain.model.PuzzleCell
 /** Sizes of the board (approved option A, "temiz, klavyeli"). */
 object BoardMetrics {
     val MaxCell = 60.dp
+    val MinCell = 14.dp
     val Gap = 2.dp
     val Frame = 3.dp
     val CellCorner = 3.dp
@@ -105,7 +106,7 @@ fun PuzzleBoard(
         val m = BoardMetrics
         val byWidth = (maxWidth - m.Frame * 2 - m.Gap * (puzzle.columns - 1)) / puzzle.columns
         val byHeight = (maxHeight - m.Frame * 2 - m.Gap * (puzzle.rows - 1)) / puzzle.rows
-        val cell = min(m.MaxCell, min(byWidth, byHeight))
+        val cell = min(m.MaxCell, min(byWidth, byHeight)).coerceAtLeast(m.MinCell)
         Box(
             Modifier
                 .background(GameColors.Grid, RoundedCornerShape(6.dp))
