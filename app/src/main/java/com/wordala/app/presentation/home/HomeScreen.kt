@@ -1,6 +1,5 @@
 package com.wordala.app.presentation.home
 
-import android.content.pm.ApplicationInfo
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
@@ -33,7 +32,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
@@ -45,6 +43,7 @@ import androidx.compose.ui.unit.sp
 import com.wordala.app.R
 import com.wordala.app.domain.model.LevelState
 import com.wordala.app.domain.model.MapProgress
+import com.wordala.app.presentation.game.GameScreen
 import com.wordala.app.presentation.map.LevelMap
 import com.wordala.app.presentation.map.LevelSheet
 import com.wordala.app.presentation.map.MapWorld
@@ -58,7 +57,7 @@ private val MessageBackground = Color(0xEB1E0F46)
 private val StatusBarShade = Color(0xB3140A32)
 private const val MESSAGE_MS = 1_800L
 
-/** Starting hint balance (docs/MONETIZATION.md §4); spending and earning come with the puzzle screen. */
+/** Starting hint balance (docs/MONETIZATION.md §4); earning more comes with the ads. */
 private const val INITIAL_HINTS = 3
 
 private val ProgressSaver = Saver<MapProgress, IntArray>(
@@ -69,8 +68,8 @@ private val ProgressSaver = Saver<MapProgress, IntArray>(
 /**
  * Home: the level map with the top bar, and the bottom navigation bar.
  *
- * Progress lives in memory only until the save layer exists. The puzzle screen does not exist
- * either, so in debug builds "play" simply completes the current level to let the map be tried.
+ * Progress and hints live in memory only until the save layer exists. "Play" opens the puzzle
+ * screen; solving the current level unlocks the next one.
  */
 @Composable
 fun HomeScreen(modifier: Modifier = Modifier) {
@@ -79,12 +78,12 @@ fun HomeScreen(modifier: Modifier = Modifier) {
     // What the map shows; lags behind progress while the clouds close over a world change.
     var shown by rememberSaveable(stateSaver = ProgressSaver) { mutableStateOf(progress) }
     var openLevel by rememberSaveable { mutableIntStateOf(0) }
+    var playing by rememberSaveable { mutableIntStateOf(0) }
+    var hints by rememberSaveable { mutableIntStateOf(INITIAL_HINTS) }
     var message by remember { mutableStateOf<String?>(null) }
     val clouds = remember { Animatable(0f) }
     val listState = rememberLazyListState()
     val resources = LocalResources.current
-    val context = LocalContext.current
-    val isDebuggable = remember { context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 }
 
     LaunchedEffect(progress) {
         if (progress.openWorld > shown.openWorld) {
@@ -101,6 +100,21 @@ fun HomeScreen(modifier: Modifier = Modifier) {
             delay(MESSAGE_MS)
             message = null
         }
+    }
+
+    if (playing > 0) {
+        GameScreen(
+            level = playing,
+            hints = hints,
+            onHintUsed = { hints = (hints - 1).coerceAtLeast(0) },
+            onSolved = { stars ->
+                if (playing == progress.currentLevel) progress = progress.completeCurrent(stars)
+                playing = 0
+            },
+            onExit = { playing = 0 },
+            modifier = modifier,
+        )
+        return
     }
 
     Box(modifier.fillMaxSize().background(EmptyTabBackground)) {
@@ -125,7 +139,7 @@ fun HomeScreen(modifier: Modifier = Modifier) {
             )
             HomeTopBar(
                 stars = shown.totalStars,
-                hints = INITIAL_HINTS,
+                hints = hints,
                 onSettings = { message = resources.getString(R.string.map_coming_soon) },
                 onGetHints = { message = resources.getString(R.string.map_coming_soon) },
             )
@@ -140,11 +154,7 @@ fun HomeScreen(modifier: Modifier = Modifier) {
                 level = openLevel,
                 stars = shown.starsOf(openLevel),
                 onPlay = {
-                    if (isDebuggable && openLevel == progress.currentLevel) {
-                        progress = progress.completeCurrent(MapProgress.MAX_STARS)
-                    } else {
-                        message = resources.getString(R.string.map_coming_soon)
-                    }
+                    playing = openLevel
                     openLevel = 0
                 },
                 onDismiss = { openLevel = 0 },

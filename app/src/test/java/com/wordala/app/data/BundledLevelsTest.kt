@@ -5,6 +5,8 @@ import com.wordala.app.data.mapper.LevelMapper
 import com.wordala.app.domain.engine.GameAction
 import com.wordala.app.domain.engine.GameEngine
 import com.wordala.app.domain.engine.PuzzleGridBuilder
+import com.wordala.app.domain.model.Direction
+import com.wordala.app.domain.model.Position
 import com.wordala.app.domain.validator.LevelValidator
 import com.wordala.app.domain.validator.ValidationResult
 import org.junit.Assert.assertEquals
@@ -43,6 +45,27 @@ class BundledLevelsTest {
             word.clues.forEach { (language, clue) ->
                 val plain = Normalizer.normalize(clue.uppercase(), Normalizer.Form.NFD).replace(Regex("\\p{M}"), "")
                 assertTrue("$where ($language): $clue", word.answer !in plain.split(Regex("[^A-Z]+")))
+            }
+        }
+    }
+
+    /**
+     * Letters that touch read as one run, so every run of two or more letters, across or down,
+     * must be exactly one answer. Otherwise the player sees strings like "MOONT" that are no word.
+     */
+    @Test
+    fun `every run of letters on the board is exactly one word`() {
+        for (level in levels) {
+            val puzzle = LevelMapper.toDomain(level, "en")
+            val letters = puzzle.words.flatMap { it.cells }.toSet()
+            for (direction in Direction.entries) {
+                val words = puzzle.words.filter { it.direction == direction }.map { it.cells }.toSet()
+                val back = { p: Position -> Position(p.row - direction.rowStep, p.column - direction.columnStep) }
+                val ahead = { p: Position -> Position(p.row + direction.rowStep, p.column + direction.columnStep) }
+                for (start in letters.filter { back(it) !in letters && ahead(it) in letters }) {
+                    val run = generateSequence(start) { ahead(it).takeIf { next -> next in letters } }.toList()
+                    assertTrue("Level ${level.id}: letters at $run ($direction) are not one word", run in words)
+                }
             }
         }
     }

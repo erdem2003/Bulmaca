@@ -104,8 +104,9 @@ fun LevelSheet(level: Int, stars: Int, onPlay: () -> Unit, onDismiss: () -> Unit
     }
 }
 
+/** Green button with a white rim, as on the level window. */
 @Composable
-private fun PlayButton(text: String, onClick: () -> Unit) {
+internal fun PlayButton(text: String, onClick: () -> Unit) {
     val shape = RoundedCornerShape(18.dp)
     Text(
         text = text,

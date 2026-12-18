@@ -31,4 +31,30 @@
     <string name="world_cave">Grotte de cristal</string>
     <string name="world_sea">Fond marin</string>
     <string name="world_sky">Royaume du ciel</string>
+    <string name="game_back">Retour à la carte</string>
+    <string name="game_check">Vérifier</string>
+    <string name="game_hint_description">Révéler une lettre, %1$d indices restants</string>
+    <string name="game_previous_word">Mot précédent</string>
+    <string name="game_next_word">Mot suivant</string>
+    <string name="game_letter_count">%1$d lettres</string>
+    <string name="game_picture_clue">Qu’y a-t-il sur l’image ?</string>
+    <string name="game_delete">Effacer</string>
+    <string name="game_cell_empty">Case vide</string>
+    <string name="game_cell_letter">Case, %1$s</string>
+    <string name="game_all_right_so_far">Tout est juste pour l’instant !</string>
+    <string name="game_some_wrong">Certaines lettres sont fausses. Touche Vérifier.</string>
+    <string name="game_no_hints">Plus d’indices</string>
+    <string name="game_word_already_right">Ce mot est déjà juste</string>
+    <string name="game_load_failed">Impossible de charger ce niveau.</string>
+    <string name="game_win_title">Bravo !</string>
+    <string name="game_win_no_help">Résolu sans aide !</string>
+    <string name="game_continue">Continuer</string>
+    <plurals name="game_wrong_letters">
+        <item quantity="one">%1$d lettre est fausse</item>
+        <item quantity="other">%1$d lettres sont fausses</item>
+    </plurals>
+    <plurals name="game_win_hints">
+        <item quantity="one">Tu as révélé %1$d lettre</item>
+        <item quantity="other">Tu as révélé %1$d lettres</item>
+    </plurals>
 </resources>

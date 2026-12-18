@@ -5,11 +5,11 @@
   "rows": 5,
   "columns": 6,
   "words": [
-    {"id": "w01", "clues": {"en": "It lives in water", "tr": "Balık", "es": "Pez", "pt": "Peixe", "fr": "Poisson", "de": "Fisch", "it": "Pesce"}, "answer": "FISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "You open it to go in", "tr": "Kapı", "es": "Puerta", "pt": "Porta", "fr": "Porte", "de": "Tür", "it": "Porta"}, "answer": "DOOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "Not a girl", "tr": "Erkek çocuk", "es": "Niño", "pt": "Menino", "fr": "Garçon", "de": "Junge", "it": "Bambino"}, "answer": "BOY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "It travels on water", "tr": "Tekne", "es": "Barco", "pt": "Barco", "fr": "Bateau", "de": "Boot", "it": "Barca"}, "answer": "BOAT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w05", "clues": {"en": "It shines at night", "tr": "Yıldız", "es": "Estrella", "pt": "Estrela", "fr": "Étoile", "de": "Stern", "it": "Stella"}, "answer": "STAR", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "You wear it on your head", "tr": "Şapka", "es": "Sombrero", "pt": "Chapéu", "fr": "Chapeau", "de": "Hut", "it": "Cappello"}, "answer": "HAT", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}}
+    {"id": "w01", "clues": {"en": "Not a boy", "tr": "Kız", "es": "Niña", "pt": "Menina", "fr": "Fille", "de": "Mädchen", "it": "Bambina"}, "answer": "GIRL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You wear it on your foot", "tr": "Ayakkabı", "es": "Zapato", "pt": "Sapato", "fr": "Chaussure", "de": "Schuh", "it": "Scarpa"}, "picture": "👟", "answer": "SHOE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "You smell with it", "tr": "Burun", "es": "Nariz", "pt": "Nariz", "fr": "Nez", "de": "Nase", "it": "Naso"}, "picture": "👃", "answer": "NOSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "It lives in water", "tr": "Balık", "es": "Pez", "pt": "Peixe", "fr": "Poisson", "de": "Fisch", "it": "Pesce"}, "picture": "🐟", "answer": "FISH", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "It shines in the day", "tr": "Güneş", "es": "Sol", "pt": "Sol", "fr": "Soleil", "de": "Sonne", "it": "Sole"}, "answer": "SUN", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w06", "clues": {"en": "Color of the sky", "tr": "Mavi", "es": "Azul", "pt": "Azul", "fr": "Bleu", "de": "Blau", "it": "Blu"}, "answer": "BLUE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}}
   ]
 }

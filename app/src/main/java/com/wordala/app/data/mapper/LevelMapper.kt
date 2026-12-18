@@ -48,6 +48,7 @@ object LevelMapper {
         direction = parseEnum<Direction>(direction, "direction", levelId),
         cluePosition = cluePosition.toDomain(),
         startPosition = startPosition.toDomain(),
+        picture = picture?.takeIf { it.isNotBlank() },
     )
 
     private fun PositionDto.toDomain() = Position(row = row, column = column)

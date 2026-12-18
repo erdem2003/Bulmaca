@@ -32,4 +32,30 @@
     <string name="world_cave">Crystal Cave</string>
     <string name="world_sea">Under the Sea</string>
     <string name="world_sky">Sky Kingdom</string>
+    <string name="game_back">Back to the map</string>
+    <string name="game_check">Check</string>
+    <string name="game_hint_description">Reveal a letter, %1$d hints left</string>
+    <string name="game_previous_word">Previous word</string>
+    <string name="game_next_word">Next word</string>
+    <string name="game_letter_count">%1$d letters</string>
+    <string name="game_picture_clue">What is in the picture?</string>
+    <string name="game_delete">Delete</string>
+    <string name="game_cell_empty">Letter cell, empty</string>
+    <string name="game_cell_letter">Letter cell, %1$s</string>
+    <string name="game_all_right_so_far">All right so far!</string>
+    <string name="game_some_wrong">Some letters are wrong. Tap Check.</string>
+    <string name="game_no_hints">No hints left</string>
+    <string name="game_word_already_right">This word is already right</string>
+    <string name="game_load_failed">This level could not be loaded.</string>
+    <string name="game_win_title">Great!</string>
+    <string name="game_win_no_help">Solved without any help!</string>
+    <string name="game_continue">Continue</string>
+    <plurals name="game_wrong_letters">
+        <item quantity="one">%1$d letter is wrong</item>
+        <item quantity="other">%1$d letters are wrong</item>
+    </plurals>
+    <plurals name="game_win_hints">
+        <item quantity="one">You revealed %1$d letter</item>
+        <item quantity="other">You revealed %1$d letters</item>
+    </plurals>
 </resources>

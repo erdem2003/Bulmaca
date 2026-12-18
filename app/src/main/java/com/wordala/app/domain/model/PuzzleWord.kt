@@ -11,6 +11,8 @@ data class PuzzleWord(
     val direction: Direction,
     val cluePosition: Position,
     val startPosition: Position,
+    /** An emoji shown instead of the clue text; the text is still read out by screen readers. */
+    val picture: String? = null,
 ) {
     /** The cell of each letter, in order. Size equals [answer] length. */
     val cells: List<Position> = List(answer.length) { index ->

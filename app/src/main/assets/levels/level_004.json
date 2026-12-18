@@ -2,16 +2,15 @@
   "schemaVersion": 2,
   "id": 4,
   "difficulty": 2,
-  "rows": 6,
+  "rows": 7,
   "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Season of flowers", "tr": "İlkbahar", "es": "Primavera", "pt": "Primavera", "fr": "Printemps", "de": "Frühling", "it": "Primavera"}, "answer": "SPRING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Color of grass", "tr": "Yeşil", "es": "Verde", "pt": "Verde", "fr": "Vert", "de": "Grün", "it": "Verde"}, "answer": "GREEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 1, "column": 2}},
-    {"id": "w03", "clues": {"en": "You need to sleep", "tr": "Yorgun", "es": "Cansado", "pt": "Cansado", "fr": "Fatigué", "de": "Müde", "it": "Stanco"}, "answer": "TIRED", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "You write on it", "tr": "Kâğıt", "es": "Papel", "pt": "Papel", "fr": "Feuille pour écrire", "de": "Schreibt man darauf", "it": "Carta"}, "answer": "PAPER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
-    {"id": "w05", "clues": {"en": "A mistake", "tr": "Hata", "es": "Equivocación", "pt": "Engano", "fr": "Faute", "de": "Fehler", "it": "Sbaglio"}, "answer": "ERROR", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w06", "clues": {"en": "Not closed", "tr": "Açık (kapı)", "es": "Abierto", "pt": "Aberto", "fr": "Ouvert", "de": "Nicht geschlossen", "it": "Aperto"}, "answer": "OPEN", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
-    {"id": "w07", "clues": {"en": "White, put on food", "tr": "Tuz", "es": "Sal", "pt": "Sal", "fr": "Sel", "de": "Salz", "it": "Sale"}, "answer": "SALT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
-    {"id": "w08", "clues": {"en": "You sew with it", "tr": "İğne", "es": "Aguja", "pt": "Agulha", "fr": "Aiguille", "de": "Nadel", "it": "Ago"}, "answer": "NEEDLE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}}
+    {"id": "w01", "clues": {"en": "You write on it", "tr": "Kâğıt", "es": "Papel", "pt": "Papel", "fr": "Feuille pour écrire", "de": "Schreibt man darauf", "it": "Carta"}, "answer": "PAPER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "A lot of people together", "tr": "Kalabalık", "es": "Multitud", "pt": "Multidão", "fr": "Foule", "de": "Menschenmenge", "it": "Folla"}, "answer": "CROWD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "The biggest sea animal", "tr": "Balina", "es": "Ballena", "pt": "Baleia", "fr": "Baleine", "de": "Wal", "it": "Balena"}, "picture": "🐋", "answer": "WHALE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "Not wide", "tr": "Dar (yol)", "es": "Estrecho", "pt": "Estreito", "fr": "Étroit", "de": "Schmal", "it": "Stretto"}, "answer": "NARROW", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "You need to sleep", "tr": "Yorgun", "es": "Cansado", "pt": "Cansado", "fr": "Fatigué", "de": "Müde", "it": "Stanco"}, "answer": "TIRED", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "A hen lays it", "tr": "Yumurta", "es": "Huevo", "pt": "Ovo", "fr": "Œuf", "de": "Ei", "it": "Uovo"}, "picture": "🥚", "answer": "EGG", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "You need to eat", "tr": "Aç (yemek)", "es": "Con hambre", "pt": "Com fome", "fr": "Affamé", "de": "Will etwas essen", "it": "Affamato"}, "answer": "HUNGRY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
   ]
 }

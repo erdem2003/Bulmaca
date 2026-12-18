@@ -15,21 +15,21 @@ ROOT = Path(__file__).resolve().parent.parent
 LEVELS = ROOT / 'app/src/main/assets/levels'
 LANGS = 'en tr es pt fr de it'.split()
 WEIGHT = {'A1': 1.0, 'A2': 2.0, 'B1': 3.2}
-TRIES = 6000  # layouts per level
+TRIES = 3000  # layouts per level
 SEED = 20261215
 
 # level: rows, columns, {CEFR: words}, longest answer, difficulty label 1-5
 PLAN = {
     1:  (5, 6, {'A1': 6}, 4, 1),
     2:  (6, 6, {'A1': 4, 'A2': 3}, 5, 1),
-    3:  (6, 6, {'A1': 2, 'A2': 4, 'B1': 1}, 5, 1),
-    4:  (6, 7, {'A1': 1, 'A2': 5, 'B1': 2}, 6, 2),
+    3:  (6, 7, {'A1': 2, 'A2': 5, 'B1': 1}, 5, 1),
+    4:  (7, 7, {'A1': 1, 'A2': 5, 'B1': 3}, 6, 2),
     5:  (6, 7, {'A1': 3, 'A2': 4, 'B1': 1}, 5, 1),    # breather
-    6:  (7, 7, {'A1': 1, 'A2': 4, 'B1': 4}, 6, 2),
-    7:  (8, 7, {'A2': 5, 'B1': 5}, 6, 2),
-    8:  (7, 7, {'A1': 1, 'A2': 5, 'B1': 3}, 6, 2),    # breather before the finale
-    9:  (8, 8, {'A2': 4, 'B1': 7}, 7, 3),
-    10: (9, 8, {'A2': 4, 'B1': 9}, 8, 3),             # end of the world
+    6:  (8, 7, {'A1': 1, 'A2': 5, 'B1': 5}, 6, 2),
+    7:  (8, 8, {'A2': 5, 'B1': 7}, 7, 2),
+    8:  (7, 8, {'A1': 1, 'A2': 5, 'B1': 4}, 6, 2),    # breather before the finale
+    9:  (9, 8, {'A2': 5, 'B1': 8}, 7, 3),
+    10: (10, 8, {'A2': 4, 'B1': 10}, 8, 3),           # end of the world
 }
 
 
@@ -37,8 +37,8 @@ def load_bank():
     bank = {}
     for line in (ROOT / 'tools/words.psv').read_text(encoding='utf-8').splitlines():
         if line and not line.startswith('#'):
-            answer, cefr, *clues = line.split('|')
-            bank[answer] = (cefr, dict(zip(LANGS, clues)))
+            answer, cefr, *rest = line.split('|')
+            bank[answer] = (cefr, dict(zip(LANGS, rest[:7])), rest[7] if len(rest) > 7 else '')
     return bank
 
 
@@ -54,7 +54,7 @@ class Board:
         return 0 <= r < self.rows and 0 <= c < self.cols
 
     def check(self, word, d, r, c):
-        """Returns (crossings, stray contacts) or None when the word does not fit."""
+        """Returns (crossings, 0) or None when the word does not fit or would touch another word."""
         dr, dc = STEP[d]
         n = len(word)
         if not self.inside(r, c) or not self.inside(r + dr * (n - 1), c + dc * (n - 1)):
@@ -72,7 +72,10 @@ class Board:
                     return None
                 cross += 1
             else:
-                stray += ((p[0] + dc, p[1] + dr) in self.letter) + ((p[0] - dc, p[1] - dr) in self.letter)
+                # A letter may touch another word only where the two cross; otherwise the
+                # touching letters would read as a run that is not a word.
+                if (p[0] + dc, p[1] + dr) in self.letter or (p[0] - dc, p[1] - dr) in self.letter:
+                    return None
         return cross, stray
 
     def clue_cells(self, word, d, r, c):
@@ -151,12 +154,18 @@ def build(args):
     return crossings * 2 - empty * 1.6 - alone * 1.2, board.words
 
 
+PICTURES_PER_LEVEL = 3
+
+
 def to_json(level, rows, cols, label, words, bank):
     words = sorted(words, key=lambda w: (w[4], w[2]))
+    # A few words are asked with a picture instead of text, easiest words first.
+    pictured = sorted((w[0] for w in words if bank[w[0]][2]), key=lambda a: (WEIGHT[bank[a][0]], a))[:PICTURES_PER_LEVEL]
     return {
         'schemaVersion': 2, 'id': level, 'difficulty': label, 'rows': rows, 'columns': cols,
         'words': [{
-            'id': f'w{i:02}', 'clues': bank[w][1], 'answer': w, 'direction': d,
+            'id': f'w{i:02}', 'clues': bank[w][1], **({'picture': bank[w][2]} if w in pictured else {}),
+            'answer': w, 'direction': d,
             'cluePosition': {'row': p[0], 'column': p[1]}, 'startPosition': {'row': r, 'column': c},
         } for i, (w, d, r, c, p) in enumerate(words, 1)],
     }
@@ -210,11 +219,19 @@ def main():
             # Hardest first, so that they get first pick of the longer words.
             for level in sorted(PLAN, reverse=True):
                 rows, cols, quota, longest, label = PLAN[level]
-                pool = [(w, l) for w, (l, _) in bank.items() if w not in used]
-                jobs = ((SEED + level * 100_000 + i, rows, cols, quota, longest, pool) for i in range(TRIES))
-                found = [x for x in workers.imap(build, jobs, chunksize=40) if x]
-                if not found:
-                    sys.exit(f'No layout for level {level}')
+                pool = [(w, v[0]) for w, v in bank.items() if w not in used]
+                quota = dict(quota)
+                while True:
+                    jobs = ((SEED + level * 100_000 + i, rows, cols, quota, longest, pool) for i in range(TRIES))
+                    found = [x for x in workers.imap(build, jobs, chunksize=40) if x]
+                    if found:
+                        break
+                    # Too many words for this board: drop one of the most common level and retry.
+                    biggest = max(quota, key=quota.get)
+                    quota[biggest] -= 1
+                    print(f'level {level}: no layout, trying {quota}', flush=True)
+                    if sum(quota.values()) < 4:
+                        sys.exit(f'No layout for level {level}')
                 words = max(found, key=lambda x: x[0])[1]
                 used |= {w[0] for w in words}
                 text = dump(to_json(level, rows, cols, label, words, bank))

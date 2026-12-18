@@ -3,14 +3,14 @@
   "id": 3,
   "difficulty": 1,
   "rows": 6,
-  "columns": 6,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Long moving water", "tr": "Nehir", "es": "Río", "pt": "Rio", "fr": "Rivière", "de": "Fluss", "it": "Fiume"}, "answer": "RIVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "A very big boat", "tr": "Gemi", "es": "Barco grande", "pt": "Navio", "fr": "Navire", "de": "Schiff", "it": "Nave"}, "answer": "SHIP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "You invite them home", "tr": "Misafir", "es": "Invitado", "pt": "Convidado", "fr": "Invité", "de": "Gast", "it": "Ospite"}, "answer": "GUEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "You bite with it", "tr": "Diş", "es": "Diente", "pt": "Dente", "fr": "Dent", "de": "Zahn", "it": "Dente"}, "answer": "TOOTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "When it is dark", "tr": "Gece", "es": "Noche", "pt": "Noite", "fr": "Nuit", "de": "Nacht", "it": "Notte"}, "answer": "NIGHT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w06", "clues": {"en": "It gives us wool", "tr": "Koyun", "es": "Oveja", "pt": "Ovelha", "fr": "Mouton", "de": "Schaf", "it": "Pecora"}, "answer": "SHEEP", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w07", "clues": {"en": "Color of snow", "tr": "Beyaz", "es": "Blanco", "pt": "Branco", "fr": "Blanc", "de": "Weiß", "it": "Bianco"}, "answer": "WHITE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}}
+    {"id": "w01", "clues": {"en": "It cuts food", "tr": "Bıçak", "es": "Cuchillo", "pt": "Faca", "fr": "Couteau", "de": "Messer", "it": "Coltello"}, "answer": "KNIFE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You see with it", "tr": "Göz", "es": "Ojo", "pt": "Olho", "fr": "Œil", "de": "Auge", "it": "Occhio"}, "picture": "👁️", "answer": "EYE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "It carries its house", "tr": "Salyangoz", "es": "Caracol", "pt": "Caracol", "fr": "Escargot", "de": "Schnecke", "it": "Lumaca"}, "picture": "🐌", "answer": "SNAIL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "Your father's brother", "tr": "Amca", "es": "Tío", "pt": "Tio", "fr": "Oncle", "de": "Onkel", "it": "Zio"}, "answer": "UNCLE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "Not no", "tr": "Evet", "es": "Sí", "pt": "Sim", "fr": "Oui", "de": "Ja", "it": "Sì"}, "answer": "YES", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w06", "clues": {"en": "Water with land around", "tr": "Göl", "es": "Lago", "pt": "Lago", "fr": "Lac", "de": "Binnengewässer", "it": "Lago"}, "answer": "LAKE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
+    {"id": "w07", "clues": {"en": "6 + 1", "tr": "6 + 1", "es": "6 + 1", "pt": "6 + 1", "fr": "6 + 1", "de": "6 + 1", "it": "6 + 1"}, "answer": "SEVEN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}}
   ]
 }

@@ -31,4 +31,30 @@
     <string name="world_cave">Kristallhöhle</string>
     <string name="world_sea">Unterwasserwelt</string>
     <string name="world_sky">Himmelsreich</string>
+    <string name="game_back">Zurück zur Karte</string>
+    <string name="game_check">Prüfen</string>
+    <string name="game_hint_description">Buchstaben aufdecken, noch %1$d Tipps</string>
+    <string name="game_previous_word">Vorheriges Wort</string>
+    <string name="game_next_word">Nächstes Wort</string>
+    <string name="game_letter_count">%1$d Buchstaben</string>
+    <string name="game_picture_clue">Was ist auf dem Bild?</string>
+    <string name="game_delete">Löschen</string>
+    <string name="game_cell_empty">Leeres Feld</string>
+    <string name="game_cell_letter">Feld, %1$s</string>
+    <string name="game_all_right_so_far">Bisher alles richtig!</string>
+    <string name="game_some_wrong">Einige Buchstaben sind falsch. Tippe auf Prüfen.</string>
+    <string name="game_no_hints">Keine Tipps mehr</string>
+    <string name="game_word_already_right">Dieses Wort ist schon richtig</string>
+    <string name="game_load_failed">Dieses Level konnte nicht geladen werden.</string>
+    <string name="game_win_title">Super!</string>
+    <string name="game_win_no_help">Ganz ohne Hilfe gelöst!</string>
+    <string name="game_continue">Weiter</string>
+    <plurals name="game_wrong_letters">
+        <item quantity="one">%1$d Buchstabe ist falsch</item>
+        <item quantity="other">%1$d Buchstaben sind falsch</item>
+    </plurals>
+    <plurals name="game_win_hints">
+        <item quantity="one">Du hast %1$d Buchstaben aufgedeckt</item>
+        <item quantity="other">Du hast %1$d Buchstaben aufgedeckt</item>
+    </plurals>
 </resources>

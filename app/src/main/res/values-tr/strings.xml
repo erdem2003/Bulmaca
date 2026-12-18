@@ -31,4 +31,30 @@
     <string name="world_cave">Kristal Mağara</string>
     <string name="world_sea">Deniz Altı</string>
     <string name="world_sky">Gökyüzü Krallığı</string>
+    <string name="game_back">Haritaya dön</string>
+    <string name="game_check">Kontrol Et</string>
+    <string name="game_hint_description">Harf aç, %1$d yardım kaldı</string>
+    <string name="game_previous_word">Önceki kelime</string>
+    <string name="game_next_word">Sonraki kelime</string>
+    <string name="game_letter_count">%1$d harf</string>
+    <string name="game_picture_clue">Resimdeki ne?</string>
+    <string name="game_delete">Sil</string>
+    <string name="game_cell_empty">Harf karesi, boş</string>
+    <string name="game_cell_letter">Harf karesi, %1$s</string>
+    <string name="game_all_right_so_far">Şimdiye kadar hepsi doğru!</string>
+    <string name="game_some_wrong">Bazı harfler hatalı. Kontrol Et\'e bas.</string>
+    <string name="game_no_hints">Yardım hakkın kalmadı</string>
+    <string name="game_word_already_right">Bu kelime zaten doğru</string>
+    <string name="game_load_failed">Bölüm yüklenemedi.</string>
+    <string name="game_win_title">Harika!</string>
+    <string name="game_win_no_help">Hiç yardım almadan çözdün!</string>
+    <string name="game_continue">Devam</string>
+    <plurals name="game_wrong_letters">
+        <item quantity="one">%1$d harf hatalı</item>
+        <item quantity="other">%1$d harf hatalı</item>
+    </plurals>
+    <plurals name="game_win_hints">
+        <item quantity="one">%1$d harf açtın</item>
+        <item quantity="other">%1$d harf açtın</item>
+    </plurals>
 </resources>

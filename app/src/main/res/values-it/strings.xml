@@ -31,4 +31,30 @@
     <string name="world_cave">Grotta di cristallo</string>
     <string name="world_sea">Fondo del mare</string>
     <string name="world_sky">Regno del cielo</string>
+    <string name="game_back">Torna alla mappa</string>
+    <string name="game_check">Controlla</string>
+    <string name="game_hint_description">Rivela una lettera, %1$d aiuti rimasti</string>
+    <string name="game_previous_word">Parola precedente</string>
+    <string name="game_next_word">Parola successiva</string>
+    <string name="game_letter_count">%1$d lettere</string>
+    <string name="game_picture_clue">Cosa c’è nell’immagine?</string>
+    <string name="game_delete">Cancella</string>
+    <string name="game_cell_empty">Casella vuota</string>
+    <string name="game_cell_letter">Casella, %1$s</string>
+    <string name="game_all_right_so_far">Finora tutto giusto!</string>
+    <string name="game_some_wrong">Alcune lettere sono sbagliate. Tocca Controlla.</string>
+    <string name="game_no_hints">Aiuti finiti</string>
+    <string name="game_word_already_right">Questa parola è già giusta</string>
+    <string name="game_load_failed">Impossibile caricare il livello.</string>
+    <string name="game_win_title">Fantastico!</string>
+    <string name="game_win_no_help">Risolto senza aiuti!</string>
+    <string name="game_continue">Continua</string>
+    <plurals name="game_wrong_letters">
+        <item quantity="one">%1$d lettera è sbagliata</item>
+        <item quantity="other">%1$d lettere sono sbagliate</item>
+    </plurals>
+    <plurals name="game_win_hints">
+        <item quantity="one">Hai rivelato %1$d lettera</item>
+        <item quantity="other">Hai rivelato %1$d lettere</item>
+    </plurals>
 </resources>
