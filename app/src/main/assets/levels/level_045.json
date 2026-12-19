@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 45,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Color of the night", "tr": "Siyah", "es": "Negro", "pt": "Preto", "fr": "Noir", "de": "Schwarz", "it": "Nero"}, "answer": "BLACK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Red liquid in your body", "tr": "Kan", "es": "Sangre", "pt": "Sangue", "fr": "Sang", "de": "Blut", "it": "Sangue"}, "answer": "BLOOD", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Ice rock with a bright tail", "tr": "Kuyruklu yıldız", "es": "Cometa", "pt": "Cometa", "fr": "Comète", "de": "Komet", "it": "Cometa"}, "answer": "COMET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Jump into water head first", "tr": "Dalmak", "es": "Bucear", "pt": "Mergulhar", "fr": "Plonger", "de": "Tauchen", "it": "Tuffarsi"}, "answer": "DIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Study of nature with experiments", "tr": "Bilim", "es": "Ciencia", "pt": "Ciência", "fr": "Science", "de": "Wissenschaft", "it": "Scienza"}, "answer": "SCIENCE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "It shows the time", "tr": "Duvar saati", "es": "Reloj de pared", "pt": "Relógio de parede", "fr": "Horloge", "de": "Wanduhr", "it": "Orologio"}, "picture": "🕰️", "answer": "CLOCK", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "A king lives in it", "tr": "Kale (yapı)", "es": "Castillo", "pt": "Castelo", "fr": "Château", "de": "Burg", "it": "Castello"}, "picture": "🏰", "answer": "CASTLE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w08", "clues": {"en": "Pleasant smell", "tr": "Koku", "es": "Aroma", "pt": "Aroma", "fr": "Parfum", "de": "Duft", "it": "Profumo"}, "answer": "SCENT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Show with clowns and acrobats", "tr": "Sirk", "es": "Circo", "pt": "Circo", "fr": "Cirque", "de": "Zirkus", "it": "Circo"}, "picture": "🎪", "answer": "CIRCUS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w10", "clues": {"en": "A bird flies with it", "tr": "Kanat", "es": "Ala", "pt": "Asa", "fr": "Aile", "de": "Flügel", "it": "Ala"}, "answer": "WING", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
+    {"id": "w11", "clues": {"en": "Ready to eat, said of fruit", "tr": "Olgun", "es": "Maduro", "pt": "Maduro", "fr": "Mûr", "de": "Reif", "it": "Maturo"}, "answer": "RIPE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 3}, "startPosition": {"row": 9, "column": 4}}
+  ]
+}

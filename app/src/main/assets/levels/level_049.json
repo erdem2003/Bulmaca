@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "id": 49,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Take quickly", "tr": "Kapmak", "es": "Arrebatar", "pt": "Arrebatar", "fr": "Arracher", "de": "Schnappen", "it": "Strappare"}, "answer": "SNATCH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Joint between foot and leg", "tr": "Ayak bileği", "es": "Tobillo", "pt": "Tornozelo", "fr": "Cheville", "de": "Knöchel", "it": "Caviglia"}, "answer": "ANKLE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Time when you learn something", "tr": "Ders", "es": "Lección", "pt": "Lição", "fr": "Leçon", "de": "Unterricht", "it": "Lezione"}, "answer": "LESSON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Hard white part inside your body", "tr": "Kemik", "es": "Hueso", "pt": "Osso", "fr": "Os", "de": "Knochen", "it": "Osso"}, "picture": "🦴", "answer": "BONE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Go down under water", "tr": "Batmak", "es": "Hundirse", "pt": "Afundar", "fr": "Couler", "de": "Sinken", "it": "Affondare"}, "answer": "SINK", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 2, "column": 4}},
+    {"id": "w06", "clues": {"en": "Throw lightly", "tr": "Atmak", "es": "Lanzar", "pt": "Lançar", "fr": "Lancer", "de": "Werfen", "it": "Lanciare"}, "answer": "TOSS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Get smaller", "tr": "Küçülmek", "es": "Encoger", "pt": "Encolher", "fr": "Rétrécir", "de": "Schrumpfen", "it": "Restringersi"}, "answer": "SHRINK", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Thick string for climbing", "tr": "Halat", "es": "Cuerda", "pt": "Corda", "fr": "Corde", "de": "Seil", "it": "Corda"}, "answer": "ROPE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Person who writes books", "tr": "Yazar", "es": "Autor", "pt": "Autor", "fr": "Auteur", "de": "Autor", "it": "Autore"}, "answer": "AUTHOR", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w10", "clues": {"en": "Old and hard, said of bread", "tr": "Bayat", "es": "Duro", "pt": "Amanhecido", "fr": "Rassis", "de": "Altbacken", "it": "Raffermo"}, "answer": "STALE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 7, "column": 4}},
+    {"id": "w11", "clues": {"en": "You wear it around your waist", "tr": "Kemer", "es": "Cinturón", "pt": "Cinto", "fr": "Ceinture", "de": "Gürtel", "it": "Cintura"}, "answer": "BELT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w12", "clues": {"en": "Breathe out when sad or tired", "tr": "İç çekmek", "es": "Suspirar", "pt": "Suspirar", "fr": "Soupirer", "de": "Seufzen", "it": "Sospirare"}, "answer": "SIGH", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}},
+    {"id": "w13", "clues": {"en": "Person who brings food in a restaurant", "tr": "Garson", "es": "Camarero", "pt": "Garçom", "fr": "Serveur", "de": "Kellner", "it": "Cameriere"}, "answer": "WAITER", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+  ]
+}

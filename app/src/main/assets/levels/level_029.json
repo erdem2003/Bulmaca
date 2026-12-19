@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "id": 29,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Person who protects a place", "tr": "Bekçi", "es": "Guardia", "pt": "Guarda", "fr": "Garde", "de": "Wächter", "it": "Guardia"}, "answer": "GUARD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You press it to switch something on", "tr": "Düğme", "es": "Botón", "pt": "Botão", "fr": "Bouton", "de": "Knopf", "it": "Pulsante"}, "answer": "BUTTON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Opposite of south", "tr": "Kuzey", "es": "Norte", "pt": "Norte", "fr": "Nord", "de": "Norden", "it": "Nord"}, "answer": "NORTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Long narrow top of hills", "tr": "Sırt", "es": "Cresta", "pt": "Crista", "fr": "Crête", "de": "Grat", "it": "Cresta"}, "answer": "RIDGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "You hit it to make music", "tr": "Davul", "es": "Tambor", "pt": "Tambor", "fr": "Tambour", "de": "Trommel", "it": "Tamburo"}, "picture": "🥁", "answer": "DRUM", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Paths with only one way out", "tr": "Labirent", "es": "Laberinto", "pt": "Labirinto", "fr": "Labyrinthe", "de": "Labyrinth", "it": "Labirinto"}, "answer": "MAZE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Strange", "tr": "Tuhaf", "es": "Extraño", "pt": "Estranho", "fr": "Bizarre", "de": "Seltsam", "it": "Strano"}, "answer": "ODD", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w08", "clues": {"en": "Foot of a dog or a cat", "tr": "Pati", "es": "Pata", "pt": "Pata", "fr": "Patte", "de": "Pfote", "it": "Zampa"}, "picture": "🐾", "answer": "PAW", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w09", "clues": {"en": "Short text that often rhymes", "tr": "Şiir", "es": "Poema", "pt": "Poema", "fr": "Poème", "de": "Gedicht", "it": "Poesia"}, "answer": "POEM", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w10", "clues": {"en": "Small hard seed like wheat", "tr": "Tahıl", "es": "Grano", "pt": "Grão", "fr": "Grain", "de": "Korn", "it": "Grano"}, "answer": "GRAIN", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w11", "clues": {"en": "Make a hole in the ground", "tr": "Kazmak", "es": "Cavar", "pt": "Cavar", "fr": "Creuser", "de": "Graben", "it": "Scavare"}, "answer": "DIG", "direction": "DOWN", "cluePosition": {"row": 7, "column": 4}, "startPosition": {"row": 8, "column": 4}},
+    {"id": "w12", "clues": {"en": "Living free in nature", "tr": "Yabani", "es": "Salvaje", "pt": "Selvagem", "fr": "Sauvage", "de": "Wild", "it": "Selvaggio"}, "answer": "WILD", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w13", "clues": {"en": "Something good and cheap", "tr": "Kelepir", "es": "Ganga", "pt": "Pechincha", "fr": "Affaire", "de": "Schnäppchen", "it": "Affare"}, "answer": "BARGAIN", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 10, "column": 1}}
+  ]
+}

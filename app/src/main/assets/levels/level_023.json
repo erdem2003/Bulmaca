@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 23,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Instructions for cooking a dish", "tr": "Tarif", "es": "Receta", "pt": "Receita", "fr": "Recette", "de": "Rezept", "it": "Ricetta"}, "answer": "RECIPE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Real, not fake", "tr": "Gerçek", "es": "Genuino", "pt": "Genuíno", "fr": "Authentique", "de": "Echt", "it": "Autentico"}, "answer": "GENUINE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Top of a mountain", "tr": "Zirve", "es": "Cumbre", "pt": "Cume", "fr": "Sommet", "de": "Gipfel", "it": "Vetta"}, "answer": "SUMMIT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Heavy hook that holds a ship still", "tr": "Çapa", "es": "Ancla", "pt": "Âncora", "fr": "Ancre", "de": "Anker", "it": "Ancora"}, "picture": "⚓", "answer": "ANCHOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Look hard without blinking", "tr": "Dik dik bakmak", "es": "Mirar fijamente", "pt": "Encarar", "fr": "Fixer", "de": "Anstarren", "it": "Fissare"}, "answer": "STARE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "Very warm", "tr": "Sıcak", "es": "Caliente", "pt": "Quente", "fr": "Chaud", "de": "Heiß", "it": "Caldo"}, "answer": "HOT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "Where the sun goes down", "tr": "Batı", "es": "Oeste", "pt": "Oeste", "fr": "Ouest", "de": "Westen", "it": "Ovest"}, "answer": "WEST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Earth that plants grow in", "tr": "Toprak", "es": "Tierra", "pt": "Solo", "fr": "Terre", "de": "Erde", "it": "Terra"}, "answer": "SOIL", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Person who works on a ship", "tr": "Denizci", "es": "Marinero", "pt": "Marinheiro", "fr": "Marin", "de": "Seemann", "it": "Marinaio"}, "answer": "SAILOR", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "Container made of card", "tr": "Kutu", "es": "Caja", "pt": "Caixa", "fr": "Boîte", "de": "Kiste", "it": "Scatola"}, "picture": "📦", "answer": "BOX", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 6, "column": 4}}
+  ]
+}

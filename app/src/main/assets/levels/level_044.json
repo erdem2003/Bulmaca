@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 44,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Your face goes red from shyness", "tr": "Kızarmak", "es": "Sonrojarse", "pt": "Corar", "fr": "Rougir", "de": "Erröten", "it": "Arrossire"}, "answer": "BLUSH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w02", "clues": {"en": "A girl in your family", "tr": "Kız kardeş", "es": "Hermana", "pt": "Irmã", "fr": "Sœur", "de": "Schwester", "it": "Sorella"}, "answer": "SISTER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Very tall person in stories", "tr": "Dev", "es": "Gigante", "pt": "Gigante", "fr": "Géant", "de": "Riese", "it": "Gigante"}, "answer": "GIANT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w04", "clues": {"en": "Name of a book", "tr": "Başlık", "es": "Título", "pt": "Título", "fr": "Titre", "de": "Titel", "it": "Titolo"}, "answer": "TITLE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 4}, "startPosition": {"row": 2, "column": 4}},
+    {"id": "w05", "clues": {"en": "Make longer by pulling", "tr": "Germek", "es": "Estirar", "pt": "Esticar", "fr": "Étirer", "de": "Dehnen", "it": "Allungare"}, "answer": "STRETCH", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "Desert plant with spines", "tr": "Kaktüs", "es": "Cactus", "pt": "Cacto", "fr": "Cactus", "de": "Kaktus", "it": "Cactus"}, "picture": "🌵", "answer": "CACTUS", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w07", "clues": {"en": "It rubs out pencil marks", "tr": "Silgi", "es": "Goma", "pt": "Borracha", "fr": "Gomme", "de": "Radiergummi", "it": "Gomma"}, "answer": "ERASER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Water on your skin when you are hot", "tr": "Ter", "es": "Sudor", "pt": "Suor", "fr": "Sueur", "de": "Schweiß", "it": "Sudore"}, "answer": "SWEAT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "Travel around with no plan", "tr": "Gezinmek", "es": "Vagar", "pt": "Perambular", "fr": "Errer", "de": "Umherziehen", "it": "Girovagare"}, "answer": "ROAM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w10", "clues": {"en": "Beautiful and stylish", "tr": "Zarif", "es": "Elegante", "pt": "Elegante", "fr": "Élégant", "de": "Elegant", "it": "Elegante"}, "answer": "ELEGANT", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w11", "clues": {"en": "Thin fog", "tr": "Pus", "es": "Bruma", "pt": "Névoa", "fr": "Brume", "de": "Dunst", "it": "Foschia"}, "answer": "MIST", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 35,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Thick cloth on the floor", "tr": "Halı", "es": "Alfombra", "pt": "Tapete", "fr": "Tapis", "de": "Teppich", "it": "Tappeto"}, "answer": "CARPET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Long moving water", "tr": "Nehir", "es": "Río", "pt": "Rio", "fr": "Rivière", "de": "Fluss", "it": "Fiume"}, "answer": "RIVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Dark and sad", "tr": "Kasvetli", "es": "Sombrío", "pt": "Sombrio", "fr": "Lugubre", "de": "Düster", "it": "Cupo"}, "answer": "GLOOMY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "A little cold", "tr": "Serin", "es": "Fresco", "pt": "Fresco", "fr": "Frisquet", "de": "Kühl", "it": "Freddino"}, "answer": "CHILLY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Color of a tomato", "tr": "Kırmızı", "es": "Rojo", "pt": "Vermelho", "fr": "Rouge", "de": "Rot", "it": "Rosso"}, "answer": "RED", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "Old stone tomb in Egypt", "tr": "Piramit", "es": "Pirámide", "pt": "Pirâmide", "fr": "Pyramide", "de": "Pyramide", "it": "Piramide"}, "answer": "PYRAMID", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w07", "clues": {"en": "Paper that shows roads and towns", "tr": "Harita", "es": "Mapa", "pt": "Mapa", "fr": "Carte", "de": "Landkarte", "it": "Mappa"}, "picture": "🗺️", "answer": "MAP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w08", "clues": {"en": "Group that plays together", "tr": "Takım", "es": "Equipo", "pt": "Equipe", "fr": "Équipe", "de": "Mannschaft", "it": "Squadra"}, "answer": "TEAM", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w09", "clues": {"en": "Desert animal with a stinging tail", "tr": "Akrep", "es": "Escorpión", "pt": "Escorpião", "fr": "Scorpion", "de": "Skorpion", "it": "Scorpione"}, "picture": "🦂", "answer": "SCORPION", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

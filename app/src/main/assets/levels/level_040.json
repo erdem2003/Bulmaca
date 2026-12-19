@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 40,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Move slowly from side to side", "tr": "Sallanmak", "es": "Balancearse", "pt": "Balançar", "fr": "Se balancer", "de": "Schwanken", "it": "Ondeggiare"}, "answer": "SWAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Break into many pieces", "tr": "Paramparça olmak", "es": "Romperse", "pt": "Estilhaçar", "fr": "Éclater", "de": "Zersplittern", "it": "Frantumarsi"}, "answer": "SHATTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w03", "clues": {"en": "One hundred years", "tr": "Yüzyıl", "es": "Siglo", "pt": "Século", "fr": "Siècle", "de": "Jahrhundert", "it": "Secolo"}, "answer": "CENTURY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Speak very quietly", "tr": "Fısıldamak", "es": "Susurrar", "pt": "Sussurrar", "fr": "Chuchoter", "de": "Flüstern", "it": "Sussurrare"}, "answer": "WHISPER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Fun meeting with music and food", "tr": "Parti", "es": "Fiesta", "pt": "Festa", "fr": "Fête", "de": "Party", "it": "Festa"}, "picture": "🎉", "answer": "PARTY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Huge home of a king", "tr": "Saray", "es": "Palacio", "pt": "Palácio", "fr": "Palais", "de": "Palast", "it": "Palazzo"}, "answer": "PALACE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 4, "column": 2}},
+    {"id": "w07", "clues": {"en": "Lamp you can carry", "tr": "Fener", "es": "Farol", "pt": "Lampião", "fr": "Lanterne", "de": "Laterne", "it": "Lanterna"}, "picture": "🏮", "answer": "LANTERN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Hard, it does not bend", "tr": "Katı", "es": "Rígido", "pt": "Rígido", "fr": "Rigide", "de": "Starr", "it": "Rigido"}, "answer": "RIGID", "direction": "DOWN", "cluePosition": {"row": 6, "column": 7}, "startPosition": {"row": 7, "column": 7}},
+    {"id": "w09", "clues": {"en": "Tiny magic person with wings", "tr": "Peri", "es": "Hada", "pt": "Fada", "fr": "Fée", "de": "Fee", "it": "Fata"}, "picture": "🧚", "answer": "FAIRY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w10", "clues": {"en": "Day when two people get married", "tr": "Düğün", "es": "Boda", "pt": "Casamento", "fr": "Mariage", "de": "Hochzeit", "it": "Matrimonio"}, "answer": "WEDDING", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}},
+    {"id": "w11", "clues": {"en": "Too much water over the land", "tr": "Sel", "es": "Inundación", "pt": "Enchente", "fr": "Inondation", "de": "Überschwemmung", "it": "Alluvione"}, "answer": "FLOOD", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 2}, "startPosition": {"row": 11, "column": 3}}
+  ]
+}

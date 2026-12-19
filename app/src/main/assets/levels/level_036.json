@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 36,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Prize for the winner of a race", "tr": "Madalya", "es": "Medalla", "pt": "Medalha", "fr": "Médaille", "de": "Medaille", "it": "Medaglia"}, "picture": "🏅", "answer": "MEDAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Great happiness", "tr": "Sevinç", "es": "Deleite", "pt": "Deleite", "fr": "Délice", "de": "Freude", "it": "Delizia"}, "answer": "DELIGHT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "The coldest season", "tr": "Kış", "es": "Invierno", "pt": "Inverno", "fr": "Hiver", "de": "Kalte Jahreszeit", "it": "Inverno"}, "answer": "WINTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Very, very small", "tr": "Minik", "es": "Diminuto", "pt": "Minúsculo", "fr": "Minuscule", "de": "Winzig", "it": "Minuscolo"}, "answer": "TINY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Being very careful", "tr": "Dikkat", "es": "Precaución", "pt": "Cautela", "fr": "Prudence", "de": "Vorsicht", "it": "Cautela"}, "answer": "CAUTION", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Part that makes a car move", "tr": "Motor", "es": "Motor", "pt": "Motor", "fr": "Moteur", "de": "Motor", "it": "Motore"}, "answer": "ENGINE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w07", "clues": {"en": "Animal hunted for food", "tr": "Av", "es": "Presa", "pt": "Presa", "fr": "Proie", "de": "Beute", "it": "Preda"}, "answer": "PREY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Contest to see who is fastest", "tr": "Yarış", "es": "Carrera", "pt": "Corrida", "fr": "Course", "de": "Rennen", "it": "Gara"}, "answer": "RACE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w09", "clues": {"en": "Clever and funny", "tr": "Esprili", "es": "Ingenioso", "pt": "Espirituoso", "fr": "Spirituel", "de": "Witzig", "it": "Arguto"}, "answer": "WITTY", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w10", "clues": {"en": "Sharp nail of a cat", "tr": "Pençe", "es": "Garra", "pt": "Garra", "fr": "Griffe", "de": "Kralle", "it": "Artiglio"}, "answer": "CLAW", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w11", "clues": {"en": "Brown nut you can roast", "tr": "Kestane", "es": "Castaña", "pt": "Castanha", "fr": "Châtaigne", "de": "Kastanie", "it": "Castagna"}, "picture": "🌰", "answer": "CHESTNUT", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

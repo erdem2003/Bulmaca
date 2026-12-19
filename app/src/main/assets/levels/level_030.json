@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "id": 30,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Sweet or salty, for example", "tr": "Tat", "es": "Sabor", "pt": "Sabor", "fr": "Goût", "de": "Geschmack", "it": "Gusto"}, "answer": "TASTE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Exactly right", "tr": "Kesin", "es": "Preciso", "pt": "Preciso", "fr": "Précis", "de": "Genau", "it": "Preciso"}, "answer": "ACCURATE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Floor of a ship", "tr": "Güverte", "es": "Cubierta", "pt": "Convés", "fr": "Pont", "de": "Deck", "it": "Ponte"}, "answer": "DECK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "A plant grows from it", "tr": "Tohum", "es": "Semilla", "pt": "Semente", "fr": "Graine", "de": "Samen", "it": "Seme"}, "answer": "SEED", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "People who work on a ship", "tr": "Mürettebat", "es": "Tripulación", "pt": "Tripulação", "fr": "Équipage", "de": "Besatzung", "it": "Equipaggio"}, "answer": "CREW", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 2, "column": 4}},
+    {"id": "w06", "clues": {"en": "Soft hair of an animal", "tr": "Kürk", "es": "Pelaje", "pt": "Pelo", "fr": "Fourrure", "de": "Fell", "it": "Pelliccia"}, "answer": "FUR", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "You climb up on it", "tr": "El merdiveni", "es": "Escalera de mano", "pt": "Escada de mão", "fr": "Échelle", "de": "Leiter", "it": "Scala a pioli"}, "answer": "LADDER", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w08", "clues": {"en": "Long animal with no legs", "tr": "Yılan", "es": "Serpiente", "pt": "Cobra", "fr": "Serpent", "de": "Schlange", "it": "Serpente"}, "picture": "🐍", "answer": "SNAKE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "Look carefully for something", "tr": "Aramak", "es": "Buscar", "pt": "Procurar", "fr": "Chercher", "de": "Suchen", "it": "Cercare"}, "answer": "SEARCH", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w10", "clues": {"en": "Sweet fruit spread for bread", "tr": "Reçel", "es": "Mermelada", "pt": "Geleia", "fr": "Confiture", "de": "Marmelade", "it": "Marmellata"}, "answer": "JAM", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w11", "clues": {"en": "Save from danger", "tr": "Kurtarmak", "es": "Rescatar", "pt": "Resgatar", "fr": "Secourir", "de": "Retten", "it": "Salvare"}, "answer": "RESCUE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
+    {"id": "w12", "clues": {"en": "Sound that comes back to you", "tr": "Yankı", "es": "Eco", "pt": "Eco", "fr": "Écho", "de": "Echo", "it": "Eco"}, "answer": "ECHO", "direction": "DOWN", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}},
+    {"id": "w13", "clues": {"en": "Brave person everyone admires", "tr": "Kahraman", "es": "Héroe", "pt": "Herói", "fr": "Héros", "de": "Held", "it": "Eroe"}, "picture": "🦸", "answer": "HERO", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

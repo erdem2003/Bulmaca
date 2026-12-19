@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 32,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Pay no attention to", "tr": "Umursamamak", "es": "Ignorar", "pt": "Ignorar", "fr": "Ignorer", "de": "Ignorieren", "it": "Ignorare"}, "answer": "IGNORE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Wanting more than you need", "tr": "Açgözlü", "es": "Codicioso", "pt": "Ganancioso", "fr": "Avide", "de": "Gierig", "it": "Avido"}, "answer": "GREEDY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Small sweet biscuit", "tr": "Kurabiye", "es": "Galleta", "pt": "Biscoito", "fr": "Biscuit", "de": "Keks", "it": "Biscotto"}, "picture": "🍪", "answer": "COOKIE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Soft, furry orange fruit", "tr": "Şeftali", "es": "Melocotón", "pt": "Pêssego", "fr": "Pêche", "de": "Pfirsich", "it": "Pesca"}, "picture": "🍑", "answer": "PEACH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Hard mouth of a bird", "tr": "Gaga", "es": "Pico", "pt": "Bico", "fr": "Bec", "de": "Schnabel", "it": "Becco"}, "answer": "BEAK", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Strong, not easy to break", "tr": "Sağlam", "es": "Robusto", "pt": "Robusto", "fr": "Robuste", "de": "Stabil", "it": "Robusto"}, "answer": "STURDY", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w07", "clues": {"en": "Pet that says meow", "tr": "Kedi", "es": "Gato", "pt": "Gato", "fr": "Chat", "de": "Katze", "it": "Gatto"}, "picture": "🐱", "answer": "CAT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w08", "clues": {"en": "Colored cloth of a country", "tr": "Bayrak", "es": "Bandera", "pt": "Bandeira", "fr": "Drapeau", "de": "Flagge", "it": "Bandiera"}, "answer": "FLAG", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w09", "clues": {"en": "Land between mountains", "tr": "Vadi", "es": "Valle", "pt": "Vale", "fr": "Vallée", "de": "Tal", "it": "Valle"}, "answer": "VALLEY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w10", "clues": {"en": "Old story about heroes", "tr": "Efsane", "es": "Leyenda", "pt": "Lenda", "fr": "Légende", "de": "Sage", "it": "Leggenda"}, "answer": "LEGEND", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}}
+  ]
+}

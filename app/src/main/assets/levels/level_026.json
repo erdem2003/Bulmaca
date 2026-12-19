@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 26,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Old building for prayer", "tr": "Tapınak", "es": "Templo", "pt": "Templo", "fr": "Temple", "de": "Tempel", "it": "Tempio"}, "answer": "TEMPLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Paper you get after paying", "tr": "Fiş", "es": "Recibo", "pt": "Recibo", "fr": "Reçu", "de": "Quittung", "it": "Scontrino"}, "answer": "RECEIPT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Close one eye quickly", "tr": "Göz kırpmak", "es": "Guiñar", "pt": "Piscar", "fr": "Cligner", "de": "Zwinkern", "it": "Ammiccare"}, "answer": "WINK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Tall plant", "tr": "Ağaç", "es": "Árbol", "pt": "Árvore", "fr": "Arbre", "de": "Baum", "it": "Albero"}, "picture": "🌳", "answer": "TREE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w05", "clues": {"en": "Shine with tiny flashes", "tr": "Parıldamak", "es": "Destellar", "pt": "Cintilar", "fr": "Scintiller", "de": "Funkeln", "it": "Scintillare"}, "answer": "SPARKLE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Fix something broken", "tr": "Tamir etmek", "es": "Reparar", "pt": "Consertar", "fr": "Réparer", "de": "Reparieren", "it": "Riparare"}, "answer": "REPAIR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Colored liquid for pictures", "tr": "Boya", "es": "Pintura", "pt": "Tinta", "fr": "Peinture", "de": "Farbe", "it": "Pittura"}, "answer": "PAINT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "Very quick", "tr": "Süratli", "es": "Rápido", "pt": "Rápido", "fr": "Rapide", "de": "Schnell", "it": "Rapido"}, "answer": "RAPID", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w09", "clues": {"en": "Sweet food for a birthday", "tr": "Pasta", "es": "Pastel", "pt": "Bolo", "fr": "Gâteau", "de": "Torte", "it": "Torta"}, "picture": "🎂", "answer": "CAKE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w10", "clues": {"en": "Baked dish with fruit inside", "tr": "Turta", "es": "Tarta", "pt": "Torta", "fr": "Tarte", "de": "Obstkuchen", "it": "Crostata"}, "picture": "🥧", "answer": "PIE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w11", "clues": {"en": "Small road through a field", "tr": "Patika", "es": "Sendero", "pt": "Trilha", "fr": "Sentier", "de": "Pfad", "it": "Sentiero"}, "answer": "PATH", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w12", "clues": {"en": "Knowing a lot from life", "tr": "Bilge", "es": "Sabio", "pt": "Sábio", "fr": "Sage", "de": "Weise", "it": "Saggio"}, "answer": "WISE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 3}, "startPosition": {"row": 8, "column": 4}}
+  ]
+}

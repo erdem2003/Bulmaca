@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "id": 50,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Cloth", "tr": "Kumaş", "es": "Tela", "pt": "Tecido", "fr": "Tissu", "de": "Stoff", "it": "Tessuto"}, "answer": "FABRIC", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "So dry that nothing grows", "tr": "Çorak", "es": "Árido", "pt": "Árido", "fr": "Aride", "de": "Karg", "it": "Arido"}, "answer": "BARREN", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Smelling nice", "tr": "Mis kokulu", "es": "Fragante", "pt": "Perfumado", "fr": "Parfumé", "de": "Duftend", "it": "Profumato"}, "answer": "FRAGRANT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Time that is still to come", "tr": "Gelecek", "es": "Futuro", "pt": "Futuro", "fr": "Futur", "de": "Zukunft", "it": "Futuro"}, "answer": "FUTURE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w05", "clues": {"en": "Present", "tr": "Hediye", "es": "Regalo", "pt": "Presente", "fr": "Cadeau", "de": "Geschenk", "it": "Regalo"}, "picture": "🎁", "answer": "GIFT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Move quietly so nobody sees", "tr": "Gizlice girmek", "es": "Escabullirse", "pt": "Esgueirar-se", "fr": "Se faufiler", "de": "Schleichen", "it": "Sgattaiolare"}, "answer": "SNEAK", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w07", "clues": {"en": "Land next to the sea", "tr": "Sahil", "es": "Costa", "pt": "Costa", "fr": "Côte", "de": "Küste", "it": "Costa"}, "answer": "COAST", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Tied part of a rope", "tr": "Düğüm", "es": "Nudo", "pt": "Nó", "fr": "Nœud", "de": "Knoten", "it": "Nodo"}, "answer": "KNOT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w09", "clues": {"en": "Green place with water in a desert", "tr": "Vaha", "es": "Oasis", "pt": "Oásis", "fr": "Oasis", "de": "Oase", "it": "Oasi"}, "answer": "OASIS", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w10", "clues": {"en": "Big test at school", "tr": "Sınav", "es": "Examen", "pt": "Exame", "fr": "Examen", "de": "Prüfung", "it": "Esame"}, "answer": "EXAM", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 8, "column": 6}},
+    {"id": "w11", "clues": {"en": "You cover your face with it", "tr": "Maske", "es": "Máscara", "pt": "Máscara", "fr": "Masque", "de": "Maske", "it": "Maschera"}, "picture": "🎭", "answer": "MASK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w12", "clues": {"en": "Seven days", "tr": "Hafta", "es": "Semana", "pt": "Semana", "fr": "Semaine", "de": "Woche", "it": "Settimana"}, "answer": "WEEK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 3}, "startPosition": {"row": 8, "column": 4}},
+    {"id": "w13", "clues": {"en": "Take hold of quickly", "tr": "Yakalamak", "es": "Coger", "pt": "Pegar", "fr": "Attraper", "de": "Packen", "it": "Prendere"}, "answer": "GRAB", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 4}, "startPosition": {"row": 10, "column": 4}},
+    {"id": "w14", "clues": {"en": "Run very fast for a short way", "tr": "Fırlamak", "es": "Lanzarse", "pt": "Disparar", "fr": "Foncer", "de": "Sausen", "it": "Scattare"}, "answer": "DASH", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+  ]
+}

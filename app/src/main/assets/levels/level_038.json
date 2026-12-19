@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 38,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "It gives power to a toy", "tr": "Pil", "es": "Pila", "pt": "Pilha", "fr": "Pile", "de": "Batterie", "it": "Batteria"}, "answer": "BATTERY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "White drink from cows", "tr": "Süt", "es": "Leche", "pt": "Leite", "fr": "Lait", "de": "Milch", "it": "Latte"}, "picture": "🥛", "answer": "MILK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w03", "clues": {"en": "Not wild, friendly to people", "tr": "Evcil", "es": "Manso", "pt": "Manso", "fr": "Apprivoisé", "de": "Zahm", "it": "Addomesticato"}, "answer": "TAME", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w04", "clues": {"en": "Sweet food after dinner", "tr": "Tatlı", "es": "Postre", "pt": "Sobremesa", "fr": "Dessert", "de": "Nachtisch", "it": "Dolce"}, "answer": "DESSERT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w05", "clues": {"en": "Yellow fat you put on bread", "tr": "Tereyağı", "es": "Mantequilla", "pt": "Manteiga", "fr": "Beurre", "de": "Butter", "it": "Burro"}, "picture": "🧈", "answer": "BUTTER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "Break into parts", "tr": "Bölmek", "es": "Dividir", "pt": "Dividir", "fr": "Diviser", "de": "Teilen", "it": "Dividere"}, "answer": "SPLIT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Precious stone", "tr": "Mücevher", "es": "Joya", "pt": "Joia", "fr": "Bijou", "de": "Juwel", "it": "Gioiello"}, "answer": "JEWEL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Something nobody can explain", "tr": "Gizem", "es": "Misterio", "pt": "Mistério", "fr": "Mystère", "de": "Geheimnis", "it": "Mistero"}, "answer": "MYSTERY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w09", "clues": {"en": "Green animal that jumps and croaks", "tr": "Kurbağa", "es": "Rana", "pt": "Sapo", "fr": "Grenouille", "de": "Frosch", "it": "Rana"}, "picture": "🐸", "answer": "FROG", "direction": "DOWN", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w10", "clues": {"en": "What a brave person has", "tr": "Cesaret", "es": "Valor", "pt": "Coragem", "fr": "Courage", "de": "Mut", "it": "Coraggio"}, "answer": "COURAGE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

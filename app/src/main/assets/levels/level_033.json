@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 33,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Winning a game or a battle", "tr": "Zafer", "es": "Victoria", "pt": "Vitória", "fr": "Victoire", "de": "Sieg", "it": "Vittoria"}, "answer": "VICTORY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "White powder for making bread", "tr": "Un", "es": "Harina", "pt": "Farinha", "fr": "Farine", "de": "Mehl", "it": "Farina"}, "answer": "FLOUR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Disappear suddenly", "tr": "Kaybolmak", "es": "Desvanecerse", "pt": "Sumir", "fr": "Disparaître", "de": "Verschwinden", "it": "Svanire"}, "answer": "VANISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Sad to be without friends", "tr": "Yalnız (üzgün)", "es": "Solitario", "pt": "Solitário", "fr": "Solitaire", "de": "Einsam", "it": "Solitario"}, "answer": "LONELY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Mountain that throws out fire", "tr": "Yanardağ", "es": "Volcán", "pt": "Vulcão", "fr": "Volcan", "de": "Vulkan", "it": "Vulcano"}, "picture": "🌋", "answer": "VOLCANO", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Join together", "tr": "Birleşmek", "es": "Unir", "pt": "Unir", "fr": "Unir", "de": "Vereinen", "it": "Unire"}, "answer": "UNITE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Hold tightly", "tr": "Kavramak", "es": "Agarrar", "pt": "Agarrar", "fr": "Saisir", "de": "Ergreifen", "it": "Afferrare"}, "answer": "GRASP", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Give one thing for another", "tr": "Değiş tokuş etmek", "es": "Intercambiar", "pt": "Trocar", "fr": "Échanger", "de": "Tauschen", "it": "Scambiare"}, "answer": "SWAP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "Tree that grows on hot beaches", "tr": "Palmiye", "es": "Palmera", "pt": "Palmeira", "fr": "Palmier", "de": "Palme", "it": "Palma"}, "picture": "🌴", "answer": "PALM", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 6, "column": 6}},
+    {"id": "w10", "clues": {"en": "Wax light with a flame", "tr": "Mum", "es": "Vela", "pt": "Vela", "fr": "Bougie", "de": "Kerze", "it": "Candela"}, "picture": "🕯️", "answer": "CANDLE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 8, "column": 2}}
+  ]
+}

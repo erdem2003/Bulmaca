@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 48,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Big special meal", "tr": "Ziyafet", "es": "Banquete", "pt": "Banquete", "fr": "Festin", "de": "Festmahl", "it": "Banchetto"}, "answer": "FEAST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Calm salt lake by the sea", "tr": "Lagün", "es": "Laguna", "pt": "Lagoa", "fr": "Lagune", "de": "Lagune", "it": "Laguna"}, "answer": "LAGOON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Colorful bird that can talk", "tr": "Papağan", "es": "Loro", "pt": "Papagaio", "fr": "Perroquet", "de": "Papagei", "it": "Pappagallo"}, "answer": "PARROT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "High body heat when you are ill", "tr": "Ateş", "es": "Fiebre", "pt": "Febre", "fr": "Fièvre", "de": "Fieber", "it": "Febbre"}, "picture": "🤒", "answer": "FEVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "When the moon hides the sun", "tr": "Tutulma", "es": "Eclipse", "pt": "Eclipse", "fr": "Éclipse", "de": "Finsternis", "it": "Eclissi"}, "answer": "ECLIPSE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Sweet white powder", "tr": "Şeker", "es": "Azúcar", "pt": "Açúcar", "fr": "Sucre", "de": "Zucker", "it": "Zucchero"}, "answer": "SUGAR", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "One of two children born together", "tr": "İkiz", "es": "Gemelo", "pt": "Gêmeo", "fr": "Jumeau", "de": "Zwilling", "it": "Gemello"}, "answer": "TWIN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Make cloth from threads", "tr": "Dokumak", "es": "Tejer", "pt": "Tecer", "fr": "Tisser", "de": "Weben", "it": "Tessere"}, "answer": "WEAVE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w09", "clues": {"en": "Children play with it", "tr": "Oyuncak", "es": "Juguete", "pt": "Brinquedo", "fr": "Jouet", "de": "Spielzeug", "it": "Giocattolo"}, "picture": "🧸", "answer": "TOY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w10", "clues": {"en": "Short funny story", "tr": "Şaka", "es": "Chiste", "pt": "Piada", "fr": "Blague", "de": "Witz", "it": "Barzelletta"}, "answer": "JOKE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 7, "column": 4}},
+    {"id": "w11", "clues": {"en": "Rubber bag full of air", "tr": "Balon", "es": "Globo", "pt": "Balão", "fr": "Ballon", "de": "Luftballon", "it": "Palloncino"}, "picture": "🎈", "answer": "BALLOON", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
+    {"id": "w12", "clues": {"en": "Soft and easy to cut", "tr": "Yumuşak", "es": "Tierno", "pt": "Macio", "fr": "Tendre", "de": "Zart", "it": "Tenero"}, "answer": "TENDER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

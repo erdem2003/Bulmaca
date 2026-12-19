@@ -293,3 +293,323 @@ DUSK|B2|Time when the day gets dark|Alacakaranlık|Anochecer|Anoitecer|Crépuscu
 FROST|B2|Thin white ice on the grass|Kırağı|Escarcha|Geada|Givre|Raureif|Brina|
 MEADOW|B2|Field full of grass and flowers|Çayır|Prado|Prado|Prairie|Wiese|Prato|
 BOULDER|B2|Very big rock|Kaya parçası|Roca|Rocha|Rocher|Felsbrocken|Masso|
+BANANA|A2|Long yellow fruit|Muz|Plátano|Banana|Banane|Banane|Banana|🍌
+LEMON|A2|Sour yellow fruit|Limon|Limón|Limão|Citron|Zitrone|Limone|🍋
+CHERRY|A2|Small red fruit with a stone|Kiraz|Cereza|Cereja|Cerise|Kirsche|Ciliegia|🍒
+GRAPE|A2|Small round fruit that grows in bunches|Üzüm|Uva|Uva|Raisin|Traube|Uva|🍇
+PEACH|A2|Soft, furry orange fruit|Şeftali|Melocotón|Pêssego|Pêche|Pfirsich|Pesca|🍑
+CAKE|A2|Sweet food for a birthday|Pasta|Pastel|Bolo|Gâteau|Torte|Torta|🎂
+CANDY|A2|Small sweet from a shop|Şekerleme|Caramelo|Bala|Bonbon|Bonbon|Caramella|🍬
+COOKIE|A2|Small sweet biscuit|Kurabiye|Galleta|Biscoito|Biscuit|Keks|Biscotto|🍪
+BUTTER|A2|Yellow fat you put on bread|Tereyağı|Mantequilla|Manteiga|Beurre|Butter|Burro|🧈
+SUGAR|A2|Sweet white powder|Şeker|Azúcar|Açúcar|Sucre|Zucker|Zucchero|
+JUICE|A2|Drink made from fruit|Meyve suyu|Zumo|Suco|Jus|Saft|Succo|🧃
+PIE|A2|Baked dish with fruit inside|Turta|Tarta|Torta|Tarte|Obstkuchen|Crostata|🥧
+JAM|A2|Sweet fruit spread for bread|Reçel|Mermelada|Geleia|Confiture|Marmelade|Marmellata|
+SAND|A2|The beach is covered with it|Kum|Arena|Areia|Sable|Sand|Sabbia|
+WAVE|A2|Water that rolls onto the beach|Dalga|Ola|Onda|Vague|Welle|Onda|🌊
+CRAB|A2|Sea animal that walks sideways|Yengeç|Cangrejo|Caranguejo|Crabe|Krabbe|Granchio|🦀
+SHARK|A2|Big fish with sharp teeth|Köpekbalığı|Tiburón|Tubarão|Requin|Hai|Squalo|🦈
+DOLPHIN|A2|Clever sea animal that jumps|Yunus|Delfín|Golfinho|Dauphin|Delfin|Delfino|🐬
+MONKEY|A2|Animal that swings in trees|Maymun|Mono|Macaco|Singe|Affe|Scimmia|🐒
+FROG|A2|Green animal that jumps and croaks|Kurbağa|Rana|Sapo|Grenouille|Frosch|Rana|🐸
+SNAKE|A2|Long animal with no legs|Yılan|Serpiente|Cobra|Serpent|Schlange|Serpente|🐍
+PALM|A2|Tree that grows on hot beaches|Palmiye|Palmera|Palmeira|Palmier|Palme|Palma|🌴
+SUNNY|A2|With lots of sunshine|Güneşli|Soleado|Ensolarado|Ensoleillé|Sonnig|Soleggiato|
+WARM|A2|A little hot|Ilık|Templado|Morno|Tiède|Warm|Tiepido|
+CAMERA|A2|You take photos with it|Kamera|Cámara|Câmera|Appareil photo|Kamera|Fotocamera|📷
+TICKET|A2|Paper you need to get on a train|Bilet|Billete|Bilhete|Billet|Fahrkarte|Biglietto|🎫
+MAP|A2|Paper that shows roads and towns|Harita|Mapa|Mapa|Carte|Landkarte|Mappa|🗺️
+BOX|A2|Container made of card|Kutu|Caja|Caixa|Boîte|Kiste|Scatola|📦
+ROPE|A2|Thick string for climbing|Halat|Cuerda|Corda|Corde|Seil|Corda|
+SALAD|A2|Dish of cold vegetables|Salata|Ensalada|Salada|Salade|Salat|Insalata|🥗
+OCEAN|A2|Very large sea|Okyanus|Océano|Oceano|Océan|Ozean|Oceano|
+GOLD|A2|Yellow precious metal|Altın|Oro|Ouro|Or|Gold|Oro|
+NORTH|A2|Opposite of south|Kuzey|Norte|Norte|Nord|Norden|Nord|
+SOUTH|A2|Opposite of north|Güney|Sur|Sul|Sud|Süden|Sud|
+WEST|A2|Where the sun goes down|Batı|Oeste|Oeste|Ouest|Westen|Ovest|
+FORK|A2|You eat with it, next to the knife|Çatal|Tenedor|Garfo|Fourchette|Gabel|Forchetta|
+BOWL|A2|Round dish for soup|Kase|Cuenco|Tigela|Bol|Schüssel|Ciotola|🥣
+OVEN|A2|You bake bread in it|Fırın|Horno|Forno|Four|Ofen|Forno|
+SONG|A2|Music with words|Şarkı|Canción|Canção|Chanson|Lied|Canzone|
+TEAM|A2|Group that plays together|Takım|Equipo|Equipe|Équipe|Mannschaft|Squadra|
+DRUM|A2|You hit it to make music|Davul|Tambor|Tambor|Tambour|Trommel|Tamburo|🥁
+QUEEN|A2|Wife of a king|Kraliçe|Reina|Rainha|Reine|Königin|Regina|
+CROWN|A2|King's gold hat|Taç|Corona|Coroa|Couronne|Krone|Corona|👑
+TINY|A2|Very, very small|Minik|Diminuto|Minúsculo|Minuscule|Winzig|Minuscolo|
+OASIS|B1|Green place with water in a desert|Vaha|Oasis|Oásis|Oasis|Oase|Oasi|
+DUNE|B1|Hill of sand|Kum tepesi|Duna|Duna|Dune|Düne|Duna|
+CACTUS|B1|Desert plant with spines|Kaktüs|Cactus|Cacto|Cactus|Kaktus|Cactus|🌵
+SCORPION|B1|Desert animal with a stinging tail|Akrep|Escorpión|Escorpião|Scorpion|Skorpion|Scorpione|🦂
+PYRAMID|B1|Old stone tomb in Egypt|Piramit|Pirámide|Pirâmide|Pyramide|Pyramide|Piramide|
+THIRST|B1|Need to drink|Susuzluk|Sed|Sede|Soif|Durst|Sete|
+SWEAT|B1|Water on your skin when you are hot|Ter|Sudor|Suor|Sueur|Schweiß|Sudore|
+CARAVAN|B1|Group of travellers with camels|Kervan|Caravana|Caravana|Caravane|Karawane|Carovana|
+SUNSET|B1|End of the day, the sun goes down|Gün batımı|Atardecer|Pôr do sol|Coucher de soleil|Sonnenuntergang|Tramonto|🌇
+HORIZON|B1|Line where the sky meets the earth|Ufuk|Horizonte|Horizonte|Horizon|Horizont|Orizzonte|
+COMPASS|B1|It always points north|Pusula|Brújula|Bússola|Boussole|Kompass|Bussola|🧭
+LIZARD|B1|Small reptile that loves the sun|Kertenkele|Lagarto|Lagarto|Lézard|Eidechse|Lucertola|🦎
+BEETLE|B1|Insect with a hard shiny back|Böcek|Escarabajo|Besouro|Scarabée|Käfer|Scarabeo|
+SPICE|B1|It gives food a strong taste|Baharat|Especia|Tempero|Épice|Gewürz|Spezia|
+COCONUT|B1|Hard brown fruit from a palm|Hindistancevizi|Coco|Coco|Noix de coco|Kokosnuss|Cocco|🥥
+CORAL|B1|Colorful sea rock made by tiny animals|Mercan|Coral|Coral|Corail|Koralle|Corallo|
+REEF|B1|Line of rocks just under the sea|Resif|Arrecife|Recife|Récif|Riff|Barriera corallina|
+TIDE|B1|The sea going up and down|Gelgit|Marea|Maré|Marée|Gezeiten|Marea|
+DIVE|B1|Jump into water head first|Dalmak|Bucear|Mergulhar|Plonger|Tauchen|Tuffarsi|
+RAFT|B1|Flat boat made of logs|Sal|Balsa|Jangada|Radeau|Floß|Zattera|
+HAMMOCK|B1|Rope bed between two trees|Hamak|Hamaca|Rede|Hamac|Hängematte|Amaca|
+VOLCANO|B1|Mountain that throws out fire|Yanardağ|Volcán|Vulcão|Volcan|Vulkan|Vulcano|🌋
+CAVE|B1|Big hole inside a mountain|Mağara|Cueva|Caverna|Grotte|Höhle|Grotta|
+FLAG|B1|Colored cloth of a country|Bayrak|Bandera|Bandeira|Drapeau|Flagge|Bandiera|🚩
+FLOUR|B1|White powder for making bread|Un|Harina|Farinha|Farine|Mehl|Farina|
+RECIPE|B1|Instructions for cooking a dish|Tarif|Receta|Receita|Recette|Rezept|Ricetta|
+DESSERT|B1|Sweet food after dinner|Tatlı|Postre|Sobremesa|Dessert|Nachtisch|Dolce|
+CREAM|B1|Thick white part of milk|Krema|Nata|Creme|Crème|Sahne|Panna|
+BAKER|B1|Person who makes bread|Fırıncı|Panadero|Padeiro|Boulanger|Bäcker|Fornaio|
+SLICE|B1|Thin piece cut from bread|Dilim|Rebanada|Fatia|Tranche|Scheibe|Fetta|
+STIR|B1|Mix with a spoon|Karıştırmak|Remover|Mexer|Remuer|Umrühren|Mescolare|
+BOIL|B1|Heat water until it bubbles|Kaynatmak|Hervir|Ferver|Bouillir|Kochen|Bollire|
+FRY|B1|Cook in hot oil|Kızartmak|Freír|Fritar|Frire|Braten|Friggere|
+SOUR|B1|Taste of a lemon|Ekşi|Ácido|Azedo|Acide|Sauer|Aspro|
+SWEET|B1|Taste of sugar|Şekerli|Dulce|Doce|Sucré|Süß|Dolce|
+SALTY|B1|Full of salt|Tuzlu|Salado|Salgado|Salé|Salzig|Salato|
+BITTER|B1|Taste of black coffee|Acı|Amargo|Amargo|Amer|Bitter|Amaro|
+GUARD|B1|Person who protects a place|Bekçi|Guardia|Guarda|Garde|Wächter|Guardia|
+KNIGHT|B1|Soldier on a horse long ago|Şövalye|Caballero|Cavaleiro|Chevalier|Ritter|Cavaliere|
+PRINCE|B1|Son of a king|Prens|Príncipe|Príncipe|Prince|Prinz|Principe|
+SHIELD|B1|A knight holds it to stay safe|Kalkan|Escudo|Escudo|Bouclier|Schild|Scudo|🛡️
+GIANT|B1|Very tall person in stories|Dev|Gigante|Gigante|Géant|Riese|Gigante|
+FAIRY|B1|Tiny magic person with wings|Peri|Hada|Fada|Fée|Fee|Fata|🧚
+MAGIC|B1|Tricks that seem impossible|Sihir|Magia|Magia|Magie|Magie|Magia|
+WIZARD|B1|Man who does magic|Büyücü|Mago|Mago|Sorcier|Zauberer|Mago|🧙
+GHOST|B1|White shape in scary stories|Hayalet|Fantasma|Fantasma|Fantôme|Gespenst|Fantasma|👻
+TROPHY|B1|Gold cup for the winner|Kupa|Trofeo|Troféu|Trophée|Pokal|Trofeo|🏆
+SCORE|B1|Number of points in a game|Skor|Puntuación|Placar|Score|Punktestand|Punteggio|
+COACH|B1|Person who trains a team|Antrenör|Entrenador|Treinador|Entraîneur|Trainer|Allenatore|
+RACE|B1|Contest to see who is fastest|Yarış|Carrera|Corrida|Course|Rennen|Gara|
+GOAL|B1|Point scored in football|Gol|Gol|Gol|But|Tor|Gol|
+FLUTE|B1|Thin pipe you blow to make music|Flüt|Flauta|Flauta|Flûte|Flöte|Flauto|
+POEM|B1|Short text that often rhymes|Şiir|Poema|Poema|Poème|Gedicht|Poesia|
+PAINT|B1|Colored liquid for pictures|Boya|Pintura|Tinta|Peinture|Farbe|Pittura|🎨
+BRUSH|B1|You paint with it|Fırça|Pincel|Pincel|Pinceau|Pinsel|Pennello|🖌️
+CHALK|B1|You write on a board with it|Tebeşir|Tiza|Giz|Craie|Kreide|Gesso|
+GLUE|B1|It makes paper stick|Yapıştırıcı|Pegamento|Cola|Colle|Kleber|Colla|
+SCREEN|B1|Flat glass part of a TV|Ekran|Pantalla|Tela|Écran|Bildschirm|Schermo|
+BUTTON|B1|You press it to switch something on|Düğme|Botón|Botão|Bouton|Knopf|Pulsante|
+BATTERY|B1|It gives power to a toy|Pil|Pila|Pilha|Pile|Batterie|Batteria|🔋
+SEARCH|B1|Look carefully for something|Aramak|Buscar|Procurar|Chercher|Suchen|Cercare|
+DIG|B1|Make a hole in the ground|Kazmak|Cavar|Cavar|Creuser|Graben|Scavare|
+GREEDY|B1|Wanting more than you need|Açgözlü|Codicioso|Ganancioso|Avide|Gierig|Avido|
+FROZEN|B1|Turned into ice|Donmuş|Congelado|Congelado|Gelé|Gefroren|Congelato|
+WILD|B1|Living free in nature|Yabani|Salvaje|Selvagem|Sauvage|Wild|Selvaggio|
+CALM|B1|Quiet and peaceful|Sakin|Tranquilo|Calmo|Calme|Ruhig|Calmo|
+WISE|B1|Knowing a lot from life|Bilge|Sabio|Sábio|Sage|Weise|Saggio|
+REPAIR|B1|Fix something broken|Tamir etmek|Reparar|Consertar|Réparer|Reparieren|Riparare|
+SPEND|B1|Use money to buy things|Harcamak|Gastar|Gastar|Dépenser|Ausgeben|Spendere|
+HERO|B1|Brave person everyone admires|Kahraman|Héroe|Herói|Héros|Held|Eroe|🦸
+LEND|B1|Give for a short time|Ödünç vermek|Prestar|Emprestar|Prêter|Leihen|Prestare|
+EARN|B1|Get money for work|Kazanmak|Ganar|Ganhar|Gagner|Verdienen|Guadagnare|
+DUST|B1|Tiny dry dirt in the air|Toz|Polvo|Poeira|Poussière|Staub|Polvere|
+TEMPLE|B1|Old building for prayer|Tapınak|Templo|Templo|Temple|Tempel|Tempio|
+PALACE|B1|Huge home of a king|Saray|Palacio|Palácio|Palais|Palast|Palazzo|
+PEARL|B1|White ball found in a shell|İnci|Perla|Pérola|Perle|Perle|Perla|
+JEWEL|B1|Precious stone|Mücevher|Joya|Joia|Bijou|Juwel|Gioiello|💎
+IRON|B1|Strong grey metal|Demir|Hierro|Ferro|Fer|Eisen|Ferro|
+BRICK|B1|Red block for building walls|Tuğla|Ladrillo|Tijolo|Brique|Ziegel|Mattone|🧱
+CAPTAIN|B1|Person in charge of a ship|Kaptan|Capitán|Capitão|Capitaine|Kapitän|Capitano|
+VICTORY|B1|Winning a game or a battle|Zafer|Victoria|Vitória|Victoire|Sieg|Vittoria|
+MIRAGE|B2|Water you think you see in a desert|Serap|Espejismo|Miragem|Mirage|Fata Morgana|Miraggio|
+DROUGHT|B2|Long time with no rain|Kuraklık|Sequía|Seca|Sécheresse|Dürre|Siccità|
+NOMAD|B2|Person with no fixed home|Göçebe|Nómada|Nômade|Nomade|Nomade|Nomade|
+BARREN|B2|So dry that nothing grows|Çorak|Árido|Árido|Aride|Karg|Arido|
+GRAIN|B2|Small hard seed like wheat|Tahıl|Grano|Grão|Grain|Korn|Grano|
+ECHO|B2|Sound that comes back to you|Yankı|Eco|Eco|Écho|Echo|Eco|
+RIDDLE|B2|Question with a clever answer|Bilmece|Adivinanza|Charada|Devinette|Rätsel|Indovinello|
+HIDDEN|B2|Kept out of sight|Gizli|Oculto|Escondido|Caché|Versteckt|Nascosto|
+REVEAL|B2|Show something hidden|Ortaya çıkarmak|Revelar|Revelar|Révéler|Enthüllen|Rivelare|
+BURY|B2|Put under the ground|Gömmek|Enterrar|Enterrar|Enterrer|Vergraben|Seppellire|
+MAZE|B2|Paths with only one way out|Labirent|Laberinto|Labirinto|Labyrinthe|Labyrinth|Labirinto|
+QUEST|B2|Long search for something|Arayış|Búsqueda|Busca|Quête|Suche|Ricerca|
+SHORE|B2|Land at the edge of the sea|Kıyı|Orilla|Orla|Rivage|Ufer|Riva|
+LAGOON|B2|Calm salt lake by the sea|Lagün|Laguna|Lagoa|Lagune|Lagune|Laguna|
+HUMID|B2|Hot and wet, said of air|Nemli|Húmedo|Úmido|Humide|Schwül|Umido|
+CRUMB|B2|Tiny piece of bread|Kırıntı|Miga|Migalha|Miette|Krümel|Briciola|
+FEAST|B2|Big special meal|Ziyafet|Banquete|Banquete|Festin|Festmahl|Banchetto|
+APPETITE|B2|Wish to eat|İştah|Apetito|Apetite|Appétit|Appetit|Appetito|
+DELIGHT|B2|Great happiness|Sevinç|Deleite|Deleite|Délice|Freude|Delizia|
+NIBBLE|B2|Eat in tiny bites|Kemirmek|Mordisquear|Mordiscar|Grignoter|Knabbern|Sgranocchiare|
+SOAK|B2|Make completely wet|Islatmak|Empapar|Encharcar|Tremper|Einweichen|Inzuppare|
+SQUEEZE|B2|Press hard to get the juice out|Sıkmak|Exprimir|Espremer|Presser|Auspressen|Spremere|
+SPRINKLE|B2|Drop tiny bits on top|Serpmek|Espolvorear|Polvilhar|Saupoudrer|Streuen|Cospargere|
+DOUGH|B2|Flour and water before baking|Hamur|Masa|Massa|Pâte|Teig|Impasto|
+CHILLY|B2|A little cold|Serin|Fresco|Fresco|Frisquet|Kühl|Freddino|
+SPARK|B2|Tiny piece of fire|Kıvılcım|Chispa|Faísca|Étincelle|Funke|Scintilla|
+ASH|B2|Grey powder left after a fire|Kül|Ceniza|Cinza|Cendre|Asche|Cenere|
+CRATER|B2|Big round hole on the moon|Krater|Cráter|Cratera|Cratère|Krater|Cratere|
+GLACIER|B2|Huge slow river of ice|Buzul|Glaciar|Geleira|Glacier|Gletscher|Ghiacciaio|
+SUMMIT|B2|Top of a mountain|Zirve|Cumbre|Cume|Sommet|Gipfel|Vetta|
+RIDGE|B2|Long narrow top of hills|Sırt|Cresta|Crista|Crête|Grat|Cresta|
+SLOPE|B2|Side of a hill|Yamaç|Pendiente|Encosta|Pente|Hang|Pendio|
+PREY|B2|Animal hunted for food|Av|Presa|Presa|Proie|Beute|Preda|
+HERD|B2|Big group of cows|Sürü|Manada|Manada|Troupeau|Herde|Mandria|
+BURROW|B2|Hole an animal lives in|İn|Madriguera|Toca|Terrier|Bau|Tana|
+CLAW|B2|Sharp nail of a cat|Pençe|Garra|Garra|Griffe|Kralle|Artiglio|
+FUR|B2|Soft hair of an animal|Kürk|Pelaje|Pelo|Fourrure|Fell|Pelliccia|
+BEAK|B2|Hard mouth of a bird|Gaga|Pico|Bico|Bec|Schnabel|Becco|
+PAW|B2|Foot of a dog or a cat|Pati|Pata|Pata|Patte|Pfote|Zampa|🐾
+MANE|B2|Long hair on a lion's neck|Yele|Melena|Juba|Crinière|Mähne|Criniera|
+TAME|B2|Not wild, friendly to people|Evcil|Manso|Manso|Apprivoisé|Zahm|Addomesticato|
+CAUTION|B2|Being very careful|Dikkat|Precaución|Cautela|Prudence|Vorsicht|Cautela|
+EMERGE|B2|Come out into view|Belirmek|Emerger|Emergir|Émerger|Auftauchen|Emergere|
+GATHER|B2|Bring together|Toplamak|Reunir|Reunir|Rassembler|Sammeln|Raccogliere|
+ROAM|B2|Travel around with no plan|Gezinmek|Vagar|Perambular|Errer|Umherziehen|Girovagare|
+SINK|B2|Go down under water|Batmak|Hundirse|Afundar|Couler|Sinken|Affondare|
+SWAY|B2|Move slowly from side to side|Sallanmak|Balancearse|Balançar|Se balancer|Schwanken|Ondeggiare|
+GRASP|B2|Hold tightly|Kavramak|Agarrar|Agarrar|Saisir|Ergreifen|Afferrare|
+SNATCH|B2|Take quickly|Kapmak|Arrebatar|Arrebatar|Arracher|Schnappen|Strappare|
+STARE|B2|Look hard without blinking|Dik dik bakmak|Mirar fijamente|Encarar|Fixer|Anstarren|Fissare|
+WINK|B2|Close one eye quickly|Göz kırpmak|Guiñar|Piscar|Cligner|Zwinkern|Ammiccare|😉
+SIGH|B2|Breathe out when sad or tired|İç çekmek|Suspirar|Suspirar|Soupirer|Seufzen|Sospirare|
+YAWN|B2|Open your mouth wide when sleepy|Esnemek|Bostezar|Bocejar|Bâiller|Gähnen|Sbadigliare|🥱
+GRIN|B2|Big wide smile|Sırıtmak|Sonreír|Sorrir|Sourire|Grinsen|Sogghignare|😁
+BLUSH|B2|Your face goes red from shyness|Kızarmak|Sonrojarse|Corar|Rougir|Erröten|Arrossire|
+ANXIOUS|B2|Worried and nervous|Endişeli|Ansioso|Ansioso|Anxieux|Ängstlich|Ansioso|
+CHEERFUL|B2|Happy and bright|Neşeli|Alegre|Alegre|Joyeux|Fröhlich|Allegro|
+GLOOMY|B2|Dark and sad|Kasvetli|Sombrío|Sombrio|Lugubre|Düster|Cupo|
+WITTY|B2|Clever and funny|Esprili|Ingenioso|Espirituoso|Spirituel|Witzig|Arguto|
+CLUMSY|B2|Often drops things|Sakar|Torpe|Desajeitado|Maladroit|Ungeschickt|Goffo|
+NEAT|B2|Clean and in order|Düzenli|Ordenado|Arrumado|Soigné|Ordentlich|Ordinato|
+SHABBY|B2|Old and worn out|Eski püskü|Raído|Surrado|Miteux|Schäbig|Malandato|
+SLENDER|B2|Thin in a nice way|İnce|Esbelto|Esbelto|Svelte|Schlank|Snello|
+STURDY|B2|Strong, not easy to break|Sağlam|Robusto|Robusto|Robuste|Stabil|Robusto|
+RIGID|B2|Hard, it does not bend|Katı|Rígido|Rígido|Rigide|Starr|Rigido|
+SMOOTH|B2|Flat with no bumps|Pürüzsüz|Liso|Liso|Lisse|Glatt|Liscio|
+ROUGH|B2|Not smooth|Pürüzlü|Áspero|Áspero|Rugueux|Rau|Ruvido|
+MIGHTY|B2|Very strong and powerful|Kudretli|Poderoso|Poderoso|Puissant|Mächtig|Potente|
+ODD|B2|Strange|Tuhaf|Extraño|Estranho|Bizarre|Seltsam|Strano|
+RAPID|B2|Very quick|Süratli|Rápido|Rápido|Rapide|Schnell|Rapido|
+SWAP|B2|Give one thing for another|Değiş tokuş etmek|Intercambiar|Trocar|Échanger|Tauschen|Scambiare|
+SPLIT|B2|Break into parts|Bölmek|Dividir|Dividir|Diviser|Teilen|Dividere|
+WEAVE|B2|Make cloth from threads|Dokumak|Tejer|Tecer|Tisser|Weben|Tessere|
+CARVE|B2|Cut wood into a shape|Oymak|Tallar|Esculpir|Sculpter|Schnitzen|Intagliare|
+BARGAIN|B2|Something good and cheap|Kelepir|Ganga|Pechincha|Affaire|Schnäppchen|Affare|
+RECEIPT|B2|Paper you get after paying|Fiş|Recibo|Recibo|Reçu|Quittung|Scontrino|
+CREW|B2|People who work on a ship|Mürettebat|Tripulación|Tripulação|Équipage|Besatzung|Equipaggio|
+DECK|B2|Floor of a ship|Güverte|Cubierta|Convés|Pont|Deck|Ponte|
+MAST|B2|Tall pole that holds a sail|Direk|Mástil|Mastro|Mât|Mast|Albero|
+COPPER|B2|Orange-brown metal|Bakır|Cobre|Cobre|Cuivre|Kupfer|Rame|
+MARBLE|B2|Smooth stone for statues|Mermer|Mármol|Mármore|Marbre|Marmor|Marmo|
+CLAY|B2|Soft earth for making pots|Kil|Arcilla|Argila|Argile|Ton|Argilla|
+STATUE|B2|Stone figure of a person|Heykel|Estatua|Estátua|Statue|Statue|Statua|
+TOMB|B2|Place where a king is buried|Mezar|Tumba|Túmulo|Tombeau|Grab|Tomba|
+SCROLL|B2|Old rolled-up paper|Parşömen|Pergamino|Pergaminho|Parchemin|Schriftrolle|Pergamena|📜
+THRONE|B2|A king's special chair|Taht|Trono|Trono|Trône|Thron|Trono|
+ARROW|B1|You shoot it from a bow|Ok|Flecha|Flecha|Flèche|Pfeil|Freccia|
+BADGE|B1|Small sign pinned on your shirt|Rozet|Insignia|Crachá|Badge|Abzeichen|Distintivo|
+BEARD|B1|Hair on a man's chin|Sakal|Barba|Barba|Barbe|Bart|Barba|🧔
+BELT|B1|You wear it around your waist|Kemer|Cinturón|Cinto|Ceinture|Gürtel|Cintura|
+BONE|B1|Hard white part inside your body|Kemik|Hueso|Osso|Os|Knochen|Osso|🦴
+BRAIN|B1|You think with it|Beyin|Cerebro|Cérebro|Cerveau|Gehirn|Cervello|🧠
+CHEEK|B1|Side of your face|Yanak|Mejilla|Bochecha|Joue|Wange|Guancia|
+CHIN|B1|Bottom part of your face|Çene|Barbilla|Queixo|Menton|Kinn|Mento|
+ELBOW|B1|Middle of your arm|Dirsek|Codo|Cotovelo|Coude|Ellbogen|Gomito|
+SKIN|B1|It covers your body|Deri|Piel|Pele|Peau|Haut|Pelle|
+BLOOD|B1|Red liquid in your body|Kan|Sangre|Sangue|Sang|Blut|Sangue|
+WRIST|B1|Joint between hand and arm|Bilek|Muñeca|Pulso|Poignet|Handgelenk|Polso|
+ANKLE|B1|Joint between foot and leg|Ayak bileği|Tobillo|Tornozelo|Cheville|Knöchel|Caviglia|
+CHEST|B1|Front of your body|Göğüs|Pecho|Peito|Poitrine|Brust|Petto|
+HEEL|B1|Back of your foot|Topuk|Talón|Calcanhar|Talon|Ferse|Tallone|
+FEVER|B1|High body heat when you are ill|Ateş|Fiebre|Febre|Fièvre|Fieber|Febbre|🤒
+COUGH|B1|Noise when your throat hurts|Öksürük|Tos|Tosse|Toux|Husten|Tosse|
+PILL|B1|Small medicine you swallow|Hap|Pastilla|Comprimido|Pilule|Tablette|Pillola|💊
+ALARM|B1|Bell that wakes you up|Alarm|Alarma|Alarme|Alarme|Wecker|Sveglia|⏰
+CALENDAR|B1|It shows the days and months|Takvim|Calendario|Calendário|Calendrier|Kalender|Calendario|📅
+WEEK|A2|Seven days|Hafta|Semana|Semana|Semaine|Woche|Settimana|
+CENTURY|B1|One hundred years|Yüzyıl|Siglo|Século|Siècle|Jahrhundert|Secolo|
+FUTURE|B1|Time that is still to come|Gelecek|Futuro|Futuro|Futur|Zukunft|Futuro|
+HISTORY|B1|Study of the past|Tarih|Historia|História|Histoire|Geschichte|Storia|
+SCIENCE|B1|Study of nature with experiments|Bilim|Ciencia|Ciência|Science|Wissenschaft|Scienza|🔬
+LESSON|B1|Time when you learn something|Ders|Lección|Lição|Leçon|Unterricht|Lezione|
+EXAM|B1|Big test at school|Sınav|Examen|Exame|Examen|Prüfung|Esame|
+DESK|B1|Table you work at|Masa|Escritorio|Escrivaninha|Bureau|Schreibtisch|Scrivania|
+RULER|B1|Long flat stick for drawing lines|Cetvel|Regla|Régua|Règle|Lineal|Righello|📏
+ERASER|B1|It rubs out pencil marks|Silgi|Goma|Borracha|Gomme|Radiergummi|Gomma|
+PENCIL|A2|You write and draw with it|Kurşun kalem|Lápiz|Lápis|Crayon|Bleistift|Matita|✏️
+UNIFORM|B1|Clothes everyone in a group wears|Üniforma|Uniforme|Uniforme|Uniforme|Uniform|Divisa|
+DOCTOR|A1|Person who helps sick people|Doktor|Médico|Médico|Médecin|Arzt|Medico|
+FARMER|A2|Person who grows food|Çiftçi|Granjero|Fazendeiro|Fermier|Bauer|Contadino|
+DENTIST|B1|Doctor for your teeth|Diş hekimi|Dentista|Dentista|Dentiste|Zahnarzt|Dentista|
+ARTIST|B1|Person who paints pictures|Sanatçı|Artista|Artista|Artiste|Künstler|Artista|
+WAITER|B1|Person who brings food in a restaurant|Garson|Camarero|Garçom|Serveur|Kellner|Cameriere|
+BUTCHER|B1|Person who sells meat|Kasap|Carnicero|Açougueiro|Boucher|Metzger|Macellaio|
+STRANGER|B1|Person you do not know|Yabancı|Desconocido|Desconhecido|Inconnu|Fremder|Sconosciuto|
+TWIN|B1|One of two children born together|İkiz|Gemelo|Gêmeo|Jumeau|Zwilling|Gemello|
+BABY|A1|Very young child|Bebek|Bebé|Bebê|Bébé|Baby|Neonato|👶
+BRIDE|B1|Woman on her wedding day|Gelin|Novia|Noiva|Mariée|Braut|Sposa|👰
+WEDDING|B1|Day when two people get married|Düğün|Boda|Casamento|Mariage|Hochzeit|Matrimonio|💒
+GIFT|B1|Present|Hediye|Regalo|Presente|Cadeau|Geschenk|Regalo|🎁
+PARTY|A2|Fun meeting with music and food|Parti|Fiesta|Festa|Fête|Party|Festa|🎉
+BALLOON|B1|Rubber bag full of air|Balon|Globo|Balão|Ballon|Luftballon|Palloncino|🎈
+MASK|B1|You cover your face with it|Maske|Máscara|Máscara|Masque|Maske|Maschera|🎭
+CIRCUS|B1|Show with clowns and acrobats|Sirk|Circo|Circo|Cirque|Zirkus|Circo|🎪
+CLOWN|B1|Funny person with a red nose|Palyaço|Payaso|Palhaço|Clown|Clown|Pagliaccio|🤡
+JOKE|B1|Short funny story|Şaka|Chiste|Piada|Blague|Witz|Barzelletta|
+TOY|A2|Children play with it|Oyuncak|Juguete|Brinquedo|Jouet|Spielzeug|Giocattolo|🧸
+KITE|B1|Toy that flies on a string|Uçurtma|Cometa|Pipa|Cerf-volant|Drachen|Aquilone|🪁
+SWING|B1|Seat on ropes in a park|Salıncak|Columpio|Balanço|Balançoire|Schaukel|Altalena|
+CHESS|B1|Game with kings and queens on a board|Satranç|Ajedrez|Xadrez|Échecs|Schach|Scacchi|♟️
+DICE|B1|Small cubes with dots|Zar|Dados|Dados|Dés|Würfel|Dadi|🎲
+NOVEL|B1|Long story in a book|Roman|Novela|Romance|Roman|Roman|Romanzo|
+AUTHOR|B1|Person who writes books|Yazar|Autor|Autor|Auteur|Autor|Autore|
+PAGE|A2|One side of paper in a book|Sayfa|Página|Página|Page|Seite|Pagina|
+TITLE|B1|Name of a book|Başlık|Título|Título|Titre|Titel|Titolo|
+STAGE|B1|Raised floor in a theatre|Sahne|Escenario|Palco|Scène|Bühne|Palco|
+ACTOR|B1|Person who plays in films|Oyuncu|Actor|Ator|Acteur|Schauspieler|Attore|
+AUDIENCE|B1|People watching a show|Seyirci|Público|Plateia|Public|Publikum|Pubblico|
+FRESH|B1|Just made or just picked|Taze|Fresco|Fresco|Frais|Frisch|Fresco|
+ORBIT|B2|Path around a planet|Yörünge|Órbita|Órbita|Orbite|Umlaufbahn|Orbita|
+COMET|B2|Ice rock with a bright tail|Kuyruklu yıldız|Cometa|Cometa|Comète|Komet|Cometa|☄️
+GALAXY|B2|Huge group of stars|Galaksi|Galaxia|Galáxia|Galaxie|Galaxie|Galassia|🌌
+GRAVITY|B2|Force that pulls things down|Yerçekimi|Gravedad|Gravidade|Gravité|Schwerkraft|Gravità|
+ECLIPSE|B2|When the moon hides the sun|Tutulma|Eclipse|Eclipse|Éclipse|Finsternis|Eclissi|
+FOSSIL|B2|Old bone turned into stone|Fosil|Fósil|Fóssil|Fossile|Fossil|Fossile|
+GENIUS|B2|Very, very clever person|Dahi|Genio|Gênio|Génie|Genie|Genio|
+WITNESS|B2|Person who saw what happened|Tanık|Testigo|Testemunha|Témoin|Zeuge|Testimone|
+EVIDENCE|B2|Facts that prove something|Kanıt|Prueba|Prova|Preuve|Beweis|Prova|
+SNEAK|B2|Move quietly so nobody sees|Gizlice girmek|Escabullirse|Esgueirar-se|Se faufiler|Schleichen|Sgattaiolare|
+LEAP|B2|Big jump|Sıçrama|Salto|Salto|Bond|Sprung|Balzo|
+DASH|B2|Run very fast for a short way|Fırlamak|Lanzarse|Disparar|Foncer|Sausen|Scattare|
+STUMBLE|B2|Almost fall when walking|Tökezlemek|Tropezar|Tropeçar|Trébucher|Stolpern|Inciampare|
+SLIP|B2|Slide and fall on ice|Kaymak|Resbalar|Escorregar|Glisser|Ausrutschen|Scivolare|
+TOSS|B2|Throw lightly|Atmak|Lanzar|Lançar|Lancer|Werfen|Lanciare|
+GRAB|B2|Take hold of quickly|Yakalamak|Coger|Pegar|Attraper|Packen|Prendere|
+FOLD|B2|Bend paper in half|Katlamak|Doblar|Dobrar|Plier|Falten|Piegare|
+WRAP|B2|Cover a present with paper|Sarmak|Envolver|Embrulhar|Emballer|Einpacken|Incartare|
+KNOT|B2|Tied part of a rope|Düğüm|Nudo|Nó|Nœud|Knoten|Nodo|
+FABRIC|B2|Cloth|Kumaş|Tela|Tecido|Tissu|Stoff|Tessuto|
+VELVET|B2|Soft thick cloth|Kadife|Terciopelo|Veludo|Velours|Samt|Velluto|
+SILK|B2|Smooth shiny cloth made by worms|İpek|Seda|Seda|Soie|Seide|Seta|
+STRIPE|B2|Long thin line of color|Çizgi|Raya|Listra|Rayure|Streifen|Striscia|
+PATTERN|B2|Shapes that repeat|Desen|Patrón|Padrão|Motif|Muster|Motivo|
+GLITTER|B2|Tiny shiny bits|Sim|Purpurina|Purpurina|Paillettes|Glitzer|Brillantini|
+ELEGANT|B2|Beautiful and stylish|Zarif|Elegante|Elegante|Élégant|Elegant|Elegante|
+FRAGRANT|B2|Smelling nice|Mis kokulu|Fragante|Perfumado|Parfumé|Duftend|Profumato|
+SCENT|B2|Pleasant smell|Koku|Aroma|Aroma|Parfum|Duft|Profumo|
+STINK|B2|Smell very bad|Kokmak|Apestar|Feder|Puer|Stinken|Puzzare|
+SPICY|B2|Hot in your mouth, like chili|Acılı|Picante|Picante|Épicé|Scharf|Piccante|🌶️
+BLAND|B2|With almost no taste|Tatsız|Soso|Insosso|Fade|Fad|Insipido|
+TENDER|B2|Soft and easy to cut|Yumuşak|Tierno|Macio|Tendre|Zart|Tenero|
+RIPE|B2|Ready to eat, said of fruit|Olgun|Maduro|Maduro|Mûr|Reif|Maturo|
+ROTTEN|B2|Old and bad, said of food|Çürük|Podrido|Podre|Pourri|Faul|Marcio|
+STALE|B2|Old and hard, said of bread|Bayat|Duro|Amanhecido|Rassis|Altbacken|Raffermo|
+SHRINK|B2|Get smaller|Küçülmek|Encoger|Encolher|Rétrécir|Schrumpfen|Restringersi|
+STRETCH|B2|Make longer by pulling|Germek|Estirar|Esticar|Étirer|Dehnen|Allungare|
+BEND|B2|Make curved|Bükmek|Curvar|Curvar|Courber|Biegen|Curvare|
+CRACK|B2|Thin line where something broke|Çatlak|Grieta|Rachadura|Fissure|Riss|Crepa|
+SHATTER|B2|Break into many pieces|Paramparça olmak|Romperse|Estilhaçar|Éclater|Zersplittern|Frantumarsi|
+CRUMBLE|B2|Break into small bits|Ufalanmak|Desmoronarse|Esfarelar|S'effriter|Zerbröckeln|Sbriciolarsi|
+LEAK|B2|Water escaping through a hole|Sızıntı|Fuga|Vazamento|Fuite|Leck|Perdita|
+FLOOD|B2|Too much water over the land|Sel|Inundación|Enchente|Inondation|Überschwemmung|Alluvione|
+BLIZZARD|B2|Snowstorm with strong wind|Tipi|Ventisca|Nevasca|Blizzard|Schneesturm|Bufera|
+HAIL|B2|Small balls of ice from the sky|Dolu|Granizo|Granizo|Grêle|Hagel|Grandine|
+MIST|B2|Thin fog|Pus|Bruma|Névoa|Brume|Dunst|Foschia|
