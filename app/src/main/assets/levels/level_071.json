@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 71,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Doing a lot", "tr": "Aktif", "es": "Activo", "pt": "Ativo", "fr": "Actif", "de": "Aktiv", "it": "Attivo"}, "answer": "ACTIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Sea animal with eight arms", "tr": "Ahtapot", "es": "Pulpo", "pt": "Polvo", "fr": "Pieuvre", "de": "Krake", "it": "Polpo"}, "picture": "🐙", "answer": "OCTOPUS", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Very short time", "tr": "An", "es": "Momento", "pt": "Momento", "fr": "Moment", "de": "Augenblick", "it": "Momento"}, "answer": "MOMENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Red precious stone", "tr": "Yakut", "es": "Rubí", "pt": "Rubi", "fr": "Rubis", "de": "Rubin", "it": "Rubino"}, "answer": "RUBY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Full of energy", "tr": "Hayat dolu", "es": "Animado", "pt": "Animado", "fr": "Animé", "de": "Munter", "it": "Vivace"}, "answer": "LIVELY", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Strength", "tr": "Güç", "es": "Poder", "pt": "Poder", "fr": "Pouvoir", "de": "Macht", "it": "Potere"}, "answer": "POWER", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w07", "clues": {"en": "Top of a house", "tr": "Çatı", "es": "Tejado", "pt": "Telhado", "fr": "Toit", "de": "Dach", "it": "Tetto"}, "answer": "ROOF", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Buying and selling", "tr": "Ticaret", "es": "Comercio", "pt": "Comércio", "fr": "Commerce", "de": "Handel", "it": "Commercio"}, "answer": "TRADE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "Small balls of ice from the sky", "tr": "Dolu", "es": "Granizo", "pt": "Granizo", "fr": "Grêle", "de": "Hagel", "it": "Grandine"}, "answer": "HAIL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w10", "clues": {"en": "Known by many people", "tr": "Ünlü", "es": "Famoso", "pt": "Famoso", "fr": "Célèbre", "de": "Berühmt", "it": "Famoso"}, "answer": "FAMOUS", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w11", "clues": {"en": "Side of a room", "tr": "Duvar", "es": "Pared", "pt": "Parede", "fr": "Mur", "de": "Wand", "it": "Muro"}, "answer": "WALL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

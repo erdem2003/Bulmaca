@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 70,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Honest and true", "tr": "Samimi", "es": "Sincero", "pt": "Sincero", "fr": "Sincère", "de": "Aufrichtig", "it": "Sincero"}, "answer": "SINCERE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Tell about a danger", "tr": "Uyarmak", "es": "Advertir", "pt": "Avisar", "fr": "Avertir", "de": "Warnen", "it": "Avvertire"}, "answer": "WARN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Go where nobody can see you", "tr": "Saklanmak", "es": "Esconderse", "pt": "Esconder-se", "fr": "Se cacher", "de": "Sich verstecken", "it": "Nascondersi"}, "answer": "HIDE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Go somewhere risky", "tr": "Göze almak", "es": "Aventurarse", "pt": "Aventurar-se", "fr": "S'aventurer", "de": "Wagen", "it": "Avventurarsi"}, "answer": "VENTURE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Picture in your mind", "tr": "Hayal etmek", "es": "Imaginar", "pt": "Imaginar", "fr": "Imaginer", "de": "Sich vorstellen", "it": "Immaginare"}, "answer": "IMAGINE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Competition", "tr": "Yarışma", "es": "Concurso", "pt": "Concurso", "fr": "Concours", "de": "Wettbewerb", "it": "Concorso"}, "answer": "CONTEST", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Person who sells meat", "tr": "Kasap", "es": "Carnicero", "pt": "Açougueiro", "fr": "Boucher", "de": "Metzger", "it": "Macellaio"}, "answer": "BUTCHER", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Make someone agree", "tr": "İkna etmek", "es": "Convencer", "pt": "Convencer", "fr": "Persuader", "de": "Überreden", "it": "Persuadere"}, "answer": "PERSUADE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Come back", "tr": "Geri dönmek", "es": "Volver", "pt": "Voltar", "fr": "Revenir", "de": "Zurückkehren", "it": "Tornare"}, "answer": "RETURN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w10", "clues": {"en": "Not narrow", "tr": "Geniş", "es": "Ancho", "pt": "Largo", "fr": "Large", "de": "Breit", "it": "Largo"}, "answer": "WIDE", "direction": "DOWN", "cluePosition": {"row": 7, "column": 7}, "startPosition": {"row": 8, "column": 7}},
+    {"id": "w11", "clues": {"en": "Big black bird", "tr": "Karga", "es": "Cuervo", "pt": "Corvo", "fr": "Corbeau", "de": "Krähe", "it": "Cornacchia"}, "answer": "CROW", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 3}, "startPosition": {"row": 8, "column": 4}},
+    {"id": "w12", "clues": {"en": "Person who grows food", "tr": "Çiftçi", "es": "Granjero", "pt": "Fazendeiro", "fr": "Fermier", "de": "Bauer", "it": "Contadino"}, "answer": "FARMER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

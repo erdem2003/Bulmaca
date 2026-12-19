@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 76,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Grow very well", "tr": "Gelişmek", "es": "Florecer", "pt": "Florescer", "fr": "S'épanouir", "de": "Gedeihen", "it": "Prosperare"}, "answer": "FLOURISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Snowstorm with strong wind", "tr": "Tipi", "es": "Ventisca", "pt": "Nevasca", "fr": "Blizzard", "de": "Schneesturm", "it": "Bufera"}, "answer": "BLIZZARD", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Purple precious stone", "tr": "Ametist", "es": "Amatista", "pt": "Ametista", "fr": "Améthyste", "de": "Amethyst", "it": "Ametista"}, "answer": "AMETHYST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Protect from attack", "tr": "Savunmak", "es": "Defender", "pt": "Defender", "fr": "Défendre", "de": "Verteidigen", "it": "Difendere"}, "answer": "DEFEND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Say no politely", "tr": "Reddetmek", "es": "Rechazar", "pt": "Recusar", "fr": "Décliner", "de": "Ablehnen", "it": "Declinare"}, "answer": "DECLINE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Must be done now", "tr": "Acil", "es": "Urgente", "pt": "Urgente", "fr": "Urgent", "de": "Dringend", "it": "Urgente"}, "answer": "URGENT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Full of salt", "tr": "Tuzlu", "es": "Salado", "pt": "Salgado", "fr": "Salé", "de": "Salzig", "it": "Salato"}, "answer": "SALTY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w08", "clues": {"en": "Light in color, almost white", "tr": "Solgun", "es": "Pálido", "pt": "Pálido", "fr": "Pâle", "de": "Blass", "it": "Pallido"}, "answer": "PALE", "direction": "DOWN", "cluePosition": {"row": 7, "column": 7}, "startPosition": {"row": 8, "column": 7}},
+    {"id": "w09", "clues": {"en": "Clean the floor with a broom", "tr": "Süpürmek", "es": "Barrer", "pt": "Varrer", "fr": "Balayer", "de": "Fegen", "it": "Spazzare"}, "answer": "SWEEP", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w10", "clues": {"en": "Pink farm animal", "tr": "Domuz", "es": "Cerdo", "pt": "Porco", "fr": "Cochon", "de": "Schwein", "it": "Maiale"}, "picture": "🐷", "answer": "PIG", "direction": "DOWN", "cluePosition": {"row": 8, "column": 4}, "startPosition": {"row": 9, "column": 4}},
+    {"id": "w11", "clues": {"en": "Bags for a trip", "tr": "Bagaj", "es": "Equipaje", "pt": "Bagagem", "fr": "Bagages", "de": "Gepäck", "it": "Bagagli"}, "picture": "🧳", "answer": "LUGGAGE", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 0}, "startPosition": {"row": 11, "column": 1}}
+  ]
+}

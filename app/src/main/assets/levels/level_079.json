@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 79,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Idea that seems to contradict itself", "tr": "Paradoks", "es": "Paradoja", "pt": "Paradoxo", "fr": "Paradoxe", "de": "Paradox", "it": "Paradosso"}, "answer": "PARADOX", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Blue precious stone", "tr": "Safir", "es": "Zafiro", "pt": "Safira", "fr": "Saphir", "de": "Saphir", "it": "Zaffiro"}, "answer": "SAPPHIRE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "What you pick", "tr": "Seçim", "es": "Elección", "pt": "Escolha", "fr": "Choix", "de": "Wahl", "it": "Scelta"}, "answer": "CHOICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Turn into ice", "tr": "Donmak", "es": "Congelar", "pt": "Congelar", "fr": "Geler", "de": "Gefrieren", "it": "Congelare"}, "answer": "FREEZE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Look up to someone", "tr": "Hayran olmak", "es": "Admirar", "pt": "Admirar", "fr": "Admirer", "de": "Bewundern", "it": "Ammirare"}, "answer": "ADMIRE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Small grey animal with a long tail", "tr": "Fare", "es": "Ratón", "pt": "Rato", "fr": "Souris", "de": "Maus", "it": "Topo"}, "picture": "🐭", "answer": "MOUSE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Soft thing for washing dishes", "tr": "Sünger", "es": "Esponja", "pt": "Esponja", "fr": "Éponge", "de": "Schwamm", "it": "Spugna"}, "picture": "🧽", "answer": "SPONGE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Quick look", "tr": "Göz atmak", "es": "Vistazo", "pt": "Olhadela", "fr": "Coup d'œil", "de": "Blick", "it": "Occhiata"}, "answer": "GLANCE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w09", "clues": {"en": "White bird with a long neck", "tr": "Kuğu", "es": "Cisne", "pt": "Cisne", "fr": "Cygne", "de": "Schwan", "it": "Cigno"}, "picture": "🦢", "answer": "SWAN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w10", "clues": {"en": "Go after someone", "tr": "Takip etmek", "es": "Seguir", "pt": "Seguir", "fr": "Suivre", "de": "Folgen", "it": "Seguire"}, "answer": "FOLLOW", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w11", "clues": {"en": "Where something comes from", "tr": "Köken", "es": "Origen", "pt": "Origem", "fr": "Origine", "de": "Ursprung", "it": "Origine"}, "answer": "ORIGIN", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w12", "clues": {"en": "Water escaping through a hole", "tr": "Sızıntı", "es": "Fuga", "pt": "Vazamento", "fr": "Fuite", "de": "Leck", "it": "Perdita"}, "answer": "LEAK", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 3}, "startPosition": {"row": 11, "column": 4}}
+  ]
+}

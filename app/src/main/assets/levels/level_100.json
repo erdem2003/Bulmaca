@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 100,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "You eat with it", "tr": "Ağız", "es": "Boca", "pt": "Boca", "fr": "Bouche", "de": "Mund", "it": "Bocca"}, "picture": "👄", "answer": "MOUTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Important task", "tr": "Görev", "es": "Misión", "pt": "Missão", "fr": "Mission", "de": "Auftrag", "it": "Missione"}, "answer": "MISSION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w03", "clues": {"en": "Good feeling when worry ends", "tr": "Rahatlama", "es": "Alivio", "pt": "Alívio", "fr": "Soulagement", "de": "Erleichterung", "it": "Sollievo"}, "picture": "😌", "answer": "RELIEF", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "Stop being angry with someone", "tr": "Affetmek", "es": "Perdonar", "pt": "Perdoar", "fr": "Pardonner", "de": "Vergeben", "it": "Perdonare"}, "answer": "FORGIVE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Home of bees", "tr": "Kovan", "es": "Colmena", "pt": "Colmeia", "fr": "Ruche", "de": "Bienenstock", "it": "Alveare"}, "answer": "HIVE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w06", "clues": {"en": "Quick and light in movement", "tr": "Atik", "es": "Ágil", "pt": "Ágil", "fr": "Agile", "de": "Behände", "it": "Agile"}, "answer": "NIMBLE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Wonderful thing", "tr": "Harika", "es": "Maravilla", "pt": "Maravilha", "fr": "Merveille", "de": "Wunder", "it": "Meraviglia"}, "answer": "MARVEL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Very brave", "tr": "Yiğit", "es": "Valiente", "pt": "Valente", "fr": "Vaillant", "de": "Tapfer", "it": "Valoroso"}, "answer": "VALIANT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Place where you buy things", "tr": "Dükkan", "es": "Tienda", "pt": "Loja", "fr": "Magasin", "de": "Laden", "it": "Negozio"}, "answer": "SHOP", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 8, "column": 6}},
+    {"id": "w10", "clues": {"en": "It rings in a tower", "tr": "Çan", "es": "Campana", "pt": "Sino", "fr": "Cloche", "de": "Glocke", "it": "Campana"}, "picture": "🔔", "answer": "BELL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w11", "clues": {"en": "Quick and energetic", "tr": "Tempolu", "es": "Enérgico", "pt": "Enérgico", "fr": "Alerte", "de": "Flott", "it": "Svelto"}, "answer": "BRISK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 8, "column": 3}},
+    {"id": "w12", "clues": {"en": "Soft edge of your mouth", "tr": "Dudak", "es": "Labio", "pt": "Lábio", "fr": "Lèvre", "de": "Lippe", "it": "Labbro"}, "answer": "LIP", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 3}, "startPosition": {"row": 11, "column": 4}}
+  ]
+}

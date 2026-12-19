@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 55,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Expecting good things", "tr": "Umutlu", "es": "Esperanzado", "pt": "Esperançoso", "fr": "Plein d'espoir", "de": "Hoffnungsvoll", "it": "Speranzoso"}, "answer": "HOPEFUL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Live music show", "tr": "Konser", "es": "Concierto", "pt": "Concerto", "fr": "Concert", "de": "Konzert", "it": "Concerto"}, "answer": "CONCERT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Act in a good way", "tr": "Uslu durmak", "es": "Portarse bien", "pt": "Comportar-se", "fr": "Se tenir bien", "de": "Sich benehmen", "it": "Comportarsi"}, "answer": "BEHAVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "High, like a giraffe", "tr": "Uzun boylu", "es": "Alto", "pt": "Alto", "fr": "Grand", "de": "Groß", "it": "Alto"}, "answer": "TALL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w05", "clues": {"en": "You can trust it", "tr": "Güvenilir", "es": "Fiable", "pt": "Confiável", "fr": "Fiable", "de": "Zuverlässig", "it": "Affidabile"}, "answer": "RELIABLE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "End of the day, the sun goes down", "tr": "Gün batımı", "es": "Atardecer", "pt": "Pôr do sol", "fr": "Coucher de soleil", "de": "Sonnenuntergang", "it": "Tramonto"}, "picture": "🌇", "answer": "SUNSET", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Big fish with sharp teeth", "tr": "Köpekbalığı", "es": "Tiburón", "pt": "Tubarão", "fr": "Requin", "de": "Hai", "it": "Squalo"}, "picture": "🦈", "answer": "SHARK", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Person who helps you in court", "tr": "Avukat", "es": "Abogado", "pt": "Advogado", "fr": "Avocat", "de": "Anwalt", "it": "Avvocato"}, "answer": "LAWYER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w09", "clues": {"en": "Flat board to carry plates", "tr": "Tepsi", "es": "Bandeja", "pt": "Bandeja", "fr": "Plateau", "de": "Tablett", "it": "Vassoio"}, "answer": "TRAY", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w10", "clues": {"en": "You read it", "tr": "Kitap", "es": "Libro", "pt": "Livro", "fr": "Livre", "de": "Buch", "it": "Libro"}, "picture": "📖", "answer": "BOOK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w11", "clues": {"en": "Great happiness", "tr": "Neşe", "es": "Alegría", "pt": "Alegria", "fr": "Joie", "de": "Glück", "it": "Gioia"}, "answer": "JOY", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 4}, "startPosition": {"row": 9, "column": 5}}
+  ]
+}

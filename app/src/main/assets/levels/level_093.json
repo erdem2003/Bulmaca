@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 93,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Great mystery", "tr": "Muamma", "es": "Enigma", "pt": "Enigma", "fr": "Énigme", "de": "Mysterium", "it": "Enigma"}, "answer": "ENIGMA", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Solve a mystery slowly", "tr": "Çözümlemek", "es": "Desentrañar", "pt": "Desvendar", "fr": "Démêler", "de": "Enträtseln", "it": "Districare"}, "answer": "UNRAVEL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Animal with long ears", "tr": "Tavşan", "es": "Conejo", "pt": "Coelho", "fr": "Lapin", "de": "Kaninchen", "it": "Coniglio"}, "picture": "🐰", "answer": "RABBIT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Very calm and peaceful", "tr": "Dingin", "es": "Sereno", "pt": "Sereno", "fr": "Serein", "de": "Gelassen", "it": "Sereno"}, "answer": "SERENE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "You make toast with it", "tr": "Ekmek", "es": "Pan", "pt": "Pão", "fr": "Pain", "de": "Brot", "it": "Pane"}, "picture": "🍞", "answer": "BREAD", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Soft thick part of a bed", "tr": "Şilte", "es": "Colchón", "pt": "Colchão", "fr": "Matelas", "de": "Matratze", "it": "Materasso"}, "answer": "MATTRESS", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Pink part in your mouth for tasting", "tr": "Dil", "es": "Lengua", "pt": "Língua", "fr": "Langue", "de": "Zunge", "it": "Lingua"}, "picture": "👅", "answer": "TONGUE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "Slow, easy walk", "tr": "Gezinti", "es": "Paseo", "pt": "Passeio", "fr": "Balade", "de": "Spaziergang", "it": "Passeggiata"}, "answer": "STROLL", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w09", "clues": {"en": "Think about", "tr": "Düşünmek", "es": "Considerar", "pt": "Considerar", "fr": "Considérer", "de": "Erwägen", "it": "Considerare"}, "answer": "CONSIDER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "Person who decides in court", "tr": "Hakim", "es": "Juez", "pt": "Juiz", "fr": "Juge", "de": "Richter", "it": "Giudice"}, "answer": "JUDGE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

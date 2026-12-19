@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 73,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Watch carefully", "tr": "Gözlemlemek", "es": "Observar", "pt": "Observar", "fr": "Observer", "de": "Beobachten", "it": "Osservare"}, "answer": "OBSERVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Leave behind forever", "tr": "Terk etmek", "es": "Abandonar", "pt": "Abandonar", "fr": "Abandonner", "de": "Aufgeben", "it": "Abbandonare"}, "answer": "ABANDON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Vegetable that makes you cry", "tr": "Soğan", "es": "Cebolla", "pt": "Cebola", "fr": "Oignon", "de": "Zwiebel", "it": "Cipolla"}, "picture": "🧅", "answer": "ONION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Feel nervous about something", "tr": "Endişelenmek", "es": "Preocuparse", "pt": "Preocupar-se", "fr": "S'inquiéter", "de": "Sich sorgen", "it": "Preoccuparsi"}, "answer": "WORRY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Eat very hungrily", "tr": "Silip süpürmek", "es": "Devorar", "pt": "Devorar", "fr": "Dévorer", "de": "Verschlingen", "it": "Divorare"}, "answer": "DEVOUR", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Not like the others", "tr": "Özel", "es": "Especial", "pt": "Especial", "fr": "Spécial", "de": "Besonders", "it": "Speciale"}, "answer": "SPECIAL", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w07", "clues": {"en": "Person who drives a car", "tr": "Şoför", "es": "Conductor", "pt": "Motorista", "fr": "Conducteur", "de": "Fahrer", "it": "Autista"}, "answer": "DRIVER", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Hug warmly", "tr": "Kucaklamak", "es": "Abrazar", "pt": "Abraçar", "fr": "Étreindre", "de": "Umarmen", "it": "Abbracciare"}, "picture": "🤗", "answer": "EMBRACE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w09", "clues": {"en": "Find the answer", "tr": "Çözmek", "es": "Resolver", "pt": "Resolver", "fr": "Résoudre", "de": "Lösen", "it": "Risolvere"}, "answer": "SOLVE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w10", "clues": {"en": "Old rolled-up paper", "tr": "Parşömen", "es": "Pergamino", "pt": "Pergaminho", "fr": "Parchemin", "de": "Schriftrolle", "it": "Pergamena"}, "picture": "📜", "answer": "SCROLL", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 2}, "startPosition": {"row": 10, "column": 2}}
+  ]
+}

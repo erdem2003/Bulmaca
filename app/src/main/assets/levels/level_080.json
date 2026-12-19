@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 80,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Sign with a meaning", "tr": "Sembol", "es": "Símbolo", "pt": "Símbolo", "fr": "Symbole", "de": "Symbol", "it": "Simbolo"}, "answer": "SYMBOL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Small glowing piece of coal", "tr": "Kor", "es": "Brasa", "pt": "Brasa", "fr": "Braise", "de": "Glut", "it": "Brace"}, "answer": "EMBER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w03", "clues": {"en": "Height above the sea", "tr": "Rakım", "es": "Altitud", "pt": "Altitude", "fr": "Altitude", "de": "Höhe", "it": "Altitudine"}, "answer": "ALTITUDE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Vegetable you make chips from", "tr": "Patates", "es": "Patata", "pt": "Batata", "fr": "Pomme de terre", "de": "Kartoffel", "it": "Patata"}, "picture": "🥔", "answer": "POTATO", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Doctor for your teeth", "tr": "Diş hekimi", "es": "Dentista", "pt": "Dentista", "fr": "Dentiste", "de": "Zahnarzt", "it": "Dentista"}, "answer": "DENTIST", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Believe someone is honest", "tr": "Güvenmek", "es": "Confiar", "pt": "Confiar", "fr": "Faire confiance", "de": "Vertrauen", "it": "Fidarsi"}, "answer": "TRUST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Just made or just picked", "tr": "Taze", "es": "Fresco", "pt": "Fresco", "fr": "Frais", "de": "Frisch", "it": "Fresco"}, "answer": "FRESH", "direction": "DOWN", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w08", "clues": {"en": "Brass instrument you blow", "tr": "Trompet", "es": "Trompeta", "pt": "Trompete", "fr": "Trompette", "de": "Trompete", "it": "Tromba"}, "picture": "🎺", "answer": "TRUMPET", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w09", "clues": {"en": "Join into one", "tr": "Birleştirmek", "es": "Fusionar", "pt": "Fundir", "fr": "Fusionner", "de": "Verschmelzen", "it": "Fondere"}, "answer": "MERGE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
+    {"id": "w10", "clues": {"en": "Quality of a person", "tr": "Özellik", "es": "Rasgo", "pt": "Traço", "fr": "Trait", "de": "Merkmal", "it": "Tratto"}, "answer": "TRAIT", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 7, "column": 6}},
+    {"id": "w11", "clues": {"en": "Rest and feel calm", "tr": "Dinlenmek", "es": "Relajarse", "pt": "Relaxar", "fr": "Se détendre", "de": "Entspannen", "it": "Rilassarsi"}, "answer": "RELAX", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 2}, "startPosition": {"row": 9, "column": 3}},
+    {"id": "w12", "clues": {"en": "Lots of money", "tr": "Zenginlik", "es": "Riqueza", "pt": "Riqueza", "fr": "Richesse", "de": "Reichtum", "it": "Ricchezza"}, "answer": "WEALTH", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 1}, "startPosition": {"row": 11, "column": 2}}
+  ]
+}

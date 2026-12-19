@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 56,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Outside top layer", "tr": "Yüzey", "es": "Superficie", "pt": "Superfície", "fr": "Surface", "de": "Oberfläche", "it": "Superficie"}, "answer": "SURFACE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Wild and dangerous", "tr": "Vahşi", "es": "Feroz", "pt": "Feroz", "fr": "Féroce", "de": "Wild", "it": "Feroce"}, "answer": "FIERCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Sentence that asks something", "tr": "Soru", "es": "Pregunta", "pt": "Pergunta", "fr": "Question", "de": "Frage", "it": "Domanda"}, "picture": "❓", "answer": "QUESTION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Not joking", "tr": "Ciddi", "es": "Serio", "pt": "Sério", "fr": "Sérieux", "de": "Ernst", "it": "Serio"}, "answer": "SERIOUS", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Moving forward", "tr": "İlerleme", "es": "Progreso", "pt": "Progresso", "fr": "Progrès", "de": "Fortschritt", "it": "Progresso"}, "answer": "PROGRESS", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Small sign pinned on your shirt", "tr": "Rozet", "es": "Insignia", "pt": "Crachá", "fr": "Badge", "de": "Abzeichen", "it": "Distintivo"}, "answer": "BADGE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Black and white bird that cannot fly", "tr": "Penguen", "es": "Pingüino", "pt": "Pinguim", "fr": "Pingouin", "de": "Pinguin", "it": "Pinguino"}, "picture": "🐧", "answer": "PENGUIN", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w08", "clues": {"en": "You invite them home", "tr": "Misafir", "es": "Invitado", "pt": "Convidado", "fr": "Invité", "de": "Gast", "it": "Ospite"}, "answer": "GUEST", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
+    {"id": "w09", "clues": {"en": "School work you do at home", "tr": "Ödev", "es": "Deberes", "pt": "Lição de casa", "fr": "Devoirs", "de": "Hausaufgaben", "it": "Compiti"}, "answer": "HOMEWORK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w10", "clues": {"en": "You boil water in it", "tr": "Çaydanlık", "es": "Hervidor", "pt": "Chaleira", "fr": "Bouilloire", "de": "Wasserkocher", "it": "Bollitore"}, "answer": "KETTLE", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+  ]
+}

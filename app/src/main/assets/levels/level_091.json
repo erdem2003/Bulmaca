@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 91,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Costs little money", "tr": "Ucuz", "es": "Barato", "pt": "Barato", "fr": "Bon marché", "de": "Billig", "it": "Economico"}, "answer": "CHEAP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Shine with a moving light", "tr": "Pırıldamak", "es": "Rielar", "pt": "Tremeluzir", "fr": "Miroiter", "de": "Flimmern", "it": "Luccicare"}, "answer": "SHIMMER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Early part of the day", "tr": "Sabah", "es": "Mañana", "pt": "Manhã", "fr": "Matin", "de": "Morgen", "it": "Mattina"}, "answer": "MORNING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Very light rain", "tr": "Çisenti", "es": "Llovizna", "pt": "Garoa", "fr": "Bruine", "de": "Nieselregen", "it": "Pioggerella"}, "answer": "DRIZZLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Person who makes bread", "tr": "Fırıncı", "es": "Panadero", "pt": "Padeiro", "fr": "Boulanger", "de": "Bäcker", "it": "Fornaio"}, "answer": "BAKER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Clothing that hangs from the waist", "tr": "Etek", "es": "Falda", "pt": "Saia", "fr": "Jupe", "de": "Rock", "it": "Gonna"}, "answer": "SKIRT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Turn round and round", "tr": "Girdap", "es": "Remolino", "pt": "Redemoinho", "fr": "Tourbillon", "de": "Wirbel", "it": "Vortice"}, "picture": "🌀", "answer": "SWIRL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Seat on ropes in a park", "tr": "Salıncak", "es": "Columpio", "pt": "Balanço", "fr": "Balançoire", "de": "Schaukel", "it": "Altalena"}, "answer": "SWING", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w09", "clues": {"en": "Use badly", "tr": "İsraf etmek", "es": "Malgastar", "pt": "Desperdiçar", "fr": "Gaspiller", "de": "Verschwenden", "it": "Sprecare"}, "answer": "WASTE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

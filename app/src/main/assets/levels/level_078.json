@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 78,
+  "difficulty": 3,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Air going in and out", "tr": "Nefes", "es": "Aliento", "pt": "Fôlego", "fr": "Souffle", "de": "Atem", "it": "Respiro"}, "answer": "BREATH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Clothes for a girl", "tr": "Elbise", "es": "Vestido", "pt": "Vestido", "fr": "Robe", "de": "Kleid", "it": "Vestito"}, "picture": "👗", "answer": "DRESS", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Sea animal that barks", "tr": "Fok", "es": "Foca", "pt": "Foca", "fr": "Phoque", "de": "Robbe", "it": "Foca"}, "answer": "SEAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Tree with needles", "tr": "Çam", "es": "Pino", "pt": "Pinheiro", "fr": "Pin", "de": "Kiefer", "it": "Pino"}, "answer": "PINE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Staying steady without falling", "tr": "Denge", "es": "Equilibrio", "pt": "Equilíbrio", "fr": "Équilibre", "de": "Gleichgewicht", "it": "Equilibrio"}, "answer": "BALANCE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Round shape", "tr": "Daire", "es": "Círculo", "pt": "Círculo", "fr": "Cercle", "de": "Kreis", "it": "Cerchio"}, "picture": "⭕", "answer": "CIRCLE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "Words that end with the same sound", "tr": "Kafiye", "es": "Rima", "pt": "Rima", "fr": "Rime", "de": "Reim", "it": "Rima"}, "answer": "RHYME", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w08", "clues": {"en": "Having good luck", "tr": "Şanslı", "es": "Afortunado", "pt": "Sortudo", "fr": "Chanceux", "de": "Glückspilz", "it": "Fortunato"}, "answer": "LUCKY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "Push off the ground with your legs", "tr": "Zıplamak", "es": "Saltar", "pt": "Pular", "fr": "Sauter", "de": "Springen", "it": "Saltare"}, "answer": "JUMP", "direction": "DOWN", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w10", "clues": {"en": "Not easy to notice", "tr": "Belli belirsiz", "es": "Sutil", "pt": "Sutil", "fr": "Subtil", "de": "Subtil", "it": "Sottile"}, "answer": "SUBTLE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
+    {"id": "w11", "clues": {"en": "Machine that puts words on paper", "tr": "Yazıcı", "es": "Impresora", "pt": "Impressora", "fr": "Imprimante", "de": "Drucker", "it": "Stampante"}, "picture": "🖨️", "answer": "PRINTER", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 10, "column": 1}}
+  ]
+}

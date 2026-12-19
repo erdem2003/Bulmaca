@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": 99,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Very strong love for something", "tr": "Tutku", "es": "Pasión", "pt": "Paixão", "fr": "Passion", "de": "Leidenschaft", "it": "Passione"}, "answer": "PASSION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Long flag", "tr": "Sancak", "es": "Estandarte", "pt": "Estandarte", "fr": "Bannière", "de": "Banner", "it": "Stendardo"}, "answer": "BANNER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Say firmly that you want it", "tr": "Üstelemek", "es": "Insistir", "pt": "Insistir", "fr": "Insister", "de": "Bestehen", "it": "Insistere"}, "answer": "INSIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Shining brightly", "tr": "Işıl ışıl", "es": "Radiante", "pt": "Radiante", "fr": "Radieux", "de": "Strahlend", "it": "Radioso"}, "answer": "RADIANT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "Thin metal string", "tr": "Tel", "es": "Cable", "pt": "Fio", "fr": "Fil", "de": "Draht", "it": "Filo"}, "answer": "WIRE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "What you breathe", "tr": "Hava", "es": "Aire", "pt": "Ar", "fr": "Air", "de": "Luft", "it": "Aria"}, "answer": "AIR", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w07", "clues": {"en": "It is at the end of your leg", "tr": "Ayak", "es": "Pie", "pt": "Pé", "fr": "Pied", "de": "Fuß", "it": "Piede"}, "picture": "🦶", "answer": "FOOT", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Cloth on a boat that catches the wind", "tr": "Yelken", "es": "Vela", "pt": "Vela", "fr": "Voile", "de": "Segel", "it": "Vela"}, "picture": "⛵", "answer": "SAIL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w09", "clues": {"en": "Sudden strong wind", "tr": "Ani rüzgar", "es": "Ráfaga", "pt": "Rajada", "fr": "Rafale", "de": "Böe", "it": "Raffica"}, "answer": "GUST", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w10", "clues": {"en": "Soft shine", "tr": "Parıltı", "es": "Destello", "pt": "Brilho", "fr": "Lueur", "de": "Schimmer", "it": "Bagliore"}, "answer": "GLEAM", "direction": "DOWN", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w11", "clues": {"en": "Discussion with two sides", "tr": "Münazara", "es": "Debate", "pt": "Debate", "fr": "Débat", "de": "Debatte", "it": "Dibattito"}, "answer": "DEBATE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}},
+    {"id": "w12", "clues": {"en": "Strong feeling", "tr": "Duygu", "es": "Sentimiento", "pt": "Sentimento", "fr": "Émotion", "de": "Gefühl", "it": "Emozione"}, "answer": "EMOTION", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+  ]
+}

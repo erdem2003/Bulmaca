@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 75,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Go up a tree or a wall", "tr": "Tırmanmak", "es": "Escalar", "pt": "Escalar", "fr": "Grimper", "de": "Klettern", "it": "Arrampicarsi"}, "answer": "CLIMB", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Huge grey animal with a trunk", "tr": "Fil", "es": "Elefante", "pt": "Elefante", "fr": "Éléphant", "de": "Elefant", "it": "Elefante"}, "picture": "🐘", "answer": "ELEPHANT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Love and care for deeply", "tr": "Değer vermek", "es": "Apreciar", "pt": "Estimar", "fr": "Chérir", "de": "Schätzen", "it": "Avere caro"}, "answer": "CHERISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Group of families living together", "tr": "Kabile", "es": "Tribu", "pt": "Tribo", "fr": "Tribu", "de": "Stamm", "it": "Tribù"}, "answer": "TRIBE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Lands ruled by an emperor", "tr": "İmparatorluk", "es": "Imperio", "pt": "Império", "fr": "Empire", "de": "Kaiserreich", "it": "Impero"}, "answer": "EMPIRE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "It makes you laugh", "tr": "Komik", "es": "Gracioso", "pt": "Engraçado", "fr": "Drôle", "de": "Lustig", "it": "Divertente"}, "answer": "FUNNY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w07", "clues": {"en": "Feeling the room spin", "tr": "Başı dönen", "es": "Mareado", "pt": "Tonto", "fr": "Étourdi", "de": "Schwindelig", "it": "Stordito"}, "picture": "😵", "answer": "DIZZY", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "With lots of money", "tr": "Zengin", "es": "Rico", "pt": "Rico", "fr": "Riche", "de": "Reich", "it": "Ricco"}, "answer": "RICH", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w09", "clues": {"en": "Not in danger", "tr": "Güvenli", "es": "Seguro", "pt": "Seguro", "fr": "En sécurité", "de": "Sicher", "it": "Sicuro"}, "answer": "SAFE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w10", "clues": {"en": "Of a king or queen", "tr": "Kraliyet", "es": "Real", "pt": "Real", "fr": "Royal", "de": "Königlich", "it": "Reale"}, "answer": "ROYAL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

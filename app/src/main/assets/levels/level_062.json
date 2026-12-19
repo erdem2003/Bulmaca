@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 62,
+  "difficulty": 4,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Book for your daily secrets", "tr": "Günlük", "es": "Diario", "pt": "Diário", "fr": "Journal", "de": "Tagebuch", "it": "Diario"}, "answer": "DIARY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Bright and full of life", "tr": "Cıvıl cıvıl", "es": "Vibrante", "pt": "Vibrante", "fr": "Éclatant", "de": "Lebendig", "it": "Vibrante"}, "answer": "VIBRANT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Big vehicle for carrying goods", "tr": "Kamyon", "es": "Camión", "pt": "Caminhão", "fr": "Camion", "de": "Lastwagen", "it": "Camion"}, "picture": "🚚", "answer": "TRUCK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Very strong", "tr": "Yoğun", "es": "Intenso", "pt": "Intenso", "fr": "Intense", "de": "Intensiv", "it": "Intenso"}, "answer": "INTENSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "It flies into space", "tr": "Roket", "es": "Cohete", "pt": "Foguete", "fr": "Fusée", "de": "Rakete", "it": "Razzo"}, "picture": "🚀", "answer": "ROCKET", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Disagree with angry words", "tr": "Tartışmak", "es": "Discutir", "pt": "Discutir", "fr": "Se disputer", "de": "Streiten", "it": "Litigare"}, "answer": "ARGUE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w07", "clues": {"en": "Pick one", "tr": "Seçmek", "es": "Elegir", "pt": "Escolher", "fr": "Choisir", "de": "Wählen", "it": "Scegliere"}, "answer": "CHOOSE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Person who trains a team", "tr": "Antrenör", "es": "Entrenador", "pt": "Treinador", "fr": "Entraîneur", "de": "Trainer", "it": "Allenatore"}, "answer": "COACH", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Make completely wet", "tr": "Islatmak", "es": "Empapar", "pt": "Encharcar", "fr": "Tremper", "de": "Einweichen", "it": "Inzuppare"}, "answer": "SOAK", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w10", "clues": {"en": "Rocking bed for a baby", "tr": "Beşik", "es": "Cuna", "pt": "Berço", "fr": "Berceau", "de": "Wiege", "it": "Culla"}, "answer": "CRADLE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 8, "column": 2}}
+  ]
+}

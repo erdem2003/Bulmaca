@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 95,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Deep narrow valley", "tr": "Sarp vadi", "es": "Barranco", "pt": "Ravina", "fr": "Ravin", "de": "Schlucht", "it": "Burrone"}, "answer": "RAVINE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Very big and heavy", "tr": "Kocaman", "es": "Masivo", "pt": "Maciço", "fr": "Massif", "de": "Massiv", "it": "Massiccio"}, "answer": "MASSIVE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Water you think you see in a desert", "tr": "Serap", "es": "Espejismo", "pt": "Miragem", "fr": "Mirage", "de": "Fata Morgana", "it": "Miraggio"}, "answer": "MIRAGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "You write with ink in it", "tr": "Tükenmez kalem", "es": "Bolígrafo", "pt": "Caneta", "fr": "Stylo", "de": "Kuli", "it": "Penna"}, "picture": "🖊️", "answer": "PEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Tall column holding a roof", "tr": "Sütun", "es": "Pilar", "pt": "Pilar", "fr": "Pilier", "de": "Säule", "it": "Pilastro"}, "answer": "PILLAR", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Hard hat that keeps your head safe", "tr": "Kask", "es": "Casco", "pt": "Capacete", "fr": "Casque", "de": "Helm", "it": "Casco"}, "answer": "HELMET", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Make a happy sound", "tr": "Gülmek", "es": "Reír", "pt": "Rir", "fr": "Rire", "de": "Lachen", "it": "Ridere"}, "answer": "LAUGH", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "Mix together", "tr": "Harmanlamak", "es": "Mezclar", "pt": "Misturar", "fr": "Mélanger", "de": "Mischen", "it": "Mescolare"}, "answer": "BLEND", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w09", "clues": {"en": "Very high hill", "tr": "Dağ", "es": "Montaña", "pt": "Montanha", "fr": "Montagne", "de": "Berg", "it": "Montagna"}, "picture": "⛰️", "answer": "MOUNTAIN", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "It has buttons", "tr": "Gömlek", "es": "Camisa", "pt": "Camisa", "fr": "Chemise", "de": "Hemd", "it": "Camicia"}, "picture": "👕", "answer": "SHIRT", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

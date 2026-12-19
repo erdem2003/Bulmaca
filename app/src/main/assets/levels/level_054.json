@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 54,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Unusual", "tr": "Garip", "es": "Insólito", "pt": "Esquisito", "fr": "Étrange", "de": "Merkwürdig", "it": "Insolito"}, "answer": "STRANGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Sea animal shaped like a star", "tr": "Deniz yıldızı", "es": "Estrella de mar", "pt": "Estrela-do-mar", "fr": "Étoile de mer", "de": "Seestern", "it": "Stella marina"}, "answer": "STARFISH", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Joint between hand and arm", "tr": "Bilek", "es": "Muñeca", "pt": "Pulso", "fr": "Poignet", "de": "Handgelenk", "it": "Polso"}, "answer": "WRIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Little book you need to travel abroad", "tr": "Pasaport", "es": "Pasaporte", "pt": "Passaporte", "fr": "Passeport", "de": "Reisepass", "it": "Passaporto"}, "answer": "PASSPORT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Very large sea", "tr": "Okyanus", "es": "Océano", "pt": "Oceano", "fr": "Océan", "de": "Ozean", "it": "Oceano"}, "answer": "OCEAN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Stop before acting, unsure", "tr": "Tereddüt etmek", "es": "Dudar", "pt": "Hesitar", "fr": "Hésiter", "de": "Zögern", "it": "Esitare"}, "answer": "HESITATE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w07", "clues": {"en": "Take without asking", "tr": "Çalmak", "es": "Robar", "pt": "Roubar", "fr": "Voler", "de": "Stehlen", "it": "Rubare"}, "answer": "STEAL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w08", "clues": {"en": "Spring, summer, autumn or winter", "tr": "Mevsim", "es": "Temporada", "pt": "Temporada", "fr": "Saison", "de": "Jahreszeit", "it": "Stagione"}, "answer": "SEASON", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w09", "clues": {"en": "Game with kings and queens on a board", "tr": "Satranç", "es": "Ajedrez", "pt": "Xadrez", "fr": "Échecs", "de": "Schach", "it": "Scacchi"}, "picture": "♟️", "answer": "CHESS", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
+    {"id": "w10", "clues": {"en": "Answer to a problem", "tr": "Çözüm", "es": "Solución", "pt": "Solução", "fr": "Solution", "de": "Lösung", "it": "Soluzione"}, "answer": "SOLUTION", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

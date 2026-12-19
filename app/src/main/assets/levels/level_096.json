@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 96,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Become smaller and smaller", "tr": "Azalmak", "es": "Menguar", "pt": "Diminuir", "fr": "Diminuer", "de": "Schwinden", "it": "Diminuire"}, "answer": "DWINDLE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Room where you cook", "tr": "Mutfak", "es": "Cocina", "pt": "Cozinha", "fr": "Cuisine", "de": "Küche", "it": "Cucina"}, "answer": "KITCHEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w03", "clues": {"en": "Perfect", "tr": "İdeal", "es": "Ideal", "pt": "Ideal", "fr": "Idéal", "de": "Ideal", "it": "Ideale"}, "answer": "IDEAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Like doing something", "tr": "Keyif almak", "es": "Disfrutar", "pt": "Aproveitar", "fr": "Apprécier", "de": "Genießen", "it": "Godersi"}, "answer": "ENJOY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w05", "clues": {"en": "Empty inside", "tr": "Oyuk", "es": "Hueco", "pt": "Oco", "fr": "Creux", "de": "Hohl", "it": "Cavo"}, "answer": "HOLLOW", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 4, "column": 2}},
+    {"id": "w06", "clues": {"en": "Roof of leaves high in a forest", "tr": "Ağaç örtüsü", "es": "Dosel", "pt": "Dossel", "fr": "Canopée", "de": "Blätterdach", "it": "Volta arborea"}, "answer": "CANOPY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w07", "clues": {"en": "Think about carefully", "tr": "Düşünüp taşınmak", "es": "Reflexionar", "pt": "Ponderar", "fr": "Méditer", "de": "Grübeln", "it": "Riflettere"}, "answer": "PONDER", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w08", "clues": {"en": "You carry fruit in it", "tr": "Sepet", "es": "Cesta", "pt": "Cesta", "fr": "Panier", "de": "Korb", "it": "Cestino"}, "picture": "🧺", "answer": "BASKET", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w09", "clues": {"en": "Hard point on a goat's head", "tr": "Boynuz", "es": "Cuerno", "pt": "Chifre", "fr": "Corne", "de": "Horn", "it": "Corno"}, "answer": "HORN", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w10", "clues": {"en": "Bird that says quack", "tr": "Ördek", "es": "Pato", "pt": "Pato", "fr": "Canard", "de": "Ente", "it": "Anatra"}, "picture": "🦆", "answer": "DUCK", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 3}, "startPosition": {"row": 9, "column": 4}},
+    {"id": "w11", "clues": {"en": "Pull towards you", "tr": "Cezbetmek", "es": "Atraer", "pt": "Atrair", "fr": "Attirer", "de": "Anziehen", "it": "Attirare"}, "answer": "ATTRACT", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 0}, "startPosition": {"row": 11, "column": 1}}
+  ]
+}

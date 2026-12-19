@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 68,
+  "difficulty": 3,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Cloth that covers a window", "tr": "Perde", "es": "Cortina", "pt": "Cortina", "fr": "Rideau", "de": "Vorhang", "it": "Tendina"}, "answer": "CURTAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "King's gold hat", "tr": "Taç", "es": "Corona", "pt": "Coroa", "fr": "Couronne", "de": "Krone", "it": "Corona"}, "picture": "👑", "answer": "CROWN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Animals and fields", "tr": "Çiftlik", "es": "Granja", "pt": "Fazenda", "fr": "Ferme", "de": "Bauernhof", "it": "Fattoria"}, "answer": "FARM", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "High, steep rock by the sea", "tr": "Uçurum", "es": "Acantilado", "pt": "Penhasco", "fr": "Falaise", "de": "Klippe", "it": "Scogliera"}, "answer": "CLIFF", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Paying attention to avoid danger", "tr": "Dikkatli", "es": "Cuidadoso", "pt": "Cuidadoso", "fr": "Prudent", "de": "Vorsichtig", "it": "Attento"}, "answer": "CAREFUL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Box that slides out of a desk", "tr": "Çekmece", "es": "Cajón", "pt": "Gaveta", "fr": "Tiroir", "de": "Schublade", "it": "Cassetto"}, "answer": "DRAWER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Being wise", "tr": "Bilgelik", "es": "Sabiduría", "pt": "Sabedoria", "fr": "Sagesse", "de": "Weisheit", "it": "Saggezza"}, "answer": "WISDOM", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Line between two countries", "tr": "Sınır", "es": "Frontera", "pt": "Fronteira", "fr": "Frontière", "de": "Grenze", "it": "Confine"}, "answer": "BORDER", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w09", "clues": {"en": "Very honorable", "tr": "Asil", "es": "Noble", "pt": "Nobre", "fr": "Noble", "de": "Edel", "it": "Nobile"}, "answer": "NOBLE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w10", "clues": {"en": "Not happy", "tr": "Üzgün", "es": "Triste", "pt": "Triste", "fr": "Triste", "de": "Traurig", "it": "Triste"}, "answer": "SAD", "direction": "DOWN", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 8, "column": 2}},
+    {"id": "w11", "clues": {"en": "Moving in a beautiful way", "tr": "Narin", "es": "Garboso", "pt": "Gracioso", "fr": "Gracieux", "de": "Anmutig", "it": "Aggraziato"}, "answer": "GRACEFUL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

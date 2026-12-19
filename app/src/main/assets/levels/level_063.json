@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 63,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Lots of money or luck", "tr": "Servet", "es": "Fortuna", "pt": "Fortuna", "fr": "Fortune", "de": "Vermögen", "it": "Fortuna"}, "answer": "FORTUNE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Make someone feel better", "tr": "Teselli etmek", "es": "Consolar", "pt": "Consolar", "fr": "Réconforter", "de": "Trösten", "it": "Confortare"}, "answer": "COMFORT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Solid, not soft", "tr": "Sert", "es": "Firme", "pt": "Firme", "fr": "Ferme", "de": "Fest", "it": "Fermo"}, "answer": "FIRM", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "You shoot it from a bow", "tr": "Ok", "es": "Flecha", "pt": "Flecha", "fr": "Flèche", "de": "Pfeil", "it": "Freccia"}, "answer": "ARROW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Push air out of your mouth", "tr": "Üflemek", "es": "Soplar", "pt": "Soprar", "fr": "Souffler", "de": "Blasen", "it": "Soffiare"}, "answer": "BLOW", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "Great confusion", "tr": "Kargaşa", "es": "Caos", "pt": "Tumulto", "fr": "Tumulte", "de": "Aufruhr", "it": "Tumulto"}, "answer": "TURMOIL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Hand movement that shows a meaning", "tr": "Jest", "es": "Gesto", "pt": "Gesto", "fr": "Geste", "de": "Geste", "it": "Gesto"}, "answer": "GESTURE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Happy face", "tr": "Gülümseme", "es": "Sonrisa", "pt": "Sorriso", "fr": "Sourire", "de": "Lächeln", "it": "Sorriso"}, "picture": "🙂", "answer": "SMILE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w09", "clues": {"en": "Spring flower in many colors", "tr": "Lale", "es": "Tulipán", "pt": "Tulipa", "fr": "Tulipe", "de": "Tulpe", "it": "Tulipano"}, "picture": "🌷", "answer": "TULIP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w10", "clues": {"en": "You can see it", "tr": "Görünür", "es": "Visible", "pt": "Visível", "fr": "Visible", "de": "Sichtbar", "it": "Visibile"}, "answer": "VISIBLE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w11", "clues": {"en": "Place to sit in a car", "tr": "Koltuk", "es": "Asiento", "pt": "Assento", "fr": "Siège", "de": "Sitz", "it": "Sedile"}, "picture": "💺", "answer": "SEAT", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 7, "column": 7}}
+  ]
+}

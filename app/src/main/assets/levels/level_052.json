@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 52,
+  "difficulty": 4,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Clapping after a show", "tr": "Alkış", "es": "Aplauso", "pt": "Aplauso", "fr": "Applaudissements", "de": "Beifall", "it": "Applauso"}, "answer": "APPLAUSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You wear it when you cook", "tr": "Önlük", "es": "Delantal", "pt": "Avental", "fr": "Tablier", "de": "Schürze", "it": "Grembiule"}, "answer": "APRON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Family member who lived long ago", "tr": "Ata", "es": "Antepasado", "pt": "Antepassado", "fr": "Ancêtre", "de": "Vorfahr", "it": "Antenato"}, "answer": "ANCESTOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Place where trains stop", "tr": "İstasyon", "es": "Estación", "pt": "Estação", "fr": "Gare", "de": "Bahnhof", "it": "Stazione"}, "answer": "STATION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Fly smoothly without flapping", "tr": "Süzülmek", "es": "Planear", "pt": "Planar", "fr": "Planer", "de": "Gleiten", "it": "Planare"}, "answer": "GLIDE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Worn in cold weather", "tr": "Palto", "es": "Abrigo", "pt": "Casaco", "fr": "Manteau", "de": "Mantel", "it": "Cappotto"}, "picture": "🧥", "answer": "COAT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 2, "column": 4}},
+    {"id": "w07", "clues": {"en": "Long search for something", "tr": "Arayış", "es": "Búsqueda", "pt": "Busca", "fr": "Quête", "de": "Suche", "it": "Ricerca"}, "answer": "QUEST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Hot place full of sand", "tr": "Çöl", "es": "Mucha arena y poca agua", "pt": "Muita areia, pouca água", "fr": "Beaucoup de sable", "de": "Wüste", "it": "Tanta sabbia, poca acqua"}, "picture": "🏜️", "answer": "DESERT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w09", "clues": {"en": "Nervous with new people", "tr": "Utangaç", "es": "Vergonzoso", "pt": "Envergonhado", "fr": "Réservé", "de": "Scheu", "it": "Riservato"}, "answer": "SHY", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w10", "clues": {"en": "You type on it", "tr": "Klavye", "es": "Teclado", "pt": "Teclado", "fr": "Clavier", "de": "Tastatur", "it": "Tastiera"}, "picture": "⌨️", "answer": "KEYBOARD", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

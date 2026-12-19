@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 66,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Pink fish that swims up rivers", "tr": "Somon", "es": "Salmón", "pt": "Salmão", "fr": "Saumon", "de": "Lachs", "it": "Salmone"}, "answer": "SALMON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "More than enough", "tr": "Bol", "es": "Abundante", "pt": "Abundante", "fr": "Abondant", "de": "Reichlich", "it": "Abbondante"}, "answer": "ABUNDANT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Not boasting", "tr": "Mütevazı", "es": "Modesto", "pt": "Modesto", "fr": "Modeste", "de": "Zurückhaltend", "it": "Modesto"}, "answer": "MODEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Ask someone to a party", "tr": "Davet etmek", "es": "Invitar", "pt": "Convidar", "fr": "Inviter", "de": "Einladen", "it": "Invitare"}, "answer": "INVITE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "With everything in its place", "tr": "Derli toplu", "es": "Arreglado", "pt": "Organizado", "fr": "Rangé", "de": "Aufgeräumt", "it": "In ordine"}, "answer": "TIDY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Small white flower", "tr": "Papatya", "es": "Margarita", "pt": "Margarida", "fr": "Pâquerette", "de": "Gänseblümchen", "it": "Margherita"}, "picture": "🌼", "answer": "DAISY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Earn by what you did", "tr": "Hak etmek", "es": "Merecer", "pt": "Merecer", "fr": "Mériter", "de": "Verdienen", "it": "Meritare"}, "answer": "DESERVE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w08", "clues": {"en": "Go down", "tr": "İnmek", "es": "Descender", "pt": "Descer", "fr": "Descendre", "de": "Absteigen", "it": "Scendere"}, "answer": "DESCEND", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "Move to music", "tr": "Dans", "es": "Baile", "pt": "Dança", "fr": "Danse", "de": "Tanz", "it": "Ballo"}, "picture": "💃", "answer": "DANCE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 7, "column": 5}},
+    {"id": "w10", "clues": {"en": "Raised floor in a theatre", "tr": "Sahne", "es": "Escenario", "pt": "Palco", "fr": "Scène", "de": "Bühne", "it": "Palco"}, "answer": "STAGE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 8, "column": 3}},
+    {"id": "w11", "clues": {"en": "Reach a goal by hard work", "tr": "Başarmak", "es": "Lograr", "pt": "Alcançar", "fr": "Accomplir", "de": "Erreichen", "it": "Raggiungere"}, "answer": "ACHIEVE", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+  ]
+}

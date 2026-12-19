@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 84,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Very deep place in the sea", "tr": "Dipsiz derinlik", "es": "Abismo", "pt": "Abismo", "fr": "Abîme", "de": "Abgrund", "it": "Abisso"}, "answer": "ABYSS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Black glass from volcanoes", "tr": "Obsidyen", "es": "Obsidiana", "pt": "Obsidiana", "fr": "Obsidienne", "de": "Obsidian", "it": "Ossidiana"}, "answer": "OBSIDIAN", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Small instrument played with a bow", "tr": "Keman", "es": "Violín", "pt": "Violino", "fr": "Violon", "de": "Geige", "it": "Violino"}, "picture": "🎻", "answer": "VIOLIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Put up with something hard", "tr": "Dayanmak", "es": "Soportar", "pt": "Suportar", "fr": "Endurer", "de": "Ertragen", "it": "Sopportare"}, "answer": "ENDURE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "It helps you do things", "tr": "Faydalı", "es": "Útil", "pt": "Útil", "fr": "Utile", "de": "Nützlich", "it": "Utile"}, "answer": "USEFUL", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Thin white ice on the grass", "tr": "Kırağı", "es": "Escarcha", "pt": "Geada", "fr": "Givre", "de": "Raureif", "it": "Brina"}, "answer": "FROST", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Jump back up like a ball", "tr": "Sekmek", "es": "Rebotar", "pt": "Quicar", "fr": "Rebondir", "de": "Hüpfen", "it": "Rimbalzare"}, "answer": "BOUNCE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "With little money", "tr": "Fakir", "es": "Pobre", "pt": "Pobre", "fr": "Pauvre", "de": "Arm", "it": "Povero"}, "answer": "POOR", "direction": "DOWN", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w09", "clues": {"en": "Magic drink", "tr": "İksir", "es": "Poción", "pt": "Poção", "fr": "Potion", "de": "Zaubertrank", "it": "Pozione"}, "picture": "🧪", "answer": "POTION", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w10", "clues": {"en": "Get to a place", "tr": "Varmak", "es": "Llegar", "pt": "Chegar", "fr": "Arriver", "de": "Ankommen", "it": "Arrivare"}, "answer": "ARRIVE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

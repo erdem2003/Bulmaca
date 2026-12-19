@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 57,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Stop something from happening", "tr": "Önlemek", "es": "Prevenir", "pt": "Prevenir", "fr": "Empêcher", "de": "Verhindern", "it": "Prevenire"}, "answer": "PREVENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Opposite of pull", "tr": "İtmek", "es": "Empujar", "pt": "Empurrar", "fr": "Pousser", "de": "Drücken", "it": "Spingere"}, "answer": "PUSH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Very cute", "tr": "Sevimli", "es": "Adorable", "pt": "Adorável", "fr": "Adorable", "de": "Entzückend", "it": "Adorabile"}, "answer": "ADORABLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Kind and nice to others", "tr": "Arkadaş canlısı", "es": "Amable", "pt": "Simpático", "fr": "Aimable", "de": "Freundlich", "it": "Amichevole"}, "answer": "FRIENDLY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Tiny fish that looks like a horse", "tr": "Denizatı", "es": "Caballito de mar", "pt": "Cavalo-marinho", "fr": "Hippocampe", "de": "Seepferdchen", "it": "Cavalluccio marino"}, "answer": "SEAHORSE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Find the size of something", "tr": "Ölçmek", "es": "Medir", "pt": "Medir", "fr": "Mesurer", "de": "Messen", "it": "Misurare"}, "answer": "MEASURE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Plan to win", "tr": "Strateji", "es": "Estrategia", "pt": "Estratégia", "fr": "Stratégie", "de": "Strategie", "it": "Strategia"}, "answer": "STRATEGY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w08", "clues": {"en": "Answer without knowing", "tr": "Tahmin etmek", "es": "Adivinar", "pt": "Adivinhar", "fr": "Deviner", "de": "Raten", "it": "Indovinare"}, "answer": "GUESS", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 7, "column": 6}},
+    {"id": "w09", "clues": {"en": "The hottest season", "tr": "Yaz mevsimi", "es": "Verano", "pt": "Verão", "fr": "Été", "de": "Heiße Jahreszeit", "it": "Estate"}, "answer": "SUMMER", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}},
+    {"id": "w10", "clues": {"en": "River animal that swims on its back", "tr": "Su samuru", "es": "Nutria", "pt": "Lontra", "fr": "Loutre", "de": "Otter", "it": "Lontra"}, "picture": "🦦", "answer": "OTTER", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+  ]
+}

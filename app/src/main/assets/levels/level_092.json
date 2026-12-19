@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 92,
+  "difficulty": 4,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Tell everyone officially", "tr": "Duyurmak", "es": "Anunciar", "pt": "Anunciar", "fr": "Annoncer", "de": "Ankündigen", "it": "Annunciare"}, "answer": "ANNOUNCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Very cross", "tr": "Kızgın", "es": "Enfadado", "pt": "Bravo", "fr": "Fâché", "de": "Wütend", "it": "Arrabbiato"}, "picture": "😠", "answer": "ANGRY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Narrow crack in a rock", "tr": "Yarık", "es": "Hendidura", "pt": "Fenda", "fr": "Crevasse", "de": "Spalte", "it": "Fessura"}, "answer": "CREVICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Not fast", "tr": "Yavaş", "es": "Lento", "pt": "Lento", "fr": "Lent", "de": "Langsam", "it": "Lento"}, "answer": "SLOW", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w05", "clues": {"en": "Small group close together", "tr": "Küme", "es": "Grupo", "pt": "Aglomerado", "fr": "Grappe", "de": "Haufen", "it": "Grappolo"}, "answer": "CLUSTER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "Giving off light", "tr": "Işıklı", "es": "Luminoso", "pt": "Luminoso", "fr": "Lumineux", "de": "Leuchtend", "it": "Luminoso"}, "answer": "LUMINOUS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Metal pin you turn into wood", "tr": "Vida", "es": "Tornillo", "pt": "Parafuso", "fr": "Vis", "de": "Schraube", "it": "Vite"}, "picture": "🔩", "answer": "SCREW", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Material from trees", "tr": "Tahta", "es": "Madera", "pt": "Madeira", "fr": "Bois", "de": "Holz", "it": "Legno"}, "answer": "WOOD", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w09", "clues": {"en": "Walk around with no plan", "tr": "Dolaşmak", "es": "Deambular", "pt": "Vaguear", "fr": "Flâner", "de": "Umherwandern", "it": "Vagabondare"}, "answer": "WANDER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

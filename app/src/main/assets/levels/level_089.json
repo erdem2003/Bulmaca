@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 89,
+  "difficulty": 5,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "You walk on it in a room", "tr": "Zemin", "es": "Suelo", "pt": "Chão", "fr": "Sol", "de": "Boden", "it": "Pavimento"}, "answer": "FLOOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Easy to bend", "tr": "Esnek", "es": "Flexible", "pt": "Flexível", "fr": "Flexible", "de": "Biegsam", "it": "Flessibile"}, "answer": "FLEXIBLE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Grey bird in city squares", "tr": "Güvercin", "es": "Paloma", "pt": "Pombo", "fr": "Pigeon", "de": "Taube", "it": "Piccione"}, "answer": "PIGEON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Tiny shiny bits", "tr": "Sim", "es": "Purpurina", "pt": "Purpurina", "fr": "Paillettes", "de": "Glitzer", "it": "Brillantini"}, "answer": "GLITTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Join two things", "tr": "Bağlamak", "es": "Conectar", "pt": "Conectar", "fr": "Relier", "de": "Verbinden", "it": "Collegare"}, "answer": "CONNECT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Stay longer than needed", "tr": "Oyalanmak", "es": "Demorarse", "pt": "Demorar-se", "fr": "S'attarder", "de": "Verweilen", "it": "Indugiare"}, "answer": "LINGER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w07", "clues": {"en": "Send a rocket into the sky", "tr": "Fırlatmak", "es": "Lanzar", "pt": "Lançar", "fr": "Lancer", "de": "Starten", "it": "Lanciare"}, "answer": "LAUNCH", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "Shape with four equal sides", "tr": "Kare", "es": "Cuadrado", "pt": "Quadrado", "fr": "Carré", "de": "Quadrat", "it": "Quadrato"}, "answer": "SQUARE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w09", "clues": {"en": "Likes telling others what to do", "tr": "Otoriter", "es": "Mandón", "pt": "Mandão", "fr": "Autoritaire", "de": "Herrisch", "it": "Prepotente"}, "answer": "BOSSY", "direction": "DOWN", "cluePosition": {"row": 6, "column": 7}, "startPosition": {"row": 7, "column": 7}},
+    {"id": "w10", "clues": {"en": "The whole universe", "tr": "Evren", "es": "Cosmos", "pt": "Cosmos", "fr": "Cosmos", "de": "Kosmos", "it": "Cosmo"}, "answer": "COSMOS", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 9, "column": 2}},
+    {"id": "w11", "clues": {"en": "Hold and take somewhere", "tr": "Taşımak", "es": "Llevar", "pt": "Carregar", "fr": "Porter", "de": "Tragen", "it": "Portare"}, "answer": "CARRY", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 3}, "startPosition": {"row": 11, "column": 3}}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 61,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Watching carefully", "tr": "Uyanık", "es": "Alerta", "pt": "Alerta", "fr": "Vigilant", "de": "Wachsam", "it": "Vigile"}, "answer": "ALERT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Usual weather of a place", "tr": "İklim", "es": "Clima", "pt": "Clima", "fr": "Climat", "de": "Klima", "it": "Clima"}, "answer": "CLIMATE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Way of doing something", "tr": "Yöntem", "es": "Método", "pt": "Método", "fr": "Méthode", "de": "Methode", "it": "Metodo"}, "answer": "METHOD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Not shaking", "tr": "Sabit", "es": "Estable", "pt": "Estável", "fr": "Stable", "de": "Stetig", "it": "Stabile"}, "answer": "STEADY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Have tears in your eyes", "tr": "Ağlamak", "es": "Llorar", "pt": "Chorar", "fr": "Pleurer", "de": "Weinen", "it": "Piangere"}, "picture": "😢", "answer": "CRY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "It has 24 hours", "tr": "Gün", "es": "Día", "pt": "Dia", "fr": "Jour", "de": "Tag", "it": "Giorno"}, "answer": "DAY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w07", "clues": {"en": "Bend paper in half", "tr": "Katlamak", "es": "Doblar", "pt": "Dobrar", "fr": "Plier", "de": "Falten", "it": "Piegare"}, "answer": "FOLD", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "It gives light on a desk", "tr": "Lamba", "es": "Lámpara", "pt": "Luminária", "fr": "Lampe", "de": "Lampe", "it": "Lampada"}, "answer": "LAMP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w09", "clues": {"en": "Opposite of push", "tr": "Çekmek", "es": "Tirar", "pt": "Puxar", "fr": "Tirer", "de": "Ziehen", "it": "Tirare"}, "answer": "PULL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 6, "column": 6}},
+    {"id": "w10", "clues": {"en": "Make water flow from a jug", "tr": "Dökmek", "es": "Verter", "pt": "Despejar", "fr": "Verser", "de": "Gießen", "it": "Versare"}, "answer": "POUR", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}},
+    {"id": "w11", "clues": {"en": "Colored part of a flower", "tr": "Taç yaprağı", "es": "Pétalo", "pt": "Pétala", "fr": "Pétale", "de": "Blütenblatt", "it": "Petalo"}, "answer": "PETAL", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 9, "column": 2}}
+  ]
+}

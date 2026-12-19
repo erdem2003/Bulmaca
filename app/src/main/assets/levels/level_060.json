@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 60,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Did nothing wrong", "tr": "Masum", "es": "Inocente", "pt": "Inocente", "fr": "Innocent", "de": "Unschuldig", "it": "Innocente"}, "answer": "INNOCENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Without end", "tr": "Sonsuz", "es": "Infinito", "pt": "Infinito", "fr": "Infini", "de": "Unendlich", "it": "Infinito"}, "picture": "♾️", "answer": "INFINITE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Make something for the first time", "tr": "İcat etmek", "es": "Inventar", "pt": "Inventar", "fr": "Inventer", "de": "Erfinden", "it": "Inventare"}, "answer": "INVENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "Try to win against others", "tr": "Yarışmak", "es": "Competir", "pt": "Competir", "fr": "Rivaliser", "de": "Wetteifern", "it": "Competere"}, "answer": "COMPETE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Rich", "tr": "Varlıklı", "es": "Adinerado", "pt": "Abastado", "fr": "Aisé", "de": "Wohlhabend", "it": "Benestante"}, "answer": "WEALTHY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w06", "clues": {"en": "It keeps food cold", "tr": "Buzdolabı", "es": "Nevera", "pt": "Geladeira", "fr": "Frigo", "de": "Kühlschrank", "it": "Frigorifero"}, "answer": "FRIDGE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w07", "clues": {"en": "Road in a town", "tr": "Sokak", "es": "Calle", "pt": "Rua", "fr": "Rue", "de": "Straße", "it": "Via"}, "answer": "STREET", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w08", "clues": {"en": "Red flower with thorns", "tr": "Gül", "es": "Rosa", "pt": "Rosa", "fr": "Rose", "de": "Rose", "it": "Rosa"}, "picture": "🌹", "answer": "ROSE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w09", "clues": {"en": "Sharp point on a rose", "tr": "Diken", "es": "Espina", "pt": "Espinho", "fr": "Épine", "de": "Dorn", "it": "Spina"}, "answer": "THORN", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 7, "column": 5}},
+    {"id": "w10", "clues": {"en": "Secret word to open your account", "tr": "Şifre", "es": "Contraseña", "pt": "Senha", "fr": "Mot de passe", "de": "Passwort", "it": "Password"}, "answer": "PASSWORD", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w11", "clues": {"en": "Wooden wall around a garden", "tr": "Çit", "es": "Valla", "pt": "Cerca", "fr": "Clôture", "de": "Zaun", "it": "Recinto"}, "answer": "FENCE", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 2}, "startPosition": {"row": 11, "column": 3}}
+  ]
+}

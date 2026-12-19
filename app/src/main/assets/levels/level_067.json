@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 67,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Cure for an illness", "tr": "Çare", "es": "Remedio", "pt": "Remédio", "fr": "Remède", "de": "Heilmittel", "it": "Rimedio"}, "answer": "REMEDY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Cannot stay still", "tr": "Huzursuz", "es": "Inquieto", "pt": "Inquieto", "fr": "Agité", "de": "Unruhig", "it": "Irrequieto"}, "answer": "RESTLESS", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Shape with three sides", "tr": "Üçgen", "es": "Triángulo", "pt": "Triângulo", "fr": "Triangle", "de": "Dreieck", "it": "Triangolo"}, "picture": "🔺", "answer": "TRIANGLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Space rock burning in the sky", "tr": "Göktaşı", "es": "Meteoro", "pt": "Meteoro", "fr": "Météore", "de": "Meteor", "it": "Meteora"}, "answer": "METEOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "No sound at all", "tr": "Sessizlik", "es": "Silencio", "pt": "Silêncio", "fr": "Silence", "de": "Stille", "it": "Silenzio"}, "picture": "🤫", "answer": "SILENCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "Make up your mind", "tr": "Karar vermek", "es": "Decidir", "pt": "Decidir", "fr": "Décider", "de": "Entscheiden", "it": "Decidere"}, "answer": "DECIDE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Something you do often", "tr": "Alışkanlık", "es": "Hábito", "pt": "Hábito", "fr": "Habitude", "de": "Gewohnheit", "it": "Abitudine"}, "answer": "HABIT", "direction": "DOWN", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w08", "clues": {"en": "Let someone do something", "tr": "İzin vermek", "es": "Permitir", "pt": "Permitir", "fr": "Permettre", "de": "Erlauben", "it": "Permettere"}, "answer": "ALLOW", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 7, "column": 5}},
+    {"id": "w09", "clues": {"en": "One side of paper in a book", "tr": "Sayfa", "es": "Página", "pt": "Página", "fr": "Page", "de": "Seite", "it": "Pagina"}, "answer": "PAGE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
+    {"id": "w10", "clues": {"en": "Go away from a place", "tr": "Ayrılmak", "es": "Salir", "pt": "Sair", "fr": "Partir", "de": "Verlassen", "it": "Partire"}, "answer": "LEAVE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}},
+    {"id": "w11", "clues": {"en": "Land ruled by a king", "tr": "Krallık", "es": "Reino", "pt": "Reino", "fr": "Royaume", "de": "Königreich", "it": "Regno"}, "answer": "KINGDOM", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

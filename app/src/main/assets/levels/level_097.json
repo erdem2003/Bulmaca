@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 97,
+  "difficulty": 4,
+  "rows": 12,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "One of five on a hand", "tr": "Parmak", "es": "Dedo", "pt": "Dedo", "fr": "Doigt", "de": "Finger", "it": "Dito"}, "answer": "FINGER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Far away", "tr": "Uzaktaki", "es": "Lejano", "pt": "Distante", "fr": "Lointain", "de": "Fern", "it": "Lontano"}, "answer": "DISTANT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Very fast stream of water", "tr": "Coşkun akıntı", "es": "Torrente", "pt": "Torrente", "fr": "Torrent", "de": "Sturzbach", "it": "Torrente"}, "answer": "TORRENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w04", "clues": {"en": "Light and delicate, like air", "tr": "Hayalimsi", "es": "Etéreo", "pt": "Etéreo", "fr": "Éthéré", "de": "Ätherisch", "it": "Etereo"}, "answer": "ETHEREAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Sudden rush forward", "tr": "Kabarma", "es": "Oleada", "pt": "Surto", "fr": "Déferlement", "de": "Woge", "it": "Ondata"}, "answer": "SURGE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w06", "clues": {"en": "Big vehicle for many people", "tr": "Otobüs", "es": "Autobús", "pt": "Ônibus", "fr": "Bus", "de": "Bus", "it": "Autobus"}, "picture": "🚌", "answer": "BUS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w07", "clues": {"en": "Able to cut", "tr": "Keskin", "es": "Afilado", "pt": "Afiado", "fr": "Tranchant", "de": "Scharf", "it": "Affilato"}, "answer": "SHARP", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w08", "clues": {"en": "Hold out to someone", "tr": "Teklif etmek", "es": "Ofrecer", "pt": "Oferecer", "fr": "Offrir", "de": "Anbieten", "it": "Offrire"}, "answer": "OFFER", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 7, "column": 5}},
+    {"id": "w09", "clues": {"en": "Thing you use to fix or make things", "tr": "Alet", "es": "Herramienta", "pt": "Ferramenta", "fr": "Outil", "de": "Werkzeug", "it": "Attrezzo"}, "answer": "TOOL", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}},
+    {"id": "w10", "clues": {"en": "Calm and quiet", "tr": "Huzurlu", "es": "Pacífico", "pt": "Pacífico", "fr": "Paisible", "de": "Friedlich", "it": "Pacifico"}, "answer": "PEACEFUL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
+    {"id": "w11", "clues": {"en": "Catch and keep", "tr": "Ele geçirmek", "es": "Capturar", "pt": "Capturar", "fr": "Capturer", "de": "Fangen", "it": "Catturare"}, "answer": "CAPTURE", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+  ]
+}

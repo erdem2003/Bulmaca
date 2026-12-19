@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 88,
+  "difficulty": 3,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Clever sea animal that jumps", "tr": "Yunus", "es": "Delfín", "pt": "Golfinho", "fr": "Dauphin", "de": "Delfin", "it": "Delfino"}, "picture": "🐬", "answer": "DOLPHIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Glass container for water", "tr": "Şişe", "es": "Botella", "pt": "Garrafa", "fr": "Bouteille", "de": "Flasche", "it": "Bottiglia"}, "answer": "BOTTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w03", "clues": {"en": "Sleeping, not active now", "tr": "Uykuda", "es": "Latente", "pt": "Adormecido", "fr": "Endormi", "de": "Ruhend", "it": "Dormiente"}, "answer": "DORMANT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w04", "clues": {"en": "Person who dances", "tr": "Dansçı", "es": "Bailarín", "pt": "Dançarino", "fr": "Danseur", "de": "Tänzer", "it": "Ballerino"}, "answer": "DANCER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w05", "clues": {"en": "Package sent by post", "tr": "Koli", "es": "Paquete", "pt": "Pacote", "fr": "Colis", "de": "Paket", "it": "Pacco"}, "answer": "PARCEL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w06", "clues": {"en": "Small reptile that loves the sun", "tr": "Kertenkele", "es": "Lagarto", "pt": "Lagarto", "fr": "Lézard", "de": "Eidechse", "it": "Lucertola"}, "picture": "🦎", "answer": "LIZARD", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w07", "clues": {"en": "Surprise greatly", "tr": "Şaşırtmak", "es": "Asombrar", "pt": "Espantar", "fr": "Étonner", "de": "Erstaunen", "it": "Stupire"}, "answer": "AMAZE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w08", "clues": {"en": "Feeling of not being sure", "tr": "Şüphe", "es": "Duda", "pt": "Dúvida", "fr": "Doute", "de": "Zweifel", "it": "Dubbio"}, "answer": "DOUBT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w09", "clues": {"en": "Make fun of in a playful way", "tr": "Takılmak", "es": "Burlarse", "pt": "Provocar", "fr": "Taquiner", "de": "Necken", "it": "Prendere in giro"}, "answer": "TEASE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w10", "clues": {"en": "Take air in and out", "tr": "Nefes almak", "es": "Respirar", "pt": "Respirar", "fr": "Respirer", "de": "Atmen", "it": "Respirare"}, "answer": "BREATHE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 10, "column": 1}}
+  ]
+}

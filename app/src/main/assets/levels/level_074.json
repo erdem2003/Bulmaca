@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 74,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Always loyal", "tr": "Vefalı", "es": "Fiel", "pt": "Fiel", "fr": "Fidèle", "de": "Getreu", "it": "Fedele"}, "answer": "FAITHFUL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Person who sings", "tr": "Şarkıcı", "es": "Cantante", "pt": "Cantor", "fr": "Chanteur", "de": "Sänger", "it": "Cantante"}, "answer": "SINGER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w03", "clues": {"en": "Act as if something is true", "tr": "Rol yapmak", "es": "Fingir", "pt": "Fingir", "fr": "Faire semblant", "de": "So tun", "it": "Fingere"}, "answer": "PRETEND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "Say numbers in order", "tr": "Saymak", "es": "Contar", "pt": "Contar", "fr": "Compter", "de": "Zählen", "it": "Contare"}, "answer": "COUNT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
+    {"id": "w05", "clues": {"en": "Place where old papers are kept", "tr": "Arşiv", "es": "Archivo", "pt": "Arquivo", "fr": "Archives", "de": "Archiv", "it": "Archivio"}, "answer": "ARCHIVE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 2, "column": 1}},
+    {"id": "w06", "clues": {"en": "Try very hard with difficulty", "tr": "Mücadele etmek", "es": "Luchar", "pt": "Lutar", "fr": "Lutter", "de": "Kämpfen", "it": "Lottare"}, "answer": "STRUGGLE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Pointed top of a mountain", "tr": "Doruk", "es": "Pico", "pt": "Pico", "fr": "Pic", "de": "Spitze", "it": "Picco"}, "answer": "PEAK", "direction": "DOWN", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}},
+    {"id": "w08", "clues": {"en": "Brave and confident", "tr": "Cüretkar", "es": "Audaz", "pt": "Ousado", "fr": "Audacieux", "de": "Kühn", "it": "Audace"}, "answer": "BOLD", "direction": "DOWN", "cluePosition": {"row": 7, "column": 5}, "startPosition": {"row": 7, "column": 6}},
+    {"id": "w09", "clues": {"en": "Strong warm feeling for someone", "tr": "Sevgi", "es": "Amor", "pt": "Amor", "fr": "Amour", "de": "Liebe", "it": "Amore"}, "answer": "LOVE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w10", "clues": {"en": "Not thin", "tr": "Kalın", "es": "Grueso", "pt": "Grosso", "fr": "Épais", "de": "Dick", "it": "Spesso"}, "answer": "THICK", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}},
+    {"id": "w11", "clues": {"en": "Friend who helps you in a fight", "tr": "Müttefik", "es": "Aliado", "pt": "Aliado", "fr": "Allié", "de": "Verbündeter", "it": "Alleato"}, "answer": "ALLY", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 3}, "startPosition": {"row": 9, "column": 4}}
+  ]
+}

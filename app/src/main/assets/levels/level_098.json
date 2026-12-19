@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 98,
+  "difficulty": 3,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Flower before it opens", "tr": "Tomurcuk", "es": "Brote", "pt": "Botão", "fr": "Bourgeon", "de": "Knospe", "it": "Bocciolo"}, "answer": "BUD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Extremely beautiful", "tr": "Muhteşem", "es": "Sublime", "pt": "Sublime", "fr": "Sublime", "de": "Großartig", "it": "Sublime"}, "answer": "SUBLIME", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Grass area for sport or farming", "tr": "Tarla", "es": "Campo", "pt": "Campo", "fr": "Champ", "de": "Feld", "it": "Campo"}, "answer": "FIELD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Between head and shoulders", "tr": "Boyun", "es": "Cuello", "pt": "Pescoço", "fr": "Cou", "de": "Hals", "it": "Collo"}, "answer": "NECK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Your dad", "tr": "Baba", "es": "Padre", "pt": "Pai", "fr": "Père", "de": "Vater", "it": "Padre"}, "answer": "FATHER", "direction": "DOWN", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Small waterfall", "tr": "Çağlayan", "es": "Cascada", "pt": "Cascata", "fr": "Cascade", "de": "Kaskade", "it": "Cascata"}, "answer": "CASCADE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Win control of", "tr": "Fethetmek", "es": "Conquistar", "pt": "Conquistar", "fr": "Conquérir", "de": "Erobern", "it": "Conquistare"}, "answer": "CONQUER", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w08", "clues": {"en": "You call people with it", "tr": "Telefon", "es": "Teléfono", "pt": "Telefone", "fr": "Téléphone", "de": "Telefon", "it": "Telefono"}, "picture": "📱", "answer": "PHONE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Burning stick for light", "tr": "Meşale", "es": "Antorcha", "pt": "Tocha", "fr": "Torche", "de": "Fackel", "it": "Torcia"}, "answer": "TORCH", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w10", "clues": {"en": "Shaped like a ball", "tr": "Yuvarlak", "es": "Redondo", "pt": "Redondo", "fr": "Rond", "de": "Rund", "it": "Rotondo"}, "answer": "ROUND", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
+    {"id": "w11", "clues": {"en": "Rub with sharp nails", "tr": "Kaşımak", "es": "Rascar", "pt": "Coçar", "fr": "Gratter", "de": "Kratzen", "it": "Grattare"}, "answer": "SCRATCH", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 10, "column": 1}}
+  ]
+}
