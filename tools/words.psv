@@ -174,3 +174,122 @@ REPEAT|B1|Say it again|Tekrar etmek|Decir otra vez|Dizer outra vez|Redire|Wieder
 IMPROVE|B1|Make better|Geliştirmek|Mejorar|Melhorar|Améliorer|Verbessern|Migliorare|
 EXPLORE|B1|Discover new places|Keşfetmek|Descubrir lugares|Descobrir lugares|Découvrir des lieux|Erforschen|Scoprire luoghi|
 PROTECT|B1|Keep safe|Korumak|Proteger|Proteger|Protéger|Schützen|Proteggere|
+ANCHOR|B1|Heavy hook that holds a ship still|Çapa|Ancla|Âncora|Ancre|Anker|Ancora|⚓
+CANDLE|A2|Wax light with a flame|Mum|Vela|Vela|Bougie|Kerze|Candela|🕯️
+CLIMB|B1|Go up a tree or a wall|Tırmanmak|Escalar|Escalar|Grimper|Klettern|Arrampicarsi|
+COAST|B1|Land next to the sea|Sahil|Costa|Costa|Côte|Küste|Costa|
+COTTON|B1|Soft plant used for shirts|Pamuk|Algodón|Algodão|Coton|Baumwolle|Cotone|
+DIARY|B1|Book for your daily secrets|Günlük|Diario|Diário|Journal|Tagebuch|Diario|
+ENGINE|B1|Part that makes a car move|Motor|Motor|Motor|Moteur|Motor|Motore|
+FEATHER|B1|Light, soft thing on a bird|Tüy|Pluma|Pena|Plume|Feder|Piuma|
+GLOVE|A2|You wear it on your hand|Eldiven|Guante|Luva|Gant|Handschuh|Guanto|🧤
+MARKET|A2|Place to buy fruit and vegetables|Pazar|Mercado|Mercado|Marché|Markt|Mercato|
+MEDAL|B1|Prize for the winner of a race|Madalya|Medalla|Medalha|Médaille|Medaille|Medaglia|🏅
+PARROT|B1|Colorful bird that can talk|Papağan|Loro|Papagaio|Perroquet|Papagei|Pappagallo|🦜
+PLANET|B1|Earth and Mars are two of them|Gezegen|Planeta|Planeta|Planète|Planet|Pianeta|🪐
+POCKET|B1|Small bag sewn into trousers|Cep|Bolsillo|Bolso|Poche|Tasche|Tasca|
+PUZZLE|B1|Game you have to solve|Bulmaca|Rompecabezas|Quebra-cabeça|Casse-tête|Puzzle|Rompicapo|🧩
+ROCKET|A2|It flies into space|Roket|Cohete|Foguete|Fusée|Rakete|Razzo|🚀
+SAILOR|B1|Person who works on a ship|Denizci|Marinero|Marinheiro|Marin|Seemann|Marinaio|
+SHELL|B1|Hard cover you find on the beach|Deniz kabuğu|Concha|Concha|Coquillage|Muschel|Conchiglia|🐚
+SILVER|B1|Shiny grey metal|Gümüş|Plata|Prata|Argent|Silber|Argento|
+SPIDER|A2|It has eight legs|Örümcek|Araña|Aranha|Araignée|Spinne|Ragno|🕷️
+TENT|A2|Cloth house for camping|Çadır|Carpa|Barraca|Tente|Zelt|Tenda|⛺
+VILLAGE|A2|Small town in the country|Köy|Pueblo|Aldeia|Village|Dorf|Villaggio|
+WALLET|B1|Small case for your money|Cüzdan|Cartera|Carteira|Portefeuille|Geldbörse|Portafoglio|
+WHISTLE|B1|Blow it to make a high sound|Düdük|Silbato|Apito|Sifflet|Pfeife|Fischietto|
+WOOL|B1|Soft hair from sheep|Yün|Lana|Lã|Laine|Wolle|Lana|🧶
+CARPET|B1|Thick cloth on the floor|Halı|Alfombra|Tapete|Tapis|Teppich|Tappeto|
+CEILING|B1|Top of a room|Tavan|Techo|Teto|Plafond|Zimmerdecke|Soffitto|
+COUSIN|B1|Child of your aunt or uncle|Kuzen|Primo|Primo|Cousin|Cousin|Cugino|
+DRAGON|B1|Creature in stories that breathes fire|Ejderha|Dragón|Dragão|Dragon|Drache|Drago|🐉
+FOG|B1|Thick cloud near the ground|Sis|Niebla|Neblina|Brouillard|Nebel|Nebbia|
+GARLIC|B1|Strong white plant for cooking|Sarımsak|Ajo|Alho|Ail|Knoblauch|Aglio|🧄
+KNEE|A2|Middle of your leg|Diz|Rodilla|Joelho|Genou|Knie|Ginocchio|
+LIBRARY|B1|Building full of books to borrow|Kütüphane|Biblioteca|Biblioteca|Bibliothèque|Bibliothek|Biblioteca|
+MAGNET|B1|It pulls metal to it|Mıknatıs|Imán|Ímã|Aimant|Magnet|Calamita|🧲
+PILLOW|A2|Soft thing for your head in bed|Yastık|Almohada|Travesseiro|Oreiller|Kissen|Cuscino|
+SCARF|A2|You wear it around your neck|Atkı|Bufanda|Cachecol|Écharpe|Schal|Sciarpa|🧣
+STAMP|B1|You stick it on a letter|Pul|Sello|Selo|Timbre|Briefmarke|Francobollo|
+THUMB|B1|Short, thick finger|Başparmak|Pulgar|Polegar|Pouce|Daumen|Pollice|
+TOWEL|A2|You dry yourself with it|Havlu|Toalla|Toalha|Serviette|Handtuch|Asciugamano|
+TUNNEL|B1|Road that goes under a mountain|Tünel|Túnel|Túnel|Tunnel|Tunnel|Galleria|
+VOICE|B1|Sound you make when you speak|Ses|Voz|Voz|Voix|Stimme|Voce|
+WHEEL|A2|Round part of a car|Tekerlek|Rueda|Roda|Roue|Rad|Ruota|
+WING|A2|A bird flies with it|Kanat|Ala|Asa|Aile|Flügel|Ala|
+CAMEL|A2|Desert animal with a hump|Deve|Camello|Camelo|Chameau|Kamel|Cammello|🐫
+OWL|A2|Bird that is awake at night|Baykuş|Búho|Coruja|Hibou|Eule|Gufo|🦉
+WOLF|A2|Wild animal like a big dog|Kurt|Lobo|Lobo|Loup|Wolf|Lupo|🐺
+SQUIRREL|B1|Small animal that loves nuts|Sincap|Ardilla|Esquilo|Écureuil|Eichhörnchen|Scoiattolo|🐿️
+PUMPKIN|B1|Big orange autumn vegetable|Balkabağı|Calabaza|Abóbora|Citrouille|Kürbis|Zucca|🎃
+MUSHROOM|B1|It grows in the forest after rain|Mantar|Seta|Cogumelo|Champignon|Pilz|Fungo|🍄
+CHESTNUT|B1|Brown nut you can roast|Kestane|Castaña|Castanha|Châtaigne|Kastanie|Castagna|🌰
+BREEZE|B1|Light, soft wind|Esinti|Brisa|Brisa|Brise|Brise|Brezza|
+HEDGEHOG|B1|Small animal covered in spikes|Kirpi|Erizo|Ouriço|Hérisson|Igel|Riccio|🦔
+DEER|A2|Forest animal with antlers|Geyik|Ciervo|Cervo|Cerf|Hirsch|Cervo|🦌
+CABIN|B1|Small wooden house|Kulübe|Cabaña|Cabana|Cabane|Hütte|Capanna|
+LANTERN|B1|Lamp you can carry|Fener|Farol|Lampião|Lanterne|Laterne|Lanterna|🏮
+BLANKET|A2|Warm cover for your bed|Battaniye|Manta|Cobertor|Couverture|Decke|Coperta|
+SWEATER|A2|Warm wool top|Kazak|Suéter|Suéter|Pull|Pullover|Maglione|
+BOOTS|A2|Tall shoes for rain and snow|Çizme|Botas|Botas|Bottes|Stiefel|Stivali|👢
+PATH|B1|Small road through a field|Patika|Sendero|Trilha|Sentier|Pfad|Sentiero|
+CLIFF|B1|High, steep rock by the sea|Uçurum|Acantilado|Penhasco|Falaise|Klippe|Scogliera|
+BRANCH|B1|Arm of a tree|Dal|Rama|Galho|Branche|Ast|Ramo|
+ROOT|B1|Part of a plant under the ground|Kök|Raíz|Raiz|Racine|Wurzel|Radice|
+SEED|B1|A plant grows from it|Tohum|Semilla|Semente|Graine|Samen|Seme|
+SOIL|B1|Earth that plants grow in|Toprak|Tierra|Solo|Terre|Erde|Terra|
+SILENT|B1|Making no sound|Sessiz|Silencioso|Silencioso|Silencieux|Still|Silenzioso|
+GENTLE|B1|Soft and kind|Nazik|Delicado|Gentil|Doux|Sanft|Gentile|
+LEGEND|B1|Old story about heroes|Efsane|Leyenda|Lenda|Légende|Sage|Leggenda|
+MELT|B1|Turn from ice into water|Erimek|Derretir|Derreter|Fondre|Schmelzen|Sciogliersi|
+STREAM|B1|Small river|Dere|Arroyo|Riacho|Ruisseau|Bach|Ruscello|
+DAWN|B1|Time when the sun comes up|Şafak|Amanecer|Amanhecer|Aube|Morgengrauen|Alba|🌅
+ATTEMPT|B2|A try|Deneme|Intento|Tentativa|Tentative|Versuch|Tentativo|
+CLUE|B2|It helps you solve a mystery|İpucu|Pista|Pista|Indice|Hinweis|Indizio|
+COURAGE|B2|What a brave person has|Cesaret|Valor|Coragem|Courage|Mut|Coraggio|
+CURIOUS|B2|Wanting to know more|Meraklı|Curioso|Curioso|Curieux|Neugierig|Curioso|
+DESTROY|B2|Break completely|Yıkmak|Destruir|Destruir|Détruire|Zerstören|Distruggere|
+ENORMOUS|B2|Very, very big|Devasa|Enorme|Enorme|Énorme|Riesig|Enorme|
+FIERCE|B2|Wild and dangerous|Vahşi|Feroz|Feroz|Féroce|Wild|Feroce|
+GENUINE|B2|Real, not fake|Gerçek|Genuino|Genuíno|Authentique|Echt|Autentico|
+HUMBLE|B2|Not proud of yourself|Alçakgönüllü|Humilde|Humilde|Humble|Bescheiden|Umile|
+IGNORE|B2|Pay no attention to|Umursamamak|Ignorar|Ignorar|Ignorer|Ignorieren|Ignorare|
+JEALOUS|B2|Wanting what others have|Kıskanç|Celoso|Ciumento|Jaloux|Eifersüchtig|Geloso|
+LOYAL|B2|Always true to a friend|Sadık|Leal|Leal|Loyal|Treu|Leale|
+MYSTERY|B2|Something nobody can explain|Gizem|Misterio|Mistério|Mystère|Geheimnis|Mistero|
+OBVIOUS|B2|Very easy to see|Apaçık|Obvio|Óbvio|Évident|Offensichtlich|Ovvio|
+REMOTE|B2|Far away from towns|Uzak|Remoto|Remoto|Isolé|Abgelegen|Remoto|
+RESCUE|B2|Save from danger|Kurtarmak|Rescatar|Resgatar|Secourir|Retten|Salvare|
+SHELTER|B2|Safe place from rain or danger|Sığınak|Refugio|Abrigo|Abri|Unterschlupf|Rifugio|
+STEEP|B2|Going up very sharply|Dik|Empinado|Íngreme|Raide|Steil|Ripido|
+SUDDEN|B2|Happening very quickly|Ani|Repentino|Repentino|Soudain|Plötzlich|Improvviso|
+TIMID|B2|Shy and easily scared|Ürkek|Tímido|Tímido|Timide|Schüchtern|Timido|
+VAST|B2|Very large in area|Uçsuz bucaksız|Vasto|Vasto|Vaste|Weit|Vasto|
+WHISPER|B2|Speak very quietly|Fısıldamak|Susurrar|Sussurrar|Chuchoter|Flüstern|Sussurrare|
+DISGUISE|B2|Clothes that hide who you are|Kılık|Disfraz|Disfarce|Déguisement|Verkleidung|Travestimento|
+FRAGILE|B2|Breaks very easily|Kırılgan|Frágil|Frágil|Fragile|Zerbrechlich|Fragile|
+GRATEFUL|B2|Full of thanks|Minnettar|Agradecido|Grato|Reconnaissant|Dankbar|Grato|
+PATIENT|B2|Able to wait calmly|Sabırlı|Paciente|Paciente|Patient|Geduldig|Paziente|
+PRECIOUS|B2|Worth a lot|Değerli|Precioso|Precioso|Précieux|Kostbar|Prezioso|
+SCATTER|B2|Throw in many directions|Saçmak|Esparcir|Espalhar|Éparpiller|Verstreuen|Spargere|
+SPARKLE|B2|Shine with tiny flashes|Parıldamak|Destellar|Cintilar|Scintiller|Funkeln|Scintillare|
+STUBBORN|B2|Never changes their mind|İnatçı|Terco|Teimoso|Têtu|Stur|Testardo|
+TREMBLE|B2|Shake with cold or fear|Titremek|Temblar|Tremer|Trembler|Zittern|Tremare|
+VANISH|B2|Disappear suddenly|Kaybolmak|Desvanecerse|Sumir|Disparaître|Verschwinden|Svanire|
+ABSORB|B2|Take in water like a sponge|Emmek|Absorber|Absorver|Absorber|Aufsaugen|Assorbire|
+ACCURATE|B2|Exactly right|Kesin|Preciso|Preciso|Précis|Genau|Preciso|
+BOAST|B2|Talk proudly about yourself|Övünmek|Presumir|Gabar-se|Se vanter|Prahlen|Vantarsi|
+CRAWL|B2|Move on hands and knees|Emeklemek|Gatear|Engatinhar|Ramper|Krabbeln|Gattonare|
+DROWSY|B2|Sleepy|Uykulu|Somnoliento|Sonolento|Somnolent|Schläfrig|Assonnato|
+FLEE|B2|Run away from danger|Kaçmak|Huir|Fugir|Fuir|Fliehen|Fuggire|
+GLOW|B2|Shine softly|Işıldamak|Resplandecer|Reluzir|Luire|Glühen|Brillare|
+HOLLOW|B2|Empty inside|Oyuk|Hueco|Oco|Creux|Hohl|Cavo|
+SWIFT|B2|Very fast|Çevik|Veloz|Veloz|Rapide|Flink|Veloce|
+UNITE|B2|Join together|Birleşmek|Unir|Unir|Unir|Vereinen|Unire|
+VIVID|B2|Very bright and clear|Canlı|Vívido|Vívido|Vif|Lebhaft|Vivido|
+WRECK|B2|Ship broken on the rocks|Enkaz|Naufragio|Naufrágio|Épave|Wrack|Relitto|
+CRISP|B2|Dry and crunchy, like autumn leaves|Gevrek|Crujiente|Crocante|Croustillant|Knusprig|Croccante|
+DUSK|B2|Time when the day gets dark|Alacakaranlık|Anochecer|Anoitecer|Crépuscule|Abenddämmerung|Crepuscolo|
+FROST|B2|Thin white ice on the grass|Kırağı|Escarcha|Geada|Givre|Raureif|Brina|
+MEADOW|B2|Field full of grass and flowers|Çayır|Prado|Prado|Prairie|Wiese|Prato|
+BOULDER|B2|Very big rock|Kaya parçası|Roca|Rocha|Rocher|Felsbrocken|Masso|

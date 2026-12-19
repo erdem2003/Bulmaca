@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 20,
+  "difficulty": 4,
+  "rows": 11,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Never changes their mind", "tr": "İnatçı", "es": "Terco", "pt": "Teimoso", "fr": "Têtu", "de": "Stur", "it": "Testardo"}, "answer": "STUBBORN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "It helps you solve a mystery", "tr": "İpucu", "es": "Pista", "pt": "Pista", "fr": "Indice", "de": "Hinweis", "it": "Indizio"}, "answer": "CLUE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Hard cover you find on the beach", "tr": "Deniz kabuğu", "es": "Concha", "pt": "Concha", "fr": "Coquillage", "de": "Muschel", "it": "Conchiglia"}, "picture": "🐚", "answer": "SHELL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "She helps the doctor", "tr": "Hemşire", "es": "Enfermera", "pt": "Enfermeira", "fr": "Infirmière", "de": "Krankenschwester", "it": "Infermiera"}, "answer": "NURSE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Small animal that loves nuts", "tr": "Sincap", "es": "Ardilla", "pt": "Esquilo", "fr": "Écureuil", "de": "Eichhörnchen", "it": "Scoiattolo"}, "picture": "🐿️", "answer": "SQUIRREL", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Worth a lot", "tr": "Değerli", "es": "Precioso", "pt": "Precioso", "fr": "Précieux", "de": "Kostbar", "it": "Prezioso"}, "answer": "PRECIOUS", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w07", "clues": {"en": "Very big rock", "tr": "Kaya parçası", "es": "Roca", "pt": "Rocha", "fr": "Rocher", "de": "Felsbrocken", "it": "Masso"}, "answer": "BOULDER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Not often seen", "tr": "Nadir", "es": "Poco común", "pt": "Pouco comum", "fr": "Pas fréquent", "de": "Selten", "it": "Non comune"}, "answer": "RARE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w09", "clues": {"en": "Thick cloud near the ground", "tr": "Sis", "es": "Niebla", "pt": "Neblina", "fr": "Brouillard", "de": "Nebel", "it": "Nebbia"}, "answer": "FOG", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 4}, "startPosition": {"row": 8, "column": 5}},
+    {"id": "w10", "clues": {"en": "Wanting what others have", "tr": "Kıskanç", "es": "Celoso", "pt": "Ciumento", "fr": "Jaloux", "de": "Eifersüchtig", "it": "Geloso"}, "answer": "JEALOUS", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 15,
+  "difficulty": 2,
+  "rows": 7,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Creature in stories that breathes fire", "tr": "Ejderha", "es": "Dragón", "pt": "Dragão", "fr": "Dragon", "de": "Drache", "it": "Drago"}, "answer": "DRAGON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Say it again", "tr": "Tekrar etmek", "es": "Decir otra vez", "pt": "Dizer outra vez", "fr": "Redire", "de": "Wiederholen", "it": "Dire di nuovo"}, "answer": "REPEAT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Soft and kind", "tr": "Nazik", "es": "Delicado", "pt": "Gentil", "fr": "Doux", "de": "Sanft", "it": "Gentile"}, "answer": "GENTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Soft hair from sheep", "tr": "Yün", "es": "Lana", "pt": "Lã", "fr": "Laine", "de": "Wolle", "it": "Lana"}, "answer": "WOOL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "You eat it with a spoon", "tr": "Çorba", "es": "Sopa", "pt": "Sopa", "fr": "Potage", "de": "Suppe", "it": "Zuppa"}, "picture": "🍲", "answer": "SOUP", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Cloth house for camping", "tr": "Çadır", "es": "Carpa", "pt": "Barraca", "fr": "Tente", "de": "Zelt", "it": "Tenda"}, "picture": "⛺", "answer": "TENT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Bird that is awake at night", "tr": "Baykuş", "es": "Búho", "pt": "Coruja", "fr": "Hibou", "de": "Eule", "it": "Gufo"}, "picture": "🦉", "answer": "OWL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w08", "clues": {"en": "A try", "tr": "Deneme", "es": "Intento", "pt": "Tentativa", "fr": "Tentative", "de": "Versuch", "it": "Tentativo"}, "answer": "ATTEMPT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 16,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Small town in the country", "tr": "Köy", "es": "Pueblo", "pt": "Aldeia", "fr": "Village", "de": "Dorf", "it": "Villaggio"}, "answer": "VILLAGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Clothes that hide who you are", "tr": "Kılık", "es": "Disfraz", "pt": "Disfarce", "fr": "Déguisement", "de": "Verkleidung", "it": "Travestimento"}, "answer": "DISGUISE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Full of thanks", "tr": "Minnettar", "es": "Agradecido", "pt": "Grato", "fr": "Reconnaissant", "de": "Dankbar", "it": "Grato"}, "answer": "GRATEFUL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Building full of books to borrow", "tr": "Kütüphane", "es": "Biblioteca", "pt": "Biblioteca", "fr": "Bibliothèque", "de": "Bibliothek", "it": "Biblioteca"}, "answer": "LIBRARY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Hard work to reach a goal", "tr": "Çaba", "es": "Esfuerzo", "pt": "Esforço", "fr": "Travail pour réussir", "de": "Mühe", "it": "Sforzo"}, "answer": "EFFORT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "Very large in area", "tr": "Uçsuz bucaksız", "es": "Vasto", "pt": "Vasto", "fr": "Vaste", "de": "Weit", "it": "Vasto"}, "answer": "VAST", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "A mistake", "tr": "Hata", "es": "Equivocación", "pt": "Engano", "fr": "Faute", "de": "Fehler", "it": "Sbaglio"}, "answer": "ERROR", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Soft thing for your head in bed", "tr": "Yastık", "es": "Almohada", "pt": "Travesseiro", "fr": "Oreiller", "de": "Kissen", "it": "Cuscino"}, "answer": "PILLOW", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

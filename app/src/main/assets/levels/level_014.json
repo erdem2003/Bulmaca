@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 14,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Season of flowers", "tr": "İlkbahar", "es": "Primavera", "pt": "Primavera", "fr": "Printemps", "de": "Frühling", "it": "Primavera"}, "answer": "SPRING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You see yourself in it", "tr": "Ayna", "es": "Espejo", "pt": "Espelho", "fr": "Miroir", "de": "Spiegel", "it": "Specchio"}, "answer": "MIRROR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Loud, unpleasant sound", "tr": "Gürültü", "es": "Ruido", "pt": "Barulho", "fr": "Bruit", "de": "Lärm", "it": "Rumore"}, "answer": "NOISE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w04", "clues": {"en": "Big orange autumn vegetable", "tr": "Balkabağı", "es": "Calabaza", "pt": "Abóbora", "fr": "Citrouille", "de": "Kürbis", "it": "Zucca"}, "picture": "🎃", "answer": "PUMPKIN", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Child of your aunt or uncle", "tr": "Kuzen", "es": "Primo", "pt": "Primo", "fr": "Cousin", "de": "Cousin", "it": "Cugino"}, "answer": "COUSIN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Very, very big", "tr": "Devasa", "es": "Enorme", "pt": "Enorme", "fr": "Énorme", "de": "Riesig", "it": "Enorme"}, "answer": "ENORMOUS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Green plant on the ground", "tr": "Çimen", "es": "Hierba", "pt": "Grama", "fr": "Herbe", "de": "Rasen", "it": "Erba"}, "answer": "GRASS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w08", "clues": {"en": "Able to wait calmly", "tr": "Sabırlı", "es": "Paciente", "pt": "Paciente", "fr": "Patient", "de": "Geduldig", "it": "Paziente"}, "answer": "PATIENT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

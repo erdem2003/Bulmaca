@@ -2,6 +2,9 @@
 
     python tools/make_levels.py            # writes app/src/main/assets/levels/level_001..010.json
     python tools/make_levels.py --report   # only prints the difficulty of the existing files
+    python tools/make_levels.py --levels 11-20   # only these; words of all other files stay taken
+
+Published levels must not change once players have them, so new worlds are made with --levels.
 
 Each row of PLAN fixes the grid size, the number of words and how many come from each CEFR level.
 The generator tries many random layouts per level and keeps the one with the most crossings and
@@ -14,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LEVELS = ROOT / 'app/src/main/assets/levels'
 LANGS = 'en tr es pt fr de it'.split()
-WEIGHT = {'A1': 1.0, 'A2': 2.0, 'B1': 3.2}
+WEIGHT = {'A1': 1.0, 'A2': 2.0, 'B1': 3.2, 'B2': 4.4}
 TRIES = 3000  # layouts per level
 SEED = 20261215
 
@@ -30,6 +33,17 @@ PLAN = {
     8:  (7, 8, {'A1': 1, 'A2': 5, 'B1': 4}, 6, 2),    # breather before the finale
     9:  (9, 8, {'A2': 5, 'B1': 8}, 7, 3),
     10: (10, 8, {'A2': 4, 'B1': 10}, 8, 3),           # end of the world
+    # World 2, autumn forest: B1 base, B2 words come in.
+    11: (8, 7, {'A2': 3, 'B1': 6}, 7, 2),              # new world starts gently
+    12: (8, 8, {'A2': 3, 'B1': 7}, 7, 2),
+    13: (9, 8, {'A2': 2, 'B1': 7, 'B2': 1}, 8, 3),
+    14: (9, 8, {'A2': 2, 'B1': 7, 'B2': 2}, 8, 3),
+    15: (7, 8, {'A2': 3, 'B1': 5, 'B2': 1}, 7, 2),     # breather
+    16: (9, 8, {'A2': 2, 'B1': 7, 'B2': 3}, 8, 3),
+    17: (10, 8, {'A2': 1, 'B1': 7, 'B2': 4}, 8, 3),
+    18: (9, 8, {'A2': 2, 'B1': 6, 'B2': 2}, 8, 3),     # breather before the finale
+    19: (10, 8, {'A2': 1, 'B1': 7, 'B2': 5}, 8, 4),
+    20: (11, 8, {'A2': 1, 'B1': 7, 'B2': 6}, 8, 4),    # end of the world
 }
 
 
@@ -210,14 +224,26 @@ def draw(data):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--report', action='store_true')
-    report_only = parser.parse_args().report
+    parser.add_argument('--levels', help='range like 11-20; default: every level in PLAN')
+    args = parser.parse_args()
+    report_only = args.report
+    wanted = set(PLAN)
+    if args.levels:
+        a, b = map(int, args.levels.split('-'))
+        wanted = {n for n in PLAN if a <= n <= b}
     bank = load_bank()
     if not report_only:
         LEVELS.mkdir(parents=True, exist_ok=True)
         used = set()
+        for path in LEVELS.glob('level_*.json'):
+            data = json.loads(path.read_text(encoding='utf-8'))
+            if data['id'] not in wanted:
+                used |= {w['answer'] for w in data['words']}
+        # World by world, so adding a world never changes the ones before it.
+        # Inside a world the hardest level goes first and gets first pick of the longer words.
+        order = sorted(wanted, key=lambda n: ((n - 1) // 10, -n))
         with Pool() as workers:
-            # Hardest first, so that they get first pick of the longer words.
-            for level in sorted(PLAN, reverse=True):
+            for level in order:
                 rows, cols, quota, longest, label = PLAN[level]
                 pool = [(w, v[0]) for w, v in bank.items() if w not in used]
                 quota = dict(quota)
