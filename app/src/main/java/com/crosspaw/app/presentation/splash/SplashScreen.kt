@@ -8,6 +8,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.withFrameMillis
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.MotionDurationScale
@@ -38,6 +39,7 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import com.crosspaw.app.R
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
 import kotlin.math.PI
 import kotlin.math.ceil
 import kotlin.math.cos
@@ -68,6 +70,9 @@ object SplashConfig {
     /** Longest step of the scene's clock. After a slow frame the scene waits instead of jumping. */
     const val MAX_FRAME_MS = 34L
     const val STILL_HOLD_MS = 1_200L
+
+    /** Time from starting the music until it is heard; the picture waits for it. */
+    const val SOUND_LATENCY_MS = 40L
 
     val Background = Color(0xFF0B4FD6)
     val Letter = Color(0xFF0A2F9E)
@@ -136,12 +141,14 @@ private const val CONFETTI_COUNT = 14
 private class SplashArt(val cat: ImageBitmap, val piece: ImageBitmap, val star: ImageBitmap, val letters: ImageBitmap)
 
 /**
- * The opening scene, drawn over home. [onCovered] runs when the transition tiles hide the whole
- * screen, so home can be placed underneath. The tiles stay closed until [homeReady];
- * [onFinished] runs when the last one is gone.
+ * The opening scene, drawn over home. It starts once [homeReady], so nothing interrupts it.
+ * [onCovered] runs when the transition tiles hide the whole screen and home can be shown;
+ * [onFinished] runs when the last one is gone. The last note of [sound] rings on over home, so
+ * the caller owns it (see [rememberSplashSound]).
  */
 @Composable
 fun SplashScreen(
+    sound: SplashSound,
     homeReady: Boolean,
     onCovered: () -> Unit,
     onFinished: () -> Unit,
@@ -152,25 +159,26 @@ fun SplashScreen(
     val currentOnFinished by rememberUpdatedState(onFinished)
     val clock = remember { mutableFloatStateOf(0f) }
     LaunchedEffect(Unit) {
+        snapshotFlow { currentHomeReady }.first { it }
         if (coroutineContext[MotionDurationScale]?.scaleFactor == 0f) {
             clock.floatValue = SplashTimeline.STILL_MS
             delay(SplashConfig.STILL_HOLD_MS)
             currentOnCovered()
         } else {
+            if (sound.start()) delay(SplashConfig.SOUND_LATENCY_MS)
             var last = withFrameMillis { it }
             var covered = false
             while (clock.floatValue < SplashTimeline.END_MS) {
                 val now = withFrameMillis { it }
                 val next = clock.floatValue + (now - last).coerceAtMost(SplashConfig.MAX_FRAME_MS)
                 last = now
-                if (next < SplashTimeline.COVERED_MS || currentHomeReady) {
+                if (covered || next < SplashTimeline.COVERED_MS) {
                     clock.floatValue = next
                 } else {
                     clock.floatValue = SplashTimeline.COVERED_MS
-                    if (!covered) {
-                        covered = true
-                        currentOnCovered()
-                    }
+                    covered = true
+                    sound.open()
+                    currentOnCovered()
                 }
             }
         }
