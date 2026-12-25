@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">WordAla</string>
-    <string name="splash_art_description">Wordala splash art</string>
-    <string name="splash_loading_description">Loading</string>
+    <string name="app_name" translatable="false">Crosspaw</string>
+    <string name="splash_loading_description">Crosspaw, Loading</string>
     <string name="nav_map">MAP</string>
     <string name="nav_events">EVENTS</string>
     <string name="nav_shop">SHOP</string>

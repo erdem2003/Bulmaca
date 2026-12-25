@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="splash_art_description">Imagen de inicio de Wordala</string>
-    <string name="splash_loading_description">Cargando</string>
+    <string name="splash_loading_description">Crosspaw, Cargando</string>
     <string name="nav_map">MAPA</string>
     <string name="nav_events">EVENTOS</string>
     <string name="nav_shop">TIENDA</string>

@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.wordala.app"
+    namespace = "com.crosspaw.app"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.wordala.app"
+        applicationId = "com.crosspaw.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Top edge color of the splash image (Figma 02 · Splash, "nihai"). -->
-    <color name="splash_background">#5133AF</color>
+    <!-- Background of the opening scene; the system splash continues into it. -->
+    <color name="splash_background">#0B4FD6</color>
 </resources>
