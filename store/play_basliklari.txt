@@ -1,0 +1,7 @@
+tr-TR	Voyaword: İngilizce Bulmaca
+en-US	Voyaword: Crossword Travel
+de-DE	Voyaword: Englisch-Rätsel
+fr-FR	Voyaword: Mots Fléchés Anglais
+es-ES	Voyaword: Crucigrama en Inglés
+pt-BR	Voyaword: Cruzadas em Inglês
+it-IT	Voyaword: Cruciverba Inglese

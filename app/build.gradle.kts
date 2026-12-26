@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.crosspaw.app"
+    namespace = "com.voyaword.app"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.crosspaw.app"
+        applicationId = "com.voyaword.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

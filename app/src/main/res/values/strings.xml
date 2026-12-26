@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Crosspaw</string>
-    <string name="splash_loading_description">Crosspaw, Loading</string>
+    <string name="app_name" translatable="false">Voyaword</string>
+    <string name="splash_loading_description">Voyaword, Loading</string>
     <string name="map_level_title">Level %1$d</string>
     <string name="map_play">PLAY</string>
     <string name="map_replay">PLAY AGAIN</string>

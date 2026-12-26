@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="splash_loading_description">Crosspaw, Yükleniyor</string>
+    <string name="splash_loading_description">Voyaword, Yükleniyor</string>
     <string name="map_level_title">Bölüm %1$d</string>
     <string name="map_play">OYNA</string>
     <string name="map_replay">TEKRAR OYNA</string>

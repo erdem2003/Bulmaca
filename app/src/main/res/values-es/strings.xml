@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="splash_loading_description">Crosspaw, Cargando</string>
+    <string name="splash_loading_description">Voyaword, Cargando</string>
     <string name="map_level_title">Nivel %1$d</string>
     <string name="map_play">JUGAR</string>
     <string name="map_replay">JUGAR OTRA VEZ</string>
