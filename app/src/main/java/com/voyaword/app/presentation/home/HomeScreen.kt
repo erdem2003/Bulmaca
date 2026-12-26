@@ -2,6 +2,7 @@ package com.voyaword.app.presentation.home
 
 import android.content.Context
 import android.graphics.drawable.Drawable
+import androidx.activity.compose.LocalActivity
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -62,12 +63,16 @@ import com.voyaword.app.presentation.game.GameScreen
 import com.voyaword.app.presentation.game.today
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 private val MessageBackground = Color(0xF20A2F9E)
 private const val MESSAGE_MS = 1_800L
+
+/** A shorter break, such as moving from Wi-Fi to mobile data, is not worth a window. */
+private const val OFFLINE_GRACE_MS = 2_500L
 
 
 /**
@@ -152,6 +157,26 @@ private fun HomeContent(
         }
     }
 
+    val ads = (LocalContext.current.applicationContext as VoyawordApp).container.ads
+    val activity = LocalActivity.current
+    val internet = (LocalContext.current.applicationContext as VoyawordApp).container.internet
+    // Home needs internet, because ads pay for the game; a puzzle, a postcard or
+    // a flight that is already running is never cut off.
+    var offline by remember { mutableStateOf(!internet.isOnline()) }
+    LaunchedEffect(internet) {
+        internet.online.collectLatest { online ->
+            if (online) {
+                // Ads that could not load before are asked for again.
+                if (offline) activity?.let(ads::start)
+            } else {
+                delay(OFFLINE_GRACE_MS)
+            }
+            offline = !online
+        }
+    }
+    // DEVAM was tapped and an ad may be on its way: a second tap must not leave twice.
+    var leaving by remember { mutableStateOf(false) }
+
     fun leaveLevel() {
         if (solved && result.finished) postcard = tour.cities[MapProgress.worldOf(playing - tour.levelId(0))]
         if (solved && result.flight) flyingTo = MapProgress.worldOf(playing - tour.levelId(0)) + 1
@@ -193,8 +218,17 @@ private fun HomeContent(
                     tours = tours + (tour to progress.record(playing - tour.levelId(0), stars))
                     board = null
                     solved = true
+                    ads.levelSolved()
                 },
-                onContinue = ::leaveLevel,
+                onContinue = {
+                    if (!leaving) {
+                        leaving = true
+                        ads.betweenLevels(activity, result.finished) {
+                            leaving = false
+                            leaveLevel()
+                        }
+                    }
+                },
                 onExit = ::leaveLevel,
                 showCoach = !settings.coachDone && tours.values.all { it.stars.isEmpty() },
             )
@@ -236,6 +270,7 @@ private fun HomeContent(
                 Message(message, Modifier.align(Alignment.BottomCenter))
             }
         }
+        if (offline && playing == 0 && postcard == null && flyingTo == 0) InternetWindow(onRetry = internet::recheck)
     }
 }
 

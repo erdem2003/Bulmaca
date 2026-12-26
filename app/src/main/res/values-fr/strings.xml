@@ -178,4 +178,8 @@
     <string name="restart_text">Tes lettres seront effacées.\nLes indices utilisés ne reviennent pas.</string>
     <string name="restart_keep">Retour au jeu</string>
     <string name="restart_confirm">Recommencer</string>
+    <string name="internet_title">Internet requis</string>
+    <string name="internet_text">Voyaword a besoin d’internet pour démarrer. Active le Wi-Fi ou les données mobiles.</string>
+    <string name="internet_checking">Vérification</string>
+    <string name="internet_settings">Paramètres internet</string>
 </resources>

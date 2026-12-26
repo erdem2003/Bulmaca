@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
@@ -27,8 +26,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.clipToBounds
-import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -62,32 +59,30 @@ import com.voyaword.app.presentation.city.CityText
 import com.voyaword.app.presentation.city.DesignUnits
 import com.voyaword.app.presentation.city.uppercaseFor
 import com.voyaword.app.presentation.game.components.GameColors
-import kotlin.math.PI
-import kotlin.math.cos
-import kotlin.math.sin
 
 /** What the hint window says. */
 enum class HintOffer { READY, LOADING, OFFLINE, NO_AD, DAY_LIMIT, EARNED }
 
-private val Scrim = Color(0x9E061860)
-private val Body = Color(0xFF4A68B0)
-private val OffButton = Color(0xFFDCE6F7)
-private val OffText = Color(0xFF6C82B4)
-private val HeaderTop = Color(0xFF0B57E0)
-private val HeaderRay = Color(0xFF2B7DF5)
+/** Neutral and light, so the window is easy on the eyes. Shared by the notice windows. */
+internal val SoftScrim = Color(0x6B181C2C)
+internal val SoftLip = Color(0xFFE4E1D8)
+internal val SoftText = Color(0xFF56607A)
+private val OffButton = Color(0xFFECEEF3)
+private val OffText = Color(0xFF7A8296)
+private val PlateLit = Color(0xFFFFF4D2)
+private val PlateOut = Color(0xFFF0F1F5)
 private const val WINDOW_SPACE = 1300f
-private const val RAYS = 14
 
 /**
- * The window that opens when the hint button is tapped without hints left (approved "İpucu bitince,
- * Pencere" design). The player starts every ad; [onWatch] shows it and [onClose] goes back to the board.
+ * The window that opens when the hint button is tapped without hints left (approved "Beyaz pencere"
+ * design). The player starts every ad; [onWatch] shows it and [onClose] goes back to the board.
  */
 @Composable
 fun HintWindow(offer: HintOffer, onWatch: () -> Unit, onClose: () -> Unit) {
     BackHandler(onBack = onClose)
     BoxWithConstraints(
         contentAlignment = Alignment.Center,
-        modifier = Modifier.fillMaxSize().background(Scrim).clickable(remember { MutableInteractionSource() }, indication = null) {},
+        modifier = Modifier.fillMaxSize().background(SoftScrim).clickable(remember { MutableInteractionSource() }, indication = null) {},
     ) {
         val u = DesignUnits.fit(maxWidth, maxHeight * (DesignUnits.HEIGHT / WINDOW_SPACE))
         val shape = RoundedCornerShape(u(72))
@@ -96,7 +91,7 @@ fun HintWindow(offer: HintOffer, onWatch: () -> Unit, onClose: () -> Unit) {
             modifier = Modifier
                 .width(u(940))
                 .shadow(u(36), shape, ambientColor = CityColors.Shadow, spotColor = CityColors.Shadow)
-                .background(CityColors.WhiteLip, shape)
+                .background(SoftLip, shape)
                 .padding(bottom = u(18))
                 .background(Color.White, shape)
                 .clip(shape),
@@ -122,7 +117,7 @@ fun HintWindow(offer: HintOffer, onWatch: () -> Unit, onClose: () -> Unit) {
                     HintOffer.DAY_LIMIT -> stringResource(R.string.hint_limit_text, HintWallet.MAX_ADS_PER_DAY)
                     HintOffer.EARNED -> stringResource(R.string.hint_earned_text)
                 },
-                style = TextStyle(Body, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center),
+                style = TextStyle(SoftText, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center),
                 autoSize = with(LocalDensity.current) { TextAutoSize.StepBased(minFontSize = u(34).toSp(), maxFontSize = u(46).toSp()) },
                 maxLines = 3,
                 modifier = Modifier.padding(horizontal = u(66), vertical = u(20)).semantics { liveRegion = LiveRegionMode.Polite },
@@ -145,7 +140,7 @@ fun HintWindow(offer: HintOffer, onWatch: () -> Unit, onClose: () -> Unit) {
                 ) {
                     CityText(
                         stringResource(if (offer == HintOffer.READY) R.string.hint_cancel else R.string.hint_back),
-                        u(50), GameColors.Accent, align = TextAlign.Center, weight = FontWeight.Bold,
+                        u(50), SoftText, align = TextAlign.Center, weight = FontWeight.Bold,
                     )
                 }
             }
@@ -180,41 +175,24 @@ private fun WatchButton(u: DesignUnits, onClick: () -> Unit, modifier: Modifier)
     }
 }
 
+/** The bulb on a soft round plate: the only colour above the text. */
 @Composable
 private fun Header(offer: HintOffer, u: DesignUnits) {
-    Box(Modifier.fillMaxWidth().height(u(428)).clipToBounds().background(HeaderTop).clearAndSetSemantics {}, Alignment.Center) {
-        Canvas(Modifier.fillMaxSize()) {
-            val far = size.width
-            repeat(RAYS) { i ->
-                val from = i * 2 * PI / RAYS
-                val to = from + PI / RAYS
-                val ray = Path().apply {
-                    moveTo(center.x, center.y)
-                    lineTo(center.x + (far * cos(from)).toFloat(), center.y + (far * sin(from)).toFloat())
-                    lineTo(center.x + (far * cos(to)).toFloat(), center.y + (far * sin(to)).toFloat())
-                    close()
-                }
-                drawPath(ray, Brush.radialGradient(listOf(HeaderRay, HeaderTop), center, far * 0.62f))
-            }
-        }
-        if (offer == HintOffer.EARNED) {
-            Row(horizontalArrangement = Arrangement.spacedBy(u(100))) {
-                repeat(HintWallet.HINTS_PER_AD) { Bulb(lit = true, u(270), Modifier.rotate(if (it == 0) -8f else 8f)) }
-            }
-        } else {
-            val lit = offer == HintOffer.READY || offer == HintOffer.LOADING
-            Bulb(lit, u(310))
-            if (lit) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier
-                        .offset(u(160), u(-96))
-                        .size(u(146), u(98))
-                        .background(Color.White, CircleShape)
-                        .padding(u(8))
-                        .background(GameColors.Badge, CircleShape),
-                ) { CityText("+${HintWallet.HINTS_PER_AD}", u(58), Color.White) }
-            }
+    val lit = offer == HintOffer.READY || offer == HintOffer.LOADING || offer == HintOffer.EARNED
+    Box(Modifier.padding(top = u(70)).size(u(300)).clearAndSetSemantics {}, Alignment.Center) {
+        Box(Modifier.fillMaxSize().background(if (lit) PlateLit else PlateOut, CircleShape))
+        Bulb(lit, u(196))
+        if (lit) {
+            Box(
+                contentAlignment = Alignment.Center,
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .offset(u(34), u(20))
+                    .size(u(126), u(88))
+                    .background(Color.White, CircleShape)
+                    .padding(u(6))
+                    .background(GameColors.Badge, CircleShape),
+            ) { CityText("+${HintWallet.HINTS_PER_AD}", u(54), Color.White) }
         }
     }
 }
@@ -228,14 +206,14 @@ fun Bulb(lit: Boolean, height: Dp, modifier: Modifier = Modifier) {
 private fun DrawScope.drawBulb(lit: Boolean) {
     val s = size.height / 100
     val line = Stroke(3.6f * s, cap = StrokeCap.Round, join = StrokeJoin.Round)
-    val edge = if (lit) Color(0xFFE88A00) else Color(0xFF6E8CC4)
+    val edge = if (lit) Color(0xFFE88A00) else Color(0xFFB4B7C0)
     val glass = Path().apply {
         arcTo(Rect(3 * s, 3 * s, 71 * s, 71 * s), 140f, 260f, true)
         lineTo(53 * s, 77 * s)
         lineTo(21 * s, 77 * s)
         close()
     }
-    drawPath(glass, Brush.verticalGradient(if (lit) listOf(Color(0xFFFFE45C), Color(0xFFFFB70F)) else listOf(Color(0xFFB4C9EC), Color(0xFF8FABDC))))
+    drawPath(glass, Brush.verticalGradient(if (lit) listOf(Color(0xFFFFE45C), Color(0xFFFFB70F)) else listOf(Color(0xFFE6E7EA), Color(0xFFD0D2D8))))
     drawPath(glass, edge, style = line)
     val wire = Path().apply {
         moveTo(29 * s, 75 * s)
@@ -246,6 +224,6 @@ private fun DrawScope.drawBulb(lit: Boolean) {
     }
     drawPath(wire, edge, style = line)
     drawArc(Color.White.copy(alpha = 0.85f), 185f, 65f, false, Offset(13 * s, 13 * s), Size(48 * s, 48 * s), style = Stroke(5 * s, cap = StrokeCap.Round))
-    drawRoundRect(if (lit) Color(0xFF1E7BF2) else Color(0xFF5B77AE), Offset(20 * s, 79 * s), Size(34 * s, 8 * s), CornerRadius(4 * s))
-    drawRoundRect(if (lit) CityColors.Ink else Color(0xFF45608F), Offset(24 * s, 89 * s), Size(26 * s, 9 * s), CornerRadius(4.5f * s))
+    drawRoundRect(if (lit) Color(0xFF1E7BF2) else Color(0xFFB4B7C0), Offset(20 * s, 79 * s), Size(34 * s, 8 * s), CornerRadius(4 * s))
+    drawRoundRect(if (lit) CityColors.Ink else Color(0xFF9A9EA9), Offset(24 * s, 89 * s), Size(26 * s, 9 * s), CornerRadius(4.5f * s))
 }

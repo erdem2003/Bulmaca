@@ -178,4 +178,8 @@
     <string name="restart_text">Suas letras serão apagadas.\nAs dicas usadas não voltam.</string>
     <string name="restart_keep">Voltar ao jogo</string>
     <string name="restart_confirm">Recomeçar</string>
+    <string name="internet_title">Internet necessária</string>
+    <string name="internet_text">O Voyaword precisa de internet para abrir. Ative o Wi-Fi ou os dados móveis.</string>
+    <string name="internet_checking">Verificando</string>
+    <string name="internet_settings">Configurações de internet</string>
 </resources>

@@ -8,6 +8,7 @@ plugins {
 val TEST_APP_ID = "ca-app-pub-3940256099942544~3347511713"
 val TEST_REWARDED = "ca-app-pub-3940256099942544/5224354917"
 val TEST_BANNER = "ca-app-pub-3940256099942544/9214589741"
+val TEST_INTERSTITIAL = "ca-app-pub-3940256099942544/1033173712"
 
 android {
     namespace = "com.voyaword.app"
@@ -21,10 +22,12 @@ android {
         versionName = "0.1.0"
 
         // Google's public test ads, so no build can show or click a real ad by accident. The real
-        // ids go into gradle.properties (voyaword.admob.*) and are used by release builds only.
+        // ids are in gradle.properties (voyaword.admob.*). Only a release built for the store with
+        // -Pvoyaword.realAds=true uses them: watching or tapping your own ads can close the account.
         manifestPlaceholders["adMobAppId"] = TEST_APP_ID
         buildConfigField("String", "REWARDED_AD_UNIT", "\"$TEST_REWARDED\"")
         buildConfigField("String", "BANNER_AD_UNIT", "\"$TEST_BANNER\"")
+        buildConfigField("String", "INTERSTITIAL_AD_UNIT", "\"$TEST_INTERSTITIAL\"")
     }
 
     buildTypes {
@@ -35,10 +38,12 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            fun adId(name: String, test: String) = providers.gradleProperty("voyaword.admob.$name").getOrElse(test)
+            val realAds = providers.gradleProperty("voyaword.realAds").orNull == "true"
+            fun adId(name: String, test: String) = if (realAds) providers.gradleProperty("voyaword.admob.$name").get() else test
             manifestPlaceholders["adMobAppId"] = adId("app", TEST_APP_ID)
             buildConfigField("String", "REWARDED_AD_UNIT", "\"${adId("rewarded", TEST_REWARDED)}\"")
             buildConfigField("String", "BANNER_AD_UNIT", "\"${adId("banner", TEST_BANNER)}\"")
+            buildConfigField("String", "INTERSTITIAL_AD_UNIT", "\"${adId("interstitial", TEST_INTERSTITIAL)}\"")
         }
     }
 
@@ -69,6 +74,7 @@ dependencies {
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.play.services.ads)
     implementation(libs.ump)
+    implementation(libs.play.app.update)
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit)

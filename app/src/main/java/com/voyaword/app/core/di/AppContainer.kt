@@ -3,6 +3,7 @@ package com.voyaword.app.core.di
 import android.content.Context
 import androidx.datastore.preferences.preferencesDataStore
 import com.voyaword.app.core.ads.Ads
+import com.voyaword.app.core.network.Internet
 import com.voyaword.app.data.repository.DataStoreProgressRepository
 import com.voyaword.app.data.repository.DataStoreSettingsRepository
 import com.voyaword.app.data.repository.LevelRepository
@@ -21,4 +22,5 @@ class AppContainer(context: Context) {
     val progress: ProgressRepository by lazy { DataStoreProgressRepository(app.progressStore) }
     val settings: SettingsRepository by lazy { DataStoreSettingsRepository(app.settingsStore) }
     val ads: Ads by lazy { Ads(app) }
+    val internet: Internet by lazy { Internet(app) }
 }

@@ -10,11 +10,14 @@ import com.google.android.gms.ads.FullScreenContentCallback
 import com.google.android.gms.ads.LoadAdError
 import com.google.android.gms.ads.MobileAds
 import com.google.android.gms.ads.RequestConfiguration
+import com.google.android.gms.ads.interstitial.InterstitialAd
+import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 import com.google.android.gms.ads.rewarded.RewardedAd
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback
 import com.google.android.ump.ConsentRequestParameters
 import com.google.android.ump.UserMessagingPlatform
 import com.voyaword.app.BuildConfig
+import com.voyaword.app.domain.monetization.InterstitialPolicy
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.MainScope
@@ -48,10 +51,17 @@ class Ads(private val app: Context, private val scope: CoroutineScope = MainScop
     private var loading = false
     private var ad: RewardedAd? = null
     private var loadedAt = 0L
+    private var interstitial: InterstitialAd? = null
+    private var interstitialLoadedAt = 0L
+    private var loadingInterstitial = false
+    private var policy = InterstitialPolicy()
 
     /** Asks for permission to request ads and gets the first ad ready. Safe to call again. */
     fun start(activity: Activity) {
-        if (_allowed.value) return loadRewarded()
+        if (_allowed.value) {
+            loadInterstitial()
+            return loadRewarded()
+        }
         if (asking) return
         asking = true
         _rewarded.value = RewardedState.LOADING
@@ -81,7 +91,53 @@ class Ads(private val app: Context, private val scope: CoroutineScope = MainScop
             asking = false
             _allowed.value = true
             loadRewarded()
+            loadInterstitial()
         }
+    }
+
+    private fun loadInterstitial() {
+        if (loadingInterstitial || !_allowed.value) return
+        if (interstitial != null && SystemClock.elapsedRealtime() - interstitialLoadedAt < AD_LIFETIME_MS) return
+        interstitial = null
+        loadingInterstitial = true
+        InterstitialAd.load(app, BuildConfig.INTERSTITIAL_AD_UNIT, AdRequest.Builder().build(), object : InterstitialAdLoadCallback() {
+            override fun onAdLoaded(loaded: InterstitialAd) {
+                loadingInterstitial = false
+                interstitial = loaded
+                interstitialLoadedAt = SystemClock.elapsedRealtime()
+            }
+
+            override fun onAdFailedToLoad(error: LoadAdError) {
+                loadingInterstitial = false
+            }
+        })
+    }
+
+    /** Counts a solved level and gets an ad ready if there is none. */
+    fun levelSolved() {
+        policy = policy.levelSolved()
+        loadInterstitial()
+    }
+
+    /** Runs [then] once: after the ad when one is due and ready, otherwise straight away. */
+    fun betweenLevels(activity: Activity?, cityFinished: Boolean, then: () -> Unit) {
+        val now = SystemClock.elapsedRealtime()
+        val ready = interstitial?.takeIf { now - interstitialLoadedAt < AD_LIFETIME_MS }
+        if (activity == null || ready == null || !policy.canShow(now, cityFinished)) return then()
+        interstitial = null
+        ready.fullScreenContentCallback = object : FullScreenContentCallback() {
+            override fun onAdDismissedFullScreenContent() {
+                policy = policy.interstitialShown(SystemClock.elapsedRealtime())
+                loadInterstitial()
+                then()
+            }
+
+            override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                loadInterstitial()
+                then()
+            }
+        }
+        ready.show(activity)
     }
 
     private fun loadRewarded() {
@@ -111,7 +167,11 @@ class Ads(private val app: Context, private val scope: CoroutineScope = MainScop
         ad = null
         _rewarded.value = RewardedState.LOADING
         ready.fullScreenContentCallback = object : FullScreenContentCallback() {
-            override fun onAdDismissedFullScreenContent() = loadRewarded()
+            override fun onAdDismissedFullScreenContent() {
+                policy = policy.rewardedShown(SystemClock.elapsedRealtime())
+                loadRewarded()
+            }
+
             override fun onAdFailedToShowFullScreenContent(error: AdError) = loadRewarded()
         }
         ready.show(activity) { onReward() }

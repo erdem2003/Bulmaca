@@ -178,4 +178,8 @@
     <string name="restart_text">Yazdığın harfler silinir.\nKullandığın ipuçları geri gelmez.</string>
     <string name="restart_keep">Oyuna dön</string>
     <string name="restart_confirm">Baştan başla</string>
+    <string name="internet_title">İnternet gerekli</string>
+    <string name="internet_text">Voyaword açılırken internet ister. Wi-Fi veya mobil veriyi aç.</string>
+    <string name="internet_checking">Kontrol ediliyor</string>
+    <string name="internet_settings">İnternet ayarları</string>
 </resources>

@@ -178,4 +178,8 @@
     <string name="restart_text">Se borrarán tus letras.\nLas pistas usadas no vuelven.</string>
     <string name="restart_keep">Volver al juego</string>
     <string name="restart_confirm">Empezar de nuevo</string>
+    <string name="internet_title">Se necesita internet</string>
+    <string name="internet_text">Voyaword necesita internet para empezar. Activa el wifi o los datos móviles.</string>
+    <string name="internet_checking">Comprobando</string>
+    <string name="internet_settings">Ajustes de internet</string>
 </resources>

@@ -178,4 +178,8 @@
     <string name="restart_text">Deine Buchstaben werden gelöscht.\nBenutzte Tipps kommen nicht zurück.</string>
     <string name="restart_keep">Zurück zum Rätsel</string>
     <string name="restart_confirm">Neu beginnen</string>
+    <string name="internet_title">Internet nötig</string>
+    <string name="internet_text">Voyaword braucht zum Start Internet. Schalte WLAN oder mobile Daten ein.</string>
+    <string name="internet_checking">Wird geprüft</string>
+    <string name="internet_settings">Interneteinstellungen</string>
 </resources>

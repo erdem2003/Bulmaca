@@ -9,7 +9,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -21,6 +23,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.withResumed
 import com.google.android.gms.ads.AdListener
 import com.google.android.gms.ads.AdRequest
 import com.google.android.gms.ads.AdSize
@@ -28,11 +32,16 @@ import com.google.android.gms.ads.AdView
 import com.google.android.gms.ads.LoadAdError
 import com.voyaword.app.BuildConfig
 import com.voyaword.app.VoyawordApp
+import com.voyaword.app.presentation.city.CityColors
+import kotlinx.coroutines.delay
+
+private const val RETRY_MS = 60_000L
 
 /** One banner ad. [height] is 0 while there is none, so the screen can use the whole height. */
 @Stable
 class BannerState internal constructor(internal val view: AdView?, private val fullHeight: Dp) {
     internal var failed by mutableStateOf(false)
+    internal var failures by mutableIntStateOf(0)
 
     /** Kept free from before the ad arrives, so a button never moves away under a finger. */
     val height: Dp get() = if (view == null || failed) 0.dp else fullHeight
@@ -59,10 +68,18 @@ fun rememberBanner(): BannerState {
 
                 override fun onAdFailedToLoad(error: LoadAdError) {
                     banner.failed = true
+                    banner.failures++
                 }
             }
             view.loadAd(AdRequest.Builder().build())
         }
+    }
+    // AdMob often has no ad for a while, so an empty answer is not the last one.
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    LaunchedEffect(state, state.failures) {
+        if (state.failures == 0) return@LaunchedEffect
+        delay(RETRY_MS)
+        lifecycle.withResumed { state.view?.loadAd(AdRequest.Builder().build()) }
     }
     DisposableEffect(state) { onDispose { state.view?.destroy() } }
     return state
@@ -73,7 +90,7 @@ fun rememberBanner(): BannerState {
 fun AdBanner(state: BannerState, modifier: Modifier = Modifier) {
     val view = state.view ?: return
     if (state.height == 0.dp) return
-    Box(modifier.fillMaxWidth().background(Color.White).navigationBarsPadding().height(state.height), Alignment.Center) {
+    Box(modifier.fillMaxWidth().background(CityColors.Blue).navigationBarsPadding().background(Color.White).height(state.height), Alignment.Center) {
         AndroidView(factory = { view })
     }
 }

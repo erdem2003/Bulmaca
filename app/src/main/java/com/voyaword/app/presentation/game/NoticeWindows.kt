@@ -75,7 +75,7 @@ private fun NoticeWindow(
     onLink: () -> Unit,
 ) {
     BoxWithConstraints(
-        Modifier.fillMaxSize().background(Color(0x9E061860)).clickable(remember { MutableInteractionSource() }, indication = null) {},
+        Modifier.fillMaxSize().background(SoftScrim).clickable(remember { MutableInteractionSource() }, indication = null) {},
         Alignment.Center,
     ) {
         val u = DesignUnits.fit(maxWidth, maxHeight * (DesignUnits.HEIGHT / 1100f))
@@ -85,7 +85,7 @@ private fun NoticeWindow(
             modifier = Modifier
                 .width(u(940))
                 .shadow(u(36), shape, ambientColor = CityColors.Shadow, spotColor = CityColors.Shadow)
-                .background(CityColors.WhiteLip, shape)
+                .background(SoftLip, shape)
                 .padding(bottom = u(18))
                 .background(Color.White, shape)
                 .padding(horizontal = u(60), vertical = u(60)),
@@ -97,13 +97,13 @@ private fun NoticeWindow(
             BasicText(
                 stringResource(text),
                 Modifier.padding(top = u(16), bottom = u(46)),
-                TextStyle(Color(0xFF4A68B0), with(LocalDensity.current) { u(46).toSp() }, FontWeight.Medium, textAlign = TextAlign.Center),
+                TextStyle(SoftText, with(LocalDensity.current) { u(46).toSp() }, FontWeight.Medium, textAlign = TextAlign.Center),
             )
             CityButton(stringResource(button).uppercaseFor(), u, onButton, Modifier.size(u(820), u(152)), titleSize = 66)
             Box(
                 Modifier.padding(top = u(26)).height(u(120)).clickable(role = Role.Button, onClick = onLink).padding(horizontal = u(60)),
                 Alignment.Center,
-            ) { CityText(stringResource(link), u(50), GameColors.Accent, align = TextAlign.Center, weight = FontWeight.Bold) }
+            ) { CityText(stringResource(link), u(50), SoftText, align = TextAlign.Center, weight = FontWeight.Bold) }
         }
     }
 }

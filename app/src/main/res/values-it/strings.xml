@@ -178,4 +178,8 @@
     <string name="restart_text">Le tue lettere saranno cancellate.\nI suggerimenti usati non tornano.</string>
     <string name="restart_keep">Torna al gioco</string>
     <string name="restart_confirm">Ricomincia</string>
+    <string name="internet_title">Serve internet</string>
+    <string name="internet_text">Voyaword ha bisogno di internet per iniziare. Attiva il Wi-Fi o i dati mobili.</string>
+    <string name="internet_checking">Controllo in corso</string>
+    <string name="internet_settings">Impostazioni internet</string>
 </resources>

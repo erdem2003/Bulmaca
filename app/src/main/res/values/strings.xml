@@ -179,4 +179,8 @@
     <string name="restart_text">The letters you typed will be deleted.\nUsed hints do not come back.</string>
     <string name="restart_keep">Back to the puzzle</string>
     <string name="restart_confirm">Start over</string>
+    <string name="internet_title">Internet needed</string>
+    <string name="internet_text">Voyaword needs the internet to start. Turn on Wi-Fi or mobile data.</string>
+    <string name="internet_checking">Checking…</string>
+    <string name="internet_settings">Internet settings</string>
 </resources>
