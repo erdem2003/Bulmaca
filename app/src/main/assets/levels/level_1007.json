@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 1007,
+  "difficulty": 1,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "When it is dark", "tr": "Gece", "es": "Noche", "pt": "Noite", "fr": "Nuit", "de": "Nacht", "it": "Notte"}, "answer": "NIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "The coldest season", "tr": "Kış", "es": "Invierno", "pt": "Inverno", "fr": "Hiver", "de": "Kalte Jahreszeit", "it": "Inverno"}, "answer": "WINTER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Red fruit used in salads", "tr": "Domates", "es": "Tomate", "pt": "Tomate", "fr": "Tomate", "de": "Tomate", "it": "Pomodoro"}, "answer": "TOMATO", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Water from clouds", "tr": "Yağmur", "es": "Lluvia", "pt": "Chuva", "fr": "Pluie", "de": "Regen", "it": "Pioggia"}, "picture": "🌧️", "answer": "RAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "You need to eat", "tr": "Aç (yemek)", "es": "Con hambre", "pt": "Com fome", "fr": "Affamé", "de": "Will etwas essen", "it": "Affamato"}, "answer": "HUNGRY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "It runs on rails", "tr": "Tren", "es": "Va por las vías", "pt": "Trem", "fr": "Il roule sur des rails", "de": "Zug", "it": "Treno"}, "answer": "TRAIN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w07", "clues": {"en": "Paper that shows roads and towns", "tr": "Harita", "es": "Mapa", "pt": "Mapa", "fr": "Carte", "de": "Landkarte", "it": "Mappa"}, "picture": "🗺️", "answer": "MAP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w08", "clues": {"en": "A hen lays it", "tr": "Yumurta", "es": "Huevo", "pt": "Ovo", "fr": "Œuf", "de": "Ei", "it": "Uovo"}, "picture": "🥚", "answer": "EGG", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 6, "column": 6}},
+    {"id": "w09", "clues": {"en": "Animal that swings in trees", "tr": "Maymun", "es": "Mono", "pt": "Macaco", "fr": "Singe", "de": "Affe", "it": "Scimmia"}, "answer": "MONKEY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w10", "clues": {"en": "Season of flowers", "tr": "İlkbahar", "es": "Primavera", "pt": "Primavera", "fr": "Printemps", "de": "Frühling", "it": "Primavera"}, "answer": "SPRING", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

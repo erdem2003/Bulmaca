@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "id": 5003,
+  "difficulty": 5,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Living together in peace", "tr": "Uyum", "es": "Armonía", "pt": "Harmonia", "fr": "Harmonie", "de": "Harmonie", "it": "Armonia"}, "answer": "HARMONY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Quick and light in movement", "tr": "Atik", "es": "Ágil", "pt": "Ágil", "fr": "Agile", "de": "Behände", "it": "Agile"}, "answer": "NIMBLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Not dangerous", "tr": "Zararsız", "es": "Inofensivo", "pt": "Inofensivo", "fr": "Inoffensif", "de": "Harmlos", "it": "Innocuo"}, "answer": "HARMLESS", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w04", "clues": {"en": "Extremely happy", "tr": "Sevinçten uçan", "es": "Eufórico", "pt": "Eufórico", "fr": "Fou de joie", "de": "Überglücklich", "it": "Euforico"}, "answer": "ELATED", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w05", "clues": {"en": "Comfort when you are sad", "tr": "Avuntu", "es": "Consuelo", "pt": "Consolo", "fr": "Réconfort", "de": "Trost", "it": "Conforto"}, "answer": "SOLACE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "Clear and convincing", "tr": "İkna edici", "es": "Convincente", "pt": "Convincente", "fr": "Convaincant", "de": "Überzeugend", "it": "Convincente"}, "answer": "COGENT", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Countless number", "tr": "Sayısız", "es": "Sinfín", "pt": "Inúmeros", "fr": "Nombre infini", "de": "Unzählige", "it": "Numero infinito"}, "answer": "MYRIAD", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
+  ]
+}

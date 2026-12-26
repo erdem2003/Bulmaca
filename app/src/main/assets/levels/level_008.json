@@ -1,18 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 8,
-  "difficulty": 2,
+  "difficulty": 1,
   "rows": 7,
-  "columns": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Do not tell anyone", "tr": "Sır", "es": "No se cuenta a nadie", "pt": "Segredo", "fr": "Ne le dis à personne", "de": "Geheimnis", "it": "Segreto"}, "answer": "SECRET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "You sit on it", "tr": "Sandalye", "es": "Silla", "pt": "Cadeira", "fr": "Chaise", "de": "Stuhl", "it": "Sedia"}, "answer": "CHAIR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w03", "clues": {"en": "A very big boat", "tr": "Gemi", "es": "Barco grande", "pt": "Navio", "fr": "Navire", "de": "Schiff", "it": "Nave"}, "picture": "🚢", "answer": "SHIP", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
-    {"id": "w04", "clues": {"en": "Not closed", "tr": "Açık (kapı)", "es": "Abierto", "pt": "Aberto", "fr": "Ouvert", "de": "Nicht geschlossen", "it": "Aperto"}, "answer": "OPEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Food from animals", "tr": "Et", "es": "Carne", "pt": "Carne", "fr": "Viande", "de": "Fleisch", "it": "Carne"}, "answer": "MEAT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w06", "clues": {"en": "Tall narrow building", "tr": "Kule", "es": "Torre", "pt": "Torre", "fr": "Tour (bâtiment)", "de": "Turm", "it": "Torre"}, "answer": "TOWER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
-    {"id": "w07", "clues": {"en": "Pet that barks", "tr": "Köpek", "es": "Perro", "pt": "Cachorro", "fr": "Chien", "de": "Hund", "it": "Cane"}, "picture": "🐶", "answer": "DOG", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 4, "column": 6}},
-    {"id": "w08", "clues": {"en": "Given for good work", "tr": "Ödül", "es": "Recompensa", "pt": "Recompensa", "fr": "Récompense", "de": "Belohnung", "it": "Ricompensa"}, "answer": "REWARD", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
-    {"id": "w09", "clues": {"en": "Strong wind and rain", "tr": "Fırtına", "es": "Tormenta", "pt": "Tempestade", "fr": "Tempête", "de": "Sturm", "it": "Tempesta"}, "picture": "⛈️", "answer": "STORM", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
+    {"id": "w01", "clues": {"en": "You pay with it", "tr": "Para", "es": "Dinero", "pt": "Dinheiro", "fr": "Argent", "de": "Geld", "it": "Soldi"}, "answer": "MONEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You open it to go in", "tr": "Kapı", "es": "Puerta", "pt": "Porta", "fr": "Porte", "de": "Tür", "it": "Porta"}, "picture": "🚪", "answer": "DOOR", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Tall plant", "tr": "Ağaç", "es": "Árbol", "pt": "Árvore", "fr": "Arbre", "de": "Baum", "it": "Albero"}, "answer": "TREE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "High body heat when you are ill", "tr": "Ateş", "es": "Fiebre", "pt": "Febre", "fr": "Fièvre", "de": "Fieber", "it": "Febbre"}, "picture": "🤒", "answer": "FEVER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Jewelry on a finger", "tr": "Yüzük", "es": "Anillo", "pt": "Anel", "fr": "Bague", "de": "Schmuck am Finger", "it": "Anello"}, "answer": "RING", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w06", "clues": {"en": "Colored liquid for pictures", "tr": "Boya", "es": "Pintura", "pt": "Tinta", "fr": "Peinture", "de": "Farbe", "it": "Pittura"}, "answer": "PAINT", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w07", "clues": {"en": "It helps you see at night", "tr": "Işık", "es": "Luz", "pt": "Luz", "fr": "Lumière", "de": "Licht", "it": "Luce"}, "picture": "💡", "answer": "LIGHT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}}
   ]
 }

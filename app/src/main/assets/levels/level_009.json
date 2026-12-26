@@ -1,19 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 9,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Learns quickly", "tr": "Zeki", "es": "Listo, inteligente", "pt": "Esperto", "fr": "Malin", "de": "Schlau", "it": "Furbo"}, "answer": "CLEVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w02", "clues": {"en": "Very, very old", "tr": "Çok eski, antik", "es": "Antiguo", "pt": "Antigo", "fr": "Antique", "de": "Uralt", "it": "Antico"}, "answer": "ANCIENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w03", "clues": {"en": "Place with many trees", "tr": "Orman", "es": "Bosque", "pt": "Floresta", "fr": "Beaucoup d'arbres", "de": "Wald", "it": "Foresta"}, "answer": "FOREST", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w04", "clues": {"en": "Says please and thank you", "tr": "Kibar", "es": "Educado", "pt": "Educado", "fr": "Poli", "de": "Höflich", "it": "Educato"}, "answer": "POLITE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w05", "clues": {"en": "It moves the trees", "tr": "Rüzgâr", "es": "Viento", "pt": "Vento", "fr": "Vent", "de": "Bewegte Luft", "it": "Vento"}, "answer": "WIND", "direction": "DOWN", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w06", "clues": {"en": "You sew with it", "tr": "İğne", "es": "Aguja", "pt": "Agulha", "fr": "Aiguille", "de": "Nadel", "it": "Ago"}, "answer": "NEEDLE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w07", "clues": {"en": "A small rock", "tr": "Taş", "es": "Piedra", "pt": "Pedra", "fr": "Pierre", "de": "Stein", "it": "Pietra"}, "answer": "STONE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Move very fast", "tr": "Koşmak", "es": "Correr", "pt": "Correr", "fr": "Courir", "de": "Rennen", "it": "Correre"}, "answer": "RUN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w09", "clues": {"en": "What you do with food", "tr": "Yemek (fiil)", "es": "Comer", "pt": "Comer", "fr": "Manger", "de": "Essen (Verb)", "it": "Mangiare"}, "answer": "EAT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w10", "clues": {"en": "20 + 10", "tr": "20 + 10", "es": "20 + 10", "pt": "20 + 10", "fr": "20 + 10", "de": "20 + 10", "it": "20 + 10"}, "answer": "THIRTY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+    {"id": "w01", "clues": {"en": "You can ride it", "tr": "At (hayvan)", "es": "Caballo", "pt": "Cavalo", "fr": "Cheval", "de": "Pferd", "it": "Cavallo"}, "answer": "HORSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Not right", "tr": "Yanlış", "es": "Equivocado", "pt": "Errado", "fr": "Faux", "de": "Falsch", "it": "Sbagliato"}, "answer": "WRONG", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "It beats in your chest", "tr": "Kalp", "es": "Corazón", "pt": "Coração", "fr": "Cœur", "de": "Herz", "it": "Cuore"}, "picture": "❤️", "answer": "HEART", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "It runs on rails", "tr": "Tren", "es": "Va por las vías", "pt": "Trem", "fr": "Il roule sur des rails", "de": "Zug", "it": "Treno"}, "answer": "TRAIN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "You make toast with it", "tr": "Ekmek", "es": "Pan", "pt": "Pão", "fr": "Pain", "de": "Brot", "it": "Pane"}, "picture": "🍞", "answer": "BREAD", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w06", "clues": {"en": "Big furry forest animal", "tr": "Ayı", "es": "Oso", "pt": "Urso", "fr": "Ours", "de": "Großes Tier, liebt Honig", "it": "Orso"}, "picture": "🐻", "answer": "BEAR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Bigger than a mouse", "tr": "Sıçan", "es": "Más grande que un ratón", "pt": "Maior que camundongo", "fr": "Plus gros qu'une souris", "de": "Größer als eine Maus", "it": "Più grande di un topo"}, "answer": "RAT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Be on your feet", "tr": "Ayakta durmak", "es": "Estar de pie", "pt": "Ficar em pé", "fr": "Être debout", "de": "Auf den Füßen sein", "it": "Stare in piedi"}, "answer": "STAND", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

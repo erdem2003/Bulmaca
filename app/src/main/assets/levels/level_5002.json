@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 5002,
+  "difficulty": 5,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Eat in tiny bites", "tr": "Kemirmek", "es": "Mordisquear", "pt": "Mordiscar", "fr": "Grignoter", "de": "Knabbern", "it": "Sgranocchiare"}, "answer": "NIBBLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Start a small fire", "tr": "Tutuşturmak", "es": "Encender", "pt": "Acender", "fr": "Allumer", "de": "Entfachen", "it": "Accendere"}, "answer": "KINDLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Happy laughter", "tr": "Neşe, kahkaha", "es": "Regocijo", "pt": "Alegria", "fr": "Gaieté", "de": "Heiterkeit", "it": "Ilarità"}, "answer": "MIRTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "Lowest point", "tr": "En dip nokta", "es": "Punto más bajo", "pt": "Ponto mais baixo", "fr": "Point le plus bas", "de": "Tiefster Punkt", "it": "Punto più basso"}, "answer": "NADIR", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "More than enough", "tr": "Bol", "es": "Abundante", "pt": "Abundante", "fr": "Abondant", "de": "Reichlich", "it": "Abbondante"}, "answer": "ABUNDANT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Compete for something", "tr": "Yarışmak", "es": "Rivalizar", "pt": "Rivalizar", "fr": "Rivaliser", "de": "Wetteifern", "it": "Gareggiare"}, "answer": "VIE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Full of energy", "tr": "Hayat dolu", "es": "Animado", "pt": "Animado", "fr": "Animé", "de": "Munter", "it": "Vivace"}, "answer": "LIVELY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Too little of something", "tr": "Kıtlık", "es": "Escasez", "pt": "Escassez", "fr": "Pénurie", "de": "Mangel", "it": "Scarsità"}, "answer": "DEARTH", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
+  ]
+}

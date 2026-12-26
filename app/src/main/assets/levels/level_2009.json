@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 2009,
+  "difficulty": 2,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Get away from danger", "tr": "Kaçmak", "es": "Huir", "pt": "Fugir", "fr": "S'enfuir", "de": "Fliehen", "it": "Fuggire"}, "answer": "ESCAPE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Short coat", "tr": "Ceket", "es": "Chaqueta", "pt": "Jaqueta", "fr": "Veste", "de": "Jacke", "it": "Giacca"}, "answer": "JACKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Sport is good for it", "tr": "Sağlık", "es": "Salud", "pt": "Saúde", "fr": "Santé", "de": "Gesundheit", "it": "Salute"}, "answer": "HEALTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "You climb up on it", "tr": "El merdiveni", "es": "Escalera de mano", "pt": "Escada de mão", "fr": "Échelle", "de": "Leiter", "it": "Scala a pioli"}, "answer": "LADDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Not strong", "tr": "Zayıf (güçsüz)", "es": "Débil", "pt": "Fraco", "fr": "Faible", "de": "Schwach", "it": "Debole"}, "answer": "WEAK", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Person who sells meat", "tr": "Kasap", "es": "Carnicero", "pt": "Açougueiro", "fr": "Boucher", "de": "Metzger", "it": "Macellaio"}, "answer": "BUTCHER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w07", "clues": {"en": "You sit on it", "tr": "Sandalye", "es": "Silla", "pt": "Cadeira", "fr": "Chaise", "de": "Stuhl", "it": "Sedia"}, "answer": "CHAIR", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "7 + 1", "tr": "7 + 1", "es": "7 + 1", "pt": "7 + 1", "fr": "7 + 1", "de": "7 + 1", "it": "7 + 1"}, "answer": "EIGHT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w09", "clues": {"en": "You think with it", "tr": "Beyin", "es": "Cerebro", "pt": "Cérebro", "fr": "Cerveau", "de": "Gehirn", "it": "Cervello"}, "picture": "🧠", "answer": "BRAIN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w10", "clues": {"en": "Twelve o'clock at night", "tr": "Gece yarısı", "es": "Medianoche", "pt": "Meia-noite", "fr": "Minuit", "de": "Mitternacht", "it": "Mezzanotte"}, "picture": "🕛", "answer": "MIDNIGHT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

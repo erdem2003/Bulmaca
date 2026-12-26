@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 4006,
+  "difficulty": 4,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Loud noise in a storm", "tr": "Gök gürültüsü", "es": "Trueno", "pt": "Trovão", "fr": "Tonnerre", "de": "Donner", "it": "Tuono"}, "picture": "🌩️", "answer": "THUNDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Speak very quietly", "tr": "Fısıldamak", "es": "Susurrar", "pt": "Sussurrar", "fr": "Chuchoter", "de": "Flüstern", "it": "Sussurrare"}, "answer": "WHISPER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Facts that prove something", "tr": "Kanıt", "es": "Prueba", "pt": "Prova", "fr": "Preuve", "de": "Beweis", "it": "Prova"}, "answer": "EVIDENCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Stop your thirst", "tr": "Gidermek", "es": "Saciar", "pt": "Saciar", "fr": "Étancher", "de": "Stillen", "it": "Dissetare"}, "answer": "QUENCH", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w05", "clues": {"en": "Stay longer than needed", "tr": "Oyalanmak", "es": "Demorarse", "pt": "Demorar-se", "fr": "S'attarder", "de": "Verweilen", "it": "Indugiare"}, "answer": "LINGER", "direction": "DOWN", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Become smaller and smaller", "tr": "Azalmak", "es": "Menguar", "pt": "Diminuir", "fr": "Diminuer", "de": "Schwinden", "it": "Diminuire"}, "answer": "DWINDLE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w07", "clues": {"en": "Where something comes from", "tr": "Köken", "es": "Origen", "pt": "Origem", "fr": "Origine", "de": "Ursprung", "it": "Origine"}, "answer": "ORIGIN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Wonderful thing", "tr": "Harika", "es": "Maravilla", "pt": "Maravilha", "fr": "Merveille", "de": "Wunder", "it": "Meraviglia"}, "answer": "MARVEL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

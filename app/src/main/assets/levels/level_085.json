@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 85,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Land with sea all around", "tr": "Ada", "es": "Isla", "pt": "Ilha", "fr": "Île", "de": "Land im Meer", "it": "Isola"}, "picture": "🏝️", "answer": "ISLAND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Person who paints pictures", "tr": "Sanatçı", "es": "Artista", "pt": "Artista", "fr": "Artiste", "de": "Künstler", "it": "Artista"}, "answer": "ARTIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "Make music with your voice", "tr": "Şarkı söylemek", "es": "Cantar", "pt": "Cantar", "fr": "Chanter", "de": "Singen", "it": "Cantare"}, "answer": "SING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Decision of a judge", "tr": "Karar", "es": "Veredicto", "pt": "Veredicto", "fr": "Verdict", "de": "Urteil", "it": "Verdetto"}, "answer": "VERDICT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Stay alive", "tr": "Hayatta kalmak", "es": "Sobrevivir", "pt": "Sobreviver", "fr": "Survivre", "de": "Überleben", "it": "Sopravvivere"}, "answer": "SURVIVE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w06", "clues": {"en": "Ready to take risks", "tr": "Gözü pek", "es": "Atrevido", "pt": "Destemido", "fr": "Téméraire", "de": "Wagemutig", "it": "Temerario"}, "answer": "DARING", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w07", "clues": {"en": "Drink made from fruit", "tr": "Meyve suyu", "es": "Zumo", "pt": "Suco", "fr": "Jus", "de": "Saft", "it": "Succo"}, "picture": "🧃", "answer": "JUICE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w08", "clues": {"en": "Chase animals for food", "tr": "Avlanmak", "es": "Cazar", "pt": "Caçar", "fr": "Chasser", "de": "Jagen", "it": "Cacciare"}, "answer": "HUNT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w09", "clues": {"en": "Smoke goes up through it", "tr": "Baca", "es": "Chimenea", "pt": "Chaminé", "fr": "Cheminée", "de": "Schornstein", "it": "Camino"}, "answer": "CHIMNEY", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+    {"id": "w01", "clues": {"en": "People work there at desks", "tr": "Ofis", "es": "Oficina", "pt": "Escritório", "fr": "Bureau", "de": "Büro", "it": "Ufficio"}, "answer": "OFFICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Month after May", "tr": "Haziran", "es": "Junio", "pt": "Junho", "fr": "Juin", "de": "Monat nach Mai", "it": "Giugno"}, "answer": "JUNE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Time that is still to come", "tr": "Gelecek", "es": "Futuro", "pt": "Futuro", "fr": "Futur", "de": "Zukunft", "it": "Futuro"}, "answer": "FUTURE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Person who sings", "tr": "Şarkıcı", "es": "Cantante", "pt": "Cantor", "fr": "Chanteur", "de": "Sänger", "it": "Cantante"}, "answer": "SINGER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Move very fast", "tr": "Koşmak", "es": "Correr", "pt": "Correr", "fr": "Courir", "de": "Rennen", "it": "Correre"}, "answer": "RUN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Man, woman or child", "tr": "Kişi", "es": "Hombre o mujer", "pt": "Homem ou mulher", "fr": "Homme ou femme", "de": "Mensch", "it": "Uomo o donna"}, "answer": "PERSON", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Not young", "tr": "Yaşlı", "es": "Viejo", "pt": "Velho", "fr": "Vieux", "de": "Alt", "it": "Vecchio"}, "answer": "OLD", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Make a house", "tr": "İnşa etmek", "es": "Construir", "pt": "Construir", "fr": "Construire", "de": "Bauen", "it": "Costruire"}, "answer": "BUILD", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

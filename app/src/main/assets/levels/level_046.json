@@ -1,21 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 46,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Almost fall when walking", "tr": "Tökezlemek", "es": "Tropezar", "pt": "Tropeçar", "fr": "Trébucher", "de": "Stolpern", "it": "Inciampare"}, "answer": "STUMBLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Long thin line of color", "tr": "Çizgi", "es": "Raya", "pt": "Listra", "fr": "Rayure", "de": "Streifen", "it": "Striscia"}, "answer": "STRIPE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Very strong and powerful", "tr": "Kudretli", "es": "Poderoso", "pt": "Poderoso", "fr": "Puissant", "de": "Mächtig", "it": "Potente"}, "answer": "MIGHTY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Come out into view", "tr": "Belirmek", "es": "Emerger", "pt": "Emergir", "fr": "Émerger", "de": "Auftauchen", "it": "Emergere"}, "answer": "EMERGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "Side of your face", "tr": "Yanak", "es": "Mejilla", "pt": "Bochecha", "fr": "Joue", "de": "Wange", "it": "Guancia"}, "answer": "CHEEK", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
-    {"id": "w06", "clues": {"en": "Soft earth for making pots", "tr": "Kil", "es": "Arcilla", "pt": "Argila", "fr": "Argile", "de": "Ton", "it": "Argilla"}, "answer": "CLAY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w07", "clues": {"en": "Side of a hill", "tr": "Yamaç", "es": "Pendiente", "pt": "Encosta", "fr": "Pente", "de": "Hang", "it": "Pendio"}, "answer": "SLOPE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 6, "column": 6}},
-    {"id": "w08", "clues": {"en": "Table you work at", "tr": "Masa", "es": "Escritorio", "pt": "Escrivaninha", "fr": "Bureau", "de": "Schreibtisch", "it": "Scrivania"}, "answer": "DESK", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w09", "clues": {"en": "Dish of cold vegetables", "tr": "Salata", "es": "Ensalada", "pt": "Salada", "fr": "Salade", "de": "Salat", "it": "Insalata"}, "picture": "🥗", "answer": "SALAD", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w10", "clues": {"en": "Toy that flies on a string", "tr": "Uçurtma", "es": "Cometa", "pt": "Pipa", "fr": "Cerf-volant", "de": "Drachen", "it": "Aquilone"}, "picture": "🪁", "answer": "KITE", "direction": "DOWN", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
-    {"id": "w11", "clues": {"en": "Person who plays in films", "tr": "Oyuncu", "es": "Actor", "pt": "Ator", "fr": "Acteur", "de": "Schauspieler", "it": "Attore"}, "answer": "ACTOR", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 8, "column": 3}},
-    {"id": "w12", "clues": {"en": "Person you do not know", "tr": "Yabancı", "es": "Desconocido", "pt": "Desconhecido", "fr": "Inconnu", "de": "Fremder", "it": "Sconosciuto"}, "answer": "STRANGER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+    {"id": "w01", "clues": {"en": "Use your fingers", "tr": "Dokunmak", "es": "Tocar", "pt": "Tocar", "fr": "Toucher", "de": "Berühren", "it": "Toccare"}, "answer": "TOUCH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Tall narrow building", "tr": "Kule", "es": "Torre", "pt": "Torre", "fr": "Tour (bâtiment)", "de": "Turm", "it": "Torre"}, "answer": "TOWER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Give information", "tr": "Anlatmak", "es": "Contar", "pt": "Contar", "fr": "Raconter", "de": "Erzählen", "it": "Raccontare"}, "answer": "TELL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Number after four", "tr": "Beş", "es": "Cinco", "pt": "Cinco", "fr": "Cinq", "de": "Fünf", "it": "Cinque"}, "picture": "5️⃣", "answer": "FIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Meal at noon", "tr": "Öğle yemeği", "es": "Almuerzo", "pt": "Almoço", "fr": "Déjeuner", "de": "Mittagessen", "it": "Pranzo"}, "answer": "LUNCH", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w06", "clues": {"en": "Small round fruit that grows in bunches", "tr": "Üzüm", "es": "Uva", "pt": "Uva", "fr": "Raisin", "de": "Traube", "it": "Uva"}, "picture": "🍇", "answer": "GRAPE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w07", "clues": {"en": "School after high school", "tr": "Yüksekokul", "es": "Universidad", "pt": "Faculdade", "fr": "Études après le lycée", "de": "Hochschule", "it": "Università"}, "answer": "COLLEGE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w08", "clues": {"en": "Day after Saturday", "tr": "Pazar günü", "es": "Domingo", "pt": "Domingo", "fr": "Dimanche", "de": "Sonntag", "it": "Domenica"}, "answer": "SUNDAY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Round part of a car", "tr": "Tekerlek", "es": "Rueda", "pt": "Roda", "fr": "Roue", "de": "Rad", "it": "Ruota"}, "answer": "WHEEL", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}}
   ]
 }

@@ -7,255 +7,265 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Text
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.max
 import com.crosspaw.app.R
 import com.crosspaw.app.domain.model.PuzzleWord
+import com.crosspaw.app.presentation.city.CityColors
+import com.crosspaw.app.presentation.city.CityText
+import com.crosspaw.app.presentation.city.DesignUnits
 
-private val KeyboardBackground = Color(0xFFE4E8EE)
-private val Key = Color.White
-private val KeyPressed = Color(0xFFCFD5DF)
-private val KeyShadow = Color(0xFF8F99AA)
-private val KeyInk = Color(0xFF1F1A2E)
-private val DeleteKey = Color(0xFFAAB3C2)
-private val DeleteKeyPressed = Color(0xFF8F99AA)
 private val KeyRows = listOf("QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM")
-private val KeyGap = 5.dp
-private val KeyHeight = 46.dp
+private const val KEY_WIDTH = 94
+private const val KEY_HEIGHT = 136
+private const val DELETE_WIDTH = 156
+private const val KEY_GAP = 9.3f
+private const val KEY_ROW_GAP = 18
+private const val KEY_CORNER = 30
+private const val PRESSED_SCALE = 0.94f
 
 /** The selected word's clue with buttons to step through the words. */
 @Composable
-fun ClueBar(word: PuzzleWord, onPrevious: () -> Unit, onNext: () -> Unit, modifier: Modifier = Modifier) {
+fun ClueBar(word: PuzzleWord, u: DesignUnits, onPrevious: () -> Unit, onNext: () -> Unit, modifier: Modifier = Modifier) {
+    val shape = RoundedCornerShape(u(44))
     Row(
         verticalAlignment = Alignment.CenterVertically,
         modifier = modifier
             .fillMaxWidth()
-            .heightIn(min = 48.dp)
-            .background(GameColors.Soft, RoundedCornerShape(12.dp))
-            .padding(horizontal = 2.dp),
+            .height(u(128))
+            .shadow(u(14), shape, ambientColor = CityColors.Shadow, spotColor = CityColors.Shadow)
+            .background(Color.White, shape),
     ) {
-        ArrowButton(stringResource(R.string.game_previous_word), pointsLeft = true, onClick = onPrevious)
+        ArrowButton(stringResource(R.string.game_previous_word), pointsLeft = true, u, onPrevious)
         val picture = word.picture
         if (picture != null) {
-            Text(picture, fontSize = 22.sp, modifier = Modifier.padding(end = 6.dp))
+            CityText(picture, u(62), Color.Unspecified, Modifier.padding(end = u(20)))
         }
-        Text(
-            text = if (picture != null) stringResource(R.string.game_picture_clue) else word.clue,
-            color = GameColors.Ink,
-            fontSize = 17.sp,
-            fontWeight = FontWeight.Bold,
+        BasicText(
+            text = word.clue,
+            style = TextStyle(GameColors.Ink, fontWeight = FontWeight.ExtraBold),
+            autoSize = with(LocalDensity.current) { TextAutoSize.StepBased(minFontSize = u(32).toSp(), maxFontSize = u(50).toSp()) },
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f),
         )
-        Text(
-            text = stringResource(R.string.game_letter_count, word.answer.length),
-            color = GameColors.Muted,
-            fontSize = 14.sp,
-            fontWeight = FontWeight.SemiBold,
-            modifier = Modifier.padding(horizontal = 4.dp),
+        CityText(
+            stringResource(R.string.game_letter_count, word.answer.length), u(36), GameColors.Muted,
+            Modifier.padding(start = u(12)),
         )
-        ArrowButton(stringResource(R.string.game_next_word), pointsLeft = false, onClick = onNext)
+        ArrowButton(stringResource(R.string.game_next_word), pointsLeft = false, u, onNext)
     }
 }
 
 @Composable
-private fun ArrowButton(description: String, pointsLeft: Boolean, onClick: () -> Unit) {
+private fun ArrowButton(description: String, pointsLeft: Boolean, u: DesignUnits, onClick: () -> Unit) {
     Box(
         contentAlignment = Alignment.Center,
         modifier = Modifier
-            .size(48.dp)
-            .clip(CircleShape)
-            .clickable(role = Role.Button, onClick = onClick)
+            .fillMaxHeight()
+            .width(u(118))
+            .clickable(remember { MutableInteractionSource() }, indication = null, role = Role.Button, onClick = onClick)
             .semantics { contentDescription = description },
-    ) {
-        Canvas(Modifier.size(16.dp)) {
-            val x = if (pointsLeft) size.width * 0.65f else size.width * 0.35f
-            val tip = if (pointsLeft) size.width * 0.3f else size.width * 0.7f
-            val path = Path().apply {
-                moveTo(x, size.height * 0.15f)
-                lineTo(tip, size.height * 0.5f)
-                lineTo(x, size.height * 0.85f)
-            }
-            drawPath(path, GameColors.Accent, style = Stroke(2.5.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+    ) { ChevronSide(u(60), pointsLeft) }
+}
+
+/** A thick arrowhead pointing left or right. */
+@Composable
+fun ChevronSide(size: Dp, pointsLeft: Boolean) {
+    Canvas(Modifier.size(size)) {
+        val w = this.size.width
+        fun x(share: Float) = if (pointsLeft) w * share else w * (1 - share)
+        val path = Path().apply {
+            moveTo(x(0.63f), w * 0.17f)
+            lineTo(x(0.3f), w * 0.5f)
+            lineTo(x(0.63f), w * 0.83f)
         }
+        drawPath(path, GameColors.Accent, style = Stroke(w * 0.18f, cap = StrokeCap.Round, join = StrokeJoin.Round))
     }
 }
 
 /** "Check" and the hint button with the hint balance. */
 @Composable
-fun GameActions(hints: Int, onCheck: () -> Unit, onHint: () -> Unit, modifier: Modifier = Modifier) {
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(12.dp),
-        modifier = modifier.fillMaxWidth(),
-    ) {
-        Box(
-            contentAlignment = Alignment.Center,
-            modifier = Modifier
-                .weight(1f)
-                .height(52.dp)
-                .clip(RoundedCornerShape(26.dp))
-                .background(GameColors.Accent)
-                .clickable(role = Role.Button, onClick = onCheck),
-        ) {
-            Text(stringResource(R.string.game_check), color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
-        }
+fun GameActions(hints: Int, u: DesignUnits, onCheck: () -> Unit, onHint: () -> Unit, modifier: Modifier = Modifier) {
+    Row(horizontalArrangement = Arrangement.spacedBy(u(36)), modifier = modifier.fillMaxWidth().height(u(128))) {
+        CheckButton(u, onCheck, Modifier.weight(1f).fillMaxHeight())
         val description = stringResource(R.string.game_hint_description, hints)
-        Box(Modifier.size(56.dp)) {
+        val shape = RoundedCornerShape(u(38))
+        Box(
+            Modifier
+                .width(u(156))
+                .fillMaxHeight()
+                .clickable(remember { MutableInteractionSource() }, indication = null, role = Role.Button, onClick = onHint)
+                .semantics { contentDescription = description },
+        ) {
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
-                    .size(52.dp)
-                    .align(Alignment.BottomStart)
-                    .clip(CircleShape)
-                    .background(GameColors.Soft)
-                    .clickable(role = Role.Button, onClick = onHint)
-                    .semantics { contentDescription = description },
-            ) { BulbIcon() }
+                    .matchParentSize()
+                    .alpha(if (hints > 0) 1f else 0.6f)
+                    .shadow(u(14), shape, ambientColor = CityColors.Shadow, spotColor = CityColors.Shadow)
+                    .background(Color.White, shape),
+            ) { CityText(BULB, u(70), Color.Unspecified, align = TextAlign.Center) }
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
                     .align(Alignment.TopEnd)
-                    .offset(x = 2.dp)
-                    .heightIn(min = 22.dp)
-                    .widthIn(min = 22.dp)
-                    .background(if (hints > 0) GameColors.Accent else GameColors.Revealed, CircleShape)
-                    .padding(horizontal = 5.dp),
-            ) {
-                Text(if (hints > 0) hints.toString() else "+", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                    .offset(x = u(14), y = u(-20))
+                    .size(u(62))
+                    .background(Color.White, CircleShape)
+                    .padding(u(5))
+                    .background(GameColors.Badge, CircleShape),
+            ) { CityText(hints.toString(), u(36), Color.White, align = TextAlign.Center) }
+        }
+    }
+}
+
+private const val BULB = "\uD83D\uDCA1"
+
+@Composable
+private fun CheckButton(u: DesignUnits, onClick: () -> Unit, modifier: Modifier) {
+    val source = remember { MutableInteractionSource() }
+    val pressed by source.collectIsPressedAsState()
+    val locale = LocalConfiguration.current.locales[0]
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = modifier
+            .clickable(source, indication = null, role = Role.Button, onClick = onClick)
+            .offset(y = if (pressed) u(6) else 0.dp)
+            .drawBehind {
+                val radius = CornerRadius(u(56).toPx())
+                drawRoundRect(CityColors.GoldLip, Offset(0f, u(if (pressed) 3 else 9).toPx()), size, radius)
+                drawRoundRect(Color(0xFFFFF3A6), cornerRadius = radius)
+                val shine = u(5).toPx()
+                drawRoundRect(
+                    Brush.verticalGradient(listOf(CityColors.GoldTop, CityColors.Gold, CityColors.GoldBottom)),
+                    Offset(0f, shine), Size(size.width, size.height - shine), radius,
+                )
             }
-        }
+            .padding(horizontal = u(40)),
+    ) {
+        CityText(stringResource(R.string.game_check).uppercase(locale), u(58), GameColors.Ink, align = TextAlign.Center)
     }
 }
 
+/**
+ * A soft A-Z keyboard; there are no Turkish letters because answers are English.
+ * The panel reaches under the system navigation bar.
+ */
 @Composable
-private fun BulbIcon() {
-    Canvas(Modifier.size(26.dp)) {
-        val u = size.width / 24
-        val stroke = Stroke(2 * u, cap = StrokeCap.Round, join = StrokeJoin.Round)
-        val glass = Path().apply {
-            moveTo(9.4f * u, 15.8f * u)
-            cubicTo(9.4f * u, 15f * u, 9f * u, 14.3f * u, 8.4f * u, 13.8f * u)
-            cubicTo(4.6f * u, 10.9f * u, 6.4f * u, 3f * u, 12f * u, 3f * u)
-            cubicTo(17.6f * u, 3f * u, 19.4f * u, 10.9f * u, 15.6f * u, 13.8f * u)
-            cubicTo(15f * u, 14.3f * u, 14.6f * u, 15f * u, 14.6f * u, 15.8f * u)
-            close()
-        }
-        drawPath(glass, GameColors.Accent, style = stroke)
-        drawLine(GameColors.Accent, Offset(9 * u, 18.5f * u), Offset(15 * u, 18.5f * u), 2 * u, StrokeCap.Round)
-        drawLine(GameColors.Accent, Offset(10 * u, 21.5f * u), Offset(14 * u, 21.5f * u), 2 * u, StrokeCap.Round)
-    }
-}
-
-/** A plain phone-style A-Z keyboard; there are no Turkish letters because answers are English. */
-@Composable
-fun GameKeyboard(onLetter: (Char) -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
+fun GameKeyboard(u: DesignUnits, style: KeyboardStyle, onLetter: (Char) -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
+    val bar = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+    val shape = RoundedCornerShape(topStart = u(56), topEnd = u(56))
     Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(u(KEY_ROW_GAP)),
         modifier = modifier
             .fillMaxWidth()
-            .background(KeyboardBackground)
-            .navigationBarsPadding()
-            .padding(start = 3.dp, end = 3.dp, top = 6.dp, bottom = 4.dp),
-        verticalArrangement = Arrangement.spacedBy(9.dp),
+            .background(style.panel, shape)
+            .padding(top = u(34), bottom = max(bar + u(16), u(60))),
     ) {
-        BoxWithConstraints(Modifier.fillMaxWidth()) {
-            val key = (maxWidth - KeyGap * 9) / 10
-            Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
-                KeyRows.forEachIndexed { i, row ->
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(KeyGap, Alignment.CenterHorizontally)) {
-                        row.forEach { LetterKey(it, key) { onLetter(it) } }
-                        if (i == KeyRows.lastIndex) DeleteKey(key * 1.8f, onDelete)
+        KeyRows.forEachIndexed { i, row ->
+            Row(horizontalArrangement = Arrangement.spacedBy(u(KEY_GAP))) {
+                row.forEach { letter ->
+                    Key(u, KEY_WIDTH, style, style.key, onClick = { onLetter(letter) }) {
+                        CityText(letter.toString(), u(60), style.ink, align = TextAlign.Center, weight = FontWeight.Medium)
+                    }
+                }
+                if (i == KeyRows.lastIndex) {
+                    val description = stringResource(R.string.game_delete)
+                    Key(u, DELETE_WIDTH, style, style.deleteKey, onDelete, Modifier.semantics { contentDescription = description }) {
+                        DeleteIcon(u(66), style)
                     }
                 }
             }
         }
-        Spacer(Modifier.height(0.dp))
     }
 }
 
 @Composable
-private fun LetterKey(letter: Char, width: Dp, onClick: () -> Unit) {
+private fun Key(
+    u: DesignUnits,
+    width: Int,
+    style: KeyboardStyle,
+    color: Color,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit,
+) {
     val source = remember { MutableInteractionSource() }
     val pressed by source.collectIsPressedAsState()
+    val shape = RoundedCornerShape(u(KEY_CORNER))
     Box(
         contentAlignment = Alignment.Center,
-        modifier = Modifier
-            .width(width)
-            .height(KeyHeight)
-            .drawBehind { drawKey(if (pressed) KeyPressed else Key, KeyShadow) }
-            .clickable(source, indication = null, role = Role.Button, onClick = onClick),
-    ) {
-        Text(letter.toString(), color = KeyInk, fontSize = 21.sp, fontWeight = FontWeight.Medium)
-    }
-}
-
-@Composable
-private fun DeleteKey(width: Dp, onClick: () -> Unit) {
-    val source = remember { MutableInteractionSource() }
-    val pressed by source.collectIsPressedAsState()
-    val description = stringResource(R.string.game_delete)
-    Box(
-        contentAlignment = Alignment.Center,
-        modifier = Modifier
-            .width(width)
-            .height(KeyHeight)
-            .drawBehind { drawKey(if (pressed) DeleteKeyPressed else DeleteKey, Color(0xFF7D778F)) }
+        modifier = modifier
+            .size(u(width), u(KEY_HEIGHT))
             .clickable(source, indication = null, role = Role.Button, onClick = onClick)
-            .semantics { contentDescription = description },
-    ) {
-        Canvas(Modifier.size(width = 26.dp, height = 19.dp)) {
-            val u = size.width / 30
-            val body = Path().apply {
-                moveTo(10 * u, 2 * u); lineTo(26 * u, 2 * u); lineTo(29 * u, 5 * u); lineTo(29 * u, 17 * u)
-                lineTo(26 * u, 20 * u); lineTo(10 * u, 20 * u); lineTo(1 * u, 11 * u); close()
-            }
-            drawPath(body, Color.White)
-            drawLine(DeleteKey, Offset(14 * u, 7 * u), Offset(22 * u, 15 * u), 3 * u, StrokeCap.Round)
-            drawLine(DeleteKey, Offset(22 * u, 7 * u), Offset(14 * u, 15 * u), 3 * u, StrokeCap.Round)
-        }
-    }
+            .scale(if (pressed) PRESSED_SCALE else 1f)
+            .then(if (style.hasShadow) Modifier.shadow(u(5), shape, ambientColor = CityColors.Shadow, spotColor = CityColors.Shadow) else Modifier)
+            .drawBehind {
+                val radius = u(KEY_CORNER).toPx()
+                drawRoundRect(if (pressed) style.keyPressed else color, cornerRadius = CornerRadius(radius))
+                val w = u(2.5f).toPx()
+                drawRoundRect(style.edge, Offset(w / 2, w / 2), Size(size.width - w, size.height - w), CornerRadius(radius - w / 2), Stroke(w))
+            },
+    ) { content() }
 }
 
-private fun androidx.compose.ui.graphics.drawscope.DrawScope.drawKey(face: Color, shadow: Color) {
-    val r = androidx.compose.ui.geometry.CornerRadius(6.dp.toPx())
-    drawRoundRect(shadow, topLeft = Offset(0f, 1.5.dp.toPx()), size = size, cornerRadius = r)
-    drawRoundRect(face, size = Size(size.width, size.height), cornerRadius = r)
+@Composable
+private fun DeleteIcon(size: Dp, style: KeyboardStyle) {
+    Canvas(Modifier.size(size)) {
+        val s = this.size.width / 24
+        val body = Path().apply {
+            moveTo(9 * s, 5 * s); lineTo(20 * s, 5 * s); lineTo(21.5f * s, 6.5f * s); lineTo(21.5f * s, 17.5f * s)
+            lineTo(20 * s, 19 * s); lineTo(9 * s, 19 * s); lineTo(2 * s, 12 * s); close()
+        }
+        drawPath(body, style.deleteInk)
+        drawLine(style.deleteCross, Offset(11.7f * s, 9.2f * s), Offset(17.3f * s, 14.8f * s), 2.2f * s, StrokeCap.Round)
+        drawLine(style.deleteCross, Offset(17.3f * s, 9.2f * s), Offset(11.7f * s, 14.8f * s), 2.2f * s, StrokeCap.Round)
+    }
 }

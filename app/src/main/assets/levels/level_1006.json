@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 1006,
+  "difficulty": 1,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Place to buy fruit and vegetables", "tr": "Pazar", "es": "Mercado", "pt": "Mercado", "fr": "Marché", "de": "Markt", "it": "Mercato"}, "answer": "MARKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Clothes for a girl", "tr": "Elbise", "es": "Vestido", "pt": "Vestido", "fr": "Robe", "de": "Kleid", "it": "Vestito"}, "picture": "👗", "answer": "DRESS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Glass in a wall", "tr": "Pencere", "es": "Ventana", "pt": "Janela", "fr": "Fenêtre", "de": "Fenster", "it": "Finestra"}, "answer": "WINDOW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Color of grass", "tr": "Yeşil", "es": "Verde", "pt": "Verde", "fr": "Vert", "de": "Grün", "it": "Verde"}, "answer": "GREEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Early part of the day", "tr": "Sabah", "es": "Mañana", "pt": "Manhã", "fr": "Matin", "de": "Morgen", "it": "Mattina"}, "answer": "MORNING", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "A small rock", "tr": "Taş", "es": "Piedra", "pt": "Pedra", "fr": "Pierre", "de": "Stein", "it": "Pietra"}, "answer": "STONE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "It shines at night", "tr": "Yıldız", "es": "Estrella", "pt": "Estrela", "fr": "Étoile", "de": "Stern", "it": "Stella"}, "picture": "⭐", "answer": "STAR", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Tiny hard-working insect", "tr": "Karınca", "es": "Hormiga", "pt": "Formiga", "fr": "Fourmi", "de": "Ameise", "it": "Formica"}, "picture": "🐜", "answer": "ANT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w09", "clues": {"en": "Room where you cook", "tr": "Mutfak", "es": "Cocina", "pt": "Cozinha", "fr": "Cuisine", "de": "Küche", "it": "Cucina"}, "answer": "KITCHEN", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

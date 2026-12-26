@@ -1,20 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 40,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Move slowly from side to side", "tr": "Sallanmak", "es": "Balancearse", "pt": "Balançar", "fr": "Se balancer", "de": "Schwanken", "it": "Ondeggiare"}, "answer": "SWAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Break into many pieces", "tr": "Paramparça olmak", "es": "Romperse", "pt": "Estilhaçar", "fr": "Éclater", "de": "Zersplittern", "it": "Frantumarsi"}, "answer": "SHATTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
-    {"id": "w03", "clues": {"en": "One hundred years", "tr": "Yüzyıl", "es": "Siglo", "pt": "Século", "fr": "Siècle", "de": "Jahrhundert", "it": "Secolo"}, "answer": "CENTURY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "Speak very quietly", "tr": "Fısıldamak", "es": "Susurrar", "pt": "Sussurrar", "fr": "Chuchoter", "de": "Flüstern", "it": "Sussurrare"}, "answer": "WHISPER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Fun meeting with music and food", "tr": "Parti", "es": "Fiesta", "pt": "Festa", "fr": "Fête", "de": "Party", "it": "Festa"}, "picture": "🎉", "answer": "PARTY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w06", "clues": {"en": "Huge home of a king", "tr": "Saray", "es": "Palacio", "pt": "Palácio", "fr": "Palais", "de": "Palast", "it": "Palazzo"}, "answer": "PALACE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 4, "column": 2}},
-    {"id": "w07", "clues": {"en": "Lamp you can carry", "tr": "Fener", "es": "Farol", "pt": "Lampião", "fr": "Lanterne", "de": "Laterne", "it": "Lanterna"}, "picture": "🏮", "answer": "LANTERN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Hard, it does not bend", "tr": "Katı", "es": "Rígido", "pt": "Rígido", "fr": "Rigide", "de": "Starr", "it": "Rigido"}, "answer": "RIGID", "direction": "DOWN", "cluePosition": {"row": 6, "column": 7}, "startPosition": {"row": 7, "column": 7}},
-    {"id": "w09", "clues": {"en": "Tiny magic person with wings", "tr": "Peri", "es": "Hada", "pt": "Fada", "fr": "Fée", "de": "Fee", "it": "Fata"}, "picture": "🧚", "answer": "FAIRY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w10", "clues": {"en": "Day when two people get married", "tr": "Düğün", "es": "Boda", "pt": "Casamento", "fr": "Mariage", "de": "Hochzeit", "it": "Matrimonio"}, "answer": "WEDDING", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}},
-    {"id": "w11", "clues": {"en": "Too much water over the land", "tr": "Sel", "es": "Inundación", "pt": "Enchente", "fr": "Inondation", "de": "Überschwemmung", "it": "Alluvione"}, "answer": "FLOOD", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 2}, "startPosition": {"row": 11, "column": 3}}
+    {"id": "w01", "clues": {"en": "Early part of the day", "tr": "Sabah", "es": "Mañana", "pt": "Manhã", "fr": "Matin", "de": "Morgen", "it": "Mattina"}, "answer": "MORNING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "White food made from milk", "tr": "Sütten yapılır, ayranı olur", "es": "Lácteo blanco y cremoso", "pt": "Laticínio branco", "fr": "Laitage blanc en pot", "de": "Weiße Speise aus Milch", "it": "Latticino bianco"}, "answer": "YOGURT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "It shines in the day", "tr": "Güneş", "es": "Sol", "pt": "Sol", "fr": "Soleil", "de": "Sonne", "it": "Sole"}, "picture": "☀️", "answer": "SUN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Yellow car you pay for", "tr": "Ücretli sarı araba", "es": "Coche con conductor", "pt": "Carro com motorista", "fr": "Voiture avec chauffeur", "de": "Auto mit Fahrer", "it": "Auto con autista"}, "picture": "🚕", "answer": "TAXI", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "Think something is true", "tr": "İnanmak", "es": "Creer", "pt": "Acreditar", "fr": "Croire", "de": "Glauben", "it": "Credere"}, "answer": "BELIEVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Month after March", "tr": "Nisan", "es": "Mes después de marzo", "pt": "Mês depois de março", "fr": "Mois après mars", "de": "Monat nach März", "it": "Mese dopo marzo"}, "answer": "APRIL", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "Picture in your mind", "tr": "Hayal etmek", "es": "Imaginar", "pt": "Imaginar", "fr": "Imaginer", "de": "Sich vorstellen", "it": "Immaginare"}, "answer": "IMAGINE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w08", "clues": {"en": "Between shoulder and hand", "tr": "Kol", "es": "Brazo", "pt": "Braço", "fr": "Bras", "de": "Von Schulter bis Hand", "it": "Braccio"}, "answer": "ARM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w09", "clues": {"en": "Things you throw away", "tr": "Çöp", "es": "Basura", "pt": "Lixo", "fr": "Ordures", "de": "Müll", "it": "Spazzatura"}, "picture": "🗑️", "answer": "GARBAGE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w10", "clues": {"en": "Go up a tree or a wall", "tr": "Tırmanmak", "es": "Escalar", "pt": "Escalar", "fr": "Grimper", "de": "Klettern", "it": "Arrampicarsi"}, "answer": "CLIMB", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 8, "column": 2}}
   ]
 }

@@ -1,20 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 77,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Working hard and carefully", "tr": "Çalışkan", "es": "Diligente", "pt": "Diligente", "fr": "Diligent", "de": "Fleißig", "it": "Diligente"}, "answer": "DILIGENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Extremely big", "tr": "Dev gibi", "es": "Gigantesco", "pt": "Gigantesco", "fr": "Gigantesque", "de": "Gigantisch", "it": "Gigantesco"}, "answer": "GIGANTIC", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Hit a door to be let in", "tr": "Kapı çalmak", "es": "Llamar", "pt": "Bater", "fr": "Frapper", "de": "Klopfen", "it": "Bussare"}, "answer": "KNOCK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Two wheels, you pedal it", "tr": "Bisiklet", "es": "Bici", "pt": "Bicicleta", "fr": "Vélo", "de": "Fahrrad", "it": "Bici"}, "picture": "🚲", "answer": "BIKE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "Hanging stick of ice", "tr": "Buz sarkıtı", "es": "Carámbano", "pt": "Pingente de gelo", "fr": "Chandelle de glace", "de": "Eiszapfen", "it": "Ghiacciolo"}, "answer": "ICICLE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "Feeling of joy", "tr": "Zevk", "es": "Placer", "pt": "Prazer", "fr": "Plaisir", "de": "Vergnügen", "it": "Piacere"}, "answer": "PLEASURE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w07", "clues": {"en": "Everything that exists", "tr": "Kainat", "es": "Universo", "pt": "Universo", "fr": "Univers", "de": "Universum", "it": "Universo"}, "answer": "UNIVERSE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "You sweep the floor with it", "tr": "Süpürge", "es": "Escoba", "pt": "Vassoura", "fr": "Balai", "de": "Besen", "it": "Scopa"}, "picture": "🧹", "answer": "BROOM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w09", "clues": {"en": "Soft green plant on rocks", "tr": "Yosun", "es": "Musgo", "pt": "Musgo", "fr": "Mousse", "de": "Moos", "it": "Muschio"}, "answer": "MOSS", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 4}, "startPosition": {"row": 8, "column": 4}},
-    {"id": "w10", "clues": {"en": "Slide and fall on ice", "tr": "Kaymak", "es": "Resbalar", "pt": "Escorregar", "fr": "Glisser", "de": "Ausrutschen", "it": "Scivolare"}, "answer": "SLIP", "direction": "DOWN", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 8, "column": 2}},
-    {"id": "w11", "clues": {"en": "Say yes to a plan", "tr": "Onaylamak", "es": "Aprobar", "pt": "Aprovar", "fr": "Approuver", "de": "Billigen", "it": "Approvare"}, "answer": "APPROVE", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+    {"id": "w01", "clues": {"en": "Very short time", "tr": "An", "es": "Instante", "pt": "Instante", "fr": "Instant", "de": "Augenblick", "it": "Attimo"}, "answer": "MOMENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Vegetable you make chips from", "tr": "Patates", "es": "Patata", "pt": "Batata", "fr": "Pomme de terre", "de": "Kartoffel", "it": "Patata"}, "picture": "🥔", "answer": "POTATO", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Animals and fields", "tr": "Çiftlik", "es": "Granja", "pt": "Fazenda", "fr": "Ferme", "de": "Bauernhof", "it": "Fattoria"}, "answer": "FARM", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Person who helps sick people", "tr": "Doktor", "es": "Médico", "pt": "Médico", "fr": "Médecin", "de": "Arzt", "it": "Medico"}, "answer": "DOCTOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Parents and their children", "tr": "Aile", "es": "Familia", "pt": "Família", "fr": "Famille", "de": "Familie", "it": "Famiglia"}, "answer": "FAMILY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Group that plays together", "tr": "Takım", "es": "Equipo", "pt": "Equipe", "fr": "Équipe", "de": "Mannschaft", "it": "Squadra"}, "answer": "TEAM", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Fun with friends and cake", "tr": "Parti, eğlence", "es": "Fiesta", "pt": "Festa", "fr": "Fête", "de": "Feier mit Freunden", "it": "Festa"}, "picture": "🎉", "answer": "PARTY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Tall plant", "tr": "Ağaç", "es": "Árbol", "pt": "Árvore", "fr": "Arbre", "de": "Baum", "it": "Albero"}, "answer": "TREE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w09", "clues": {"en": "With little money", "tr": "Fakir", "es": "Pobre", "pt": "Pobre", "fr": "Pauvre", "de": "Arm", "it": "Povero"}, "answer": "POOR", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w10", "clues": {"en": "Small grey animal with a long tail", "tr": "Fare", "es": "Ratón", "pt": "Rato", "fr": "Souris", "de": "Maus", "it": "Topo"}, "picture": "🐭", "answer": "MOUSE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

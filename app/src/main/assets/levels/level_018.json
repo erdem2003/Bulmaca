@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 18,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Blow it to make a high sound", "tr": "Düdük", "es": "Silbato", "pt": "Apito", "fr": "Sifflet", "de": "Pfeife", "it": "Fischietto"}, "answer": "WHISTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "It has eight legs", "tr": "Örümcek", "es": "Araña", "pt": "Aranha", "fr": "Araignée", "de": "Spinne", "it": "Ragno"}, "picture": "🕷️", "answer": "SPIDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w03", "clues": {"en": "Part of a plant under the ground", "tr": "Kök", "es": "Raíz", "pt": "Raiz", "fr": "Racine", "de": "Wurzel", "it": "Radice"}, "answer": "ROOT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Safe place from rain or danger", "tr": "Sığınak", "es": "Refugio", "pt": "Abrigo", "fr": "Abri", "de": "Unterschlupf", "it": "Rifugio"}, "answer": "SHELTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Make better", "tr": "Geliştirmek", "es": "Mejorar", "pt": "Melhorar", "fr": "Améliorer", "de": "Verbessern", "it": "Migliorare"}, "answer": "IMPROVE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 2, "column": 1}},
-    {"id": "w06", "clues": {"en": "Shine softly", "tr": "Işıldamak", "es": "Resplandecer", "pt": "Reluzir", "fr": "Luire", "de": "Glühen", "it": "Brillare"}, "answer": "GLOW", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w07", "clues": {"en": "Forest animal with antlers", "tr": "Geyik", "es": "Ciervo", "pt": "Cervo", "fr": "Cerf", "de": "Hirsch", "it": "Cervo"}, "picture": "🦌", "answer": "DEER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Large bird that hunts", "tr": "Kartal", "es": "Águila", "pt": "Águia", "fr": "Aigle", "de": "Adler", "it": "Aquila"}, "picture": "🦅", "answer": "EAGLE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w09", "clues": {"en": "Take and give back later", "tr": "Ödünç almak", "es": "Pedir prestado", "pt": "Pegar emprestado", "fr": "Emprunter", "de": "Ausleihen", "it": "Prendere in prestito"}, "answer": "BORROW", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+    {"id": "w01", "clues": {"en": "Sport is good for it", "tr": "Sağlık", "es": "Salud", "pt": "Saúde", "fr": "Santé", "de": "Gesundheit", "it": "Salute"}, "answer": "HEALTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Colorful part of a plant", "tr": "Çiçek", "es": "Flor", "pt": "Flor", "fr": "Fleur", "de": "Blume", "it": "Fiore"}, "picture": "🌸", "answer": "FLOWER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Number, 20", "tr": "Yirmi", "es": "Veinte", "pt": "Vinte", "fr": "Vingt", "de": "Zwanzig", "it": "Venti"}, "answer": "TWENTY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Color of a lemon", "tr": "Sarı", "es": "Amarillo", "pt": "Amarelo", "fr": "Jaune", "de": "Gelb", "it": "Giallo"}, "picture": "🟡", "answer": "YELLOW", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Not fast", "tr": "Yavaş", "es": "Lento", "pt": "Lento", "fr": "Lent", "de": "Langsam", "it": "Lento"}, "answer": "SLOW", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "20 + 10", "tr": "20 + 10", "es": "20 + 10", "pt": "20 + 10", "fr": "20 + 10", "de": "20 + 10", "it": "20 + 10"}, "answer": "THIRTY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w07", "clues": {"en": "Want to do it and start", "tr": "Denemek", "es": "Intentar", "pt": "Tentar", "fr": "Essayer", "de": "Versuchen", "it": "Provare"}, "answer": "TRY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w08", "clues": {"en": "Very cross", "tr": "Kızgın", "es": "Enfadado", "pt": "Bravo", "fr": "Fâché", "de": "Wütend", "it": "Arrabbiato"}, "picture": "😠", "answer": "ANGRY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
   ]
 }

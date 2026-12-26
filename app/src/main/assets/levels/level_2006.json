@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 2006,
+  "difficulty": 2,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Push off the ground with your legs", "tr": "Zıplamak", "es": "Saltar", "pt": "Pular", "fr": "Sauter", "de": "Springen", "it": "Saltare"}, "answer": "JUMP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "People watching a show", "tr": "Seyirci", "es": "Público", "pt": "Plateia", "fr": "Public", "de": "Publikum", "it": "Pubblico"}, "answer": "AUDIENCE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "It beats in your chest", "tr": "Kalp", "es": "Corazón", "pt": "Coração", "fr": "Cœur", "de": "Herz", "it": "Cuore"}, "picture": "❤️", "answer": "HEART", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "Land with sea all around", "tr": "Ada", "es": "Isla", "pt": "Ilha", "fr": "Île", "de": "Land im Meer", "it": "Isola"}, "picture": "🏝️", "answer": "ISLAND", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w05", "clues": {"en": "Name of a book", "tr": "Başlık", "es": "Título", "pt": "Título", "fr": "Titre", "de": "Titel", "it": "Titolo"}, "answer": "TITLE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Machine that puts words on paper", "tr": "Yazıcı", "es": "Impresora", "pt": "Impressora", "fr": "Imprimante", "de": "Drucker", "it": "Stampante"}, "answer": "PRINTER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Tree that grows on hot beaches", "tr": "Palmiye", "es": "Palmera", "pt": "Palmeira", "fr": "Palmier", "de": "Palme", "it": "Palma"}, "picture": "🌴", "answer": "PALM", "direction": "DOWN", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Says please and thank you", "tr": "Kibar", "es": "Educado", "pt": "Educado", "fr": "Poli", "de": "Höflich", "it": "Educato"}, "answer": "POLITE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "Lamp you can carry", "tr": "Fener", "es": "Farol", "pt": "Lampião", "fr": "Lanterne", "de": "Laterne", "it": "Lanterna"}, "answer": "LANTERN", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}

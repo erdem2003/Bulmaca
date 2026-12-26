@@ -9,20 +9,23 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
-import androidx.compose.foundation.layout.displayCutoutPadding
-import androidx.compose.foundation.layout.fillMaxHeight
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.displayCutoutPadding
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -38,6 +41,7 @@ import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.BiasAlignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -45,22 +49,17 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalView
-import androidx.core.view.WindowCompat
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
-import androidx.compose.foundation.Canvas
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.StrokeJoin
-import androidx.compose.ui.graphics.drawscope.Stroke
-import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
+import androidx.core.view.WindowCompat
 import com.crosspaw.app.R
 import com.crosspaw.app.WordAlaApp
 import com.crosspaw.app.domain.engine.AnswerChecker
@@ -75,15 +74,24 @@ import com.crosspaw.app.domain.model.PuzzleCell
 import com.crosspaw.app.domain.model.PuzzleGrid
 import com.crosspaw.app.domain.model.SavedBoard
 import com.crosspaw.app.domain.model.Selection
+import com.crosspaw.app.presentation.city.City
+import com.crosspaw.app.presentation.city.CityText
+import com.crosspaw.app.presentation.city.DesignUnits
+import com.crosspaw.app.presentation.city.WhitePlate
 import com.crosspaw.app.presentation.common.GearIcon
 import com.crosspaw.app.presentation.common.Notice
 import com.crosspaw.app.presentation.common.Star
+import com.crosspaw.app.presentation.game.components.BoardMetrics
+import com.crosspaw.app.presentation.game.components.ChevronSide
+import com.crosspaw.app.presentation.game.components.CityBackdrop
 import com.crosspaw.app.presentation.game.components.ClueBar
 import com.crosspaw.app.presentation.game.components.GameActions
 import com.crosspaw.app.presentation.game.components.GameColors
 import com.crosspaw.app.presentation.game.components.GameKeyboard
+import com.crosspaw.app.presentation.game.components.KeyboardStyle
 import com.crosspaw.app.presentation.game.components.PuzzleBoard
-import com.crosspaw.app.presentation.map.MapWorld
+import com.crosspaw.app.presentation.game.components.frostedGlass
+import com.crosspaw.app.presentation.game.components.rememberCityBlur
 import kotlinx.coroutines.delay
 
 /** Pause between the last correct letter and the win window, so the full board can be seen. */
@@ -92,6 +100,12 @@ private const val WIN_DELAY_MS = 600L
 /** In landscape the controls take this share of the width, at most [LANDSCAPE_PANEL_MAX]. */
 private const val LANDSCAPE_PANEL_SHARE = 0.48f
 private val LANDSCAPE_PANEL_MAX = 420.dp
+
+/** Height of the sharp city picture in portrait, in design units. */
+private const val PICTURE_HEIGHT = 740
+
+/** A small board sits lower in its space, so more of the city shows above it. */
+private val BoardAlignment = BiasAlignment(0f, 0.6f)
 
 /** Wait after the last change before the board is written to storage. */
 private const val SAVE_DELAY_MS = 400L
@@ -106,9 +120,11 @@ private sealed interface Loading {
 }
 
 /**
- * The puzzle screen (approved option A, Figma 05 · Bulmaca Ekranı). The rules live in
- * [GameEngine]; this screen only shows the board and forwards taps.
+ * The puzzle screen (approved "Şehir üstte, saydam kutular" design): the city of the level on top,
+ * the board on frosted glass and a soft keyboard. The rules live in [GameEngine]; this screen only
+ * shows the board and forwards taps.
  *
+ * @param keyboardStyle look of the keyboard; the player will choose it once settings exist.
  * @param hints the player's hint balance; [onHintUsed] is called for each hint spent.
  * @param savedBoard this level's unfinished board, if any; [onBoardChanged] gets every change
  *   (null once the level is solved).
@@ -124,31 +140,45 @@ fun GameScreen(
     onSolved: (stars: Int) -> Unit,
     onExit: () -> Unit,
     modifier: Modifier = Modifier,
+    keyboardStyle: KeyboardStyle = KeyboardStyle.LIGHT,
 ) {
     BackHandler(onBack = onExit)
-    DarkSystemBarIcons()
+    NavigationBarIcons(dark = keyboardStyle == KeyboardStyle.LIGHT)
     val context = LocalContext.current
     val language = LocalConfiguration.current.locales[0].language
     val repository = remember { (context.applicationContext as WordAlaApp).container.levels }
     val loading by produceState<Loading>(Loading.InProgress, level, language) {
         value = repository.load(level, language).fold({ Loading.Ready(it) }, { Loading.Failed })
     }
-    Box(modifier.fillMaxSize().background(GameColors.Background)) {
-        Column(Modifier.fillMaxSize()) {
-            when (val l = loading) {
-                Loading.InProgress -> TopBar(level, null, onExit)
-                Loading.Failed -> {
-                    TopBar(level, null, onExit)
-                    Text(
-                        stringResource(R.string.game_load_failed),
-                        color = GameColors.Ink,
-                        fontSize = 18.sp,
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.fillMaxWidth().padding(32.dp),
-                    )
-                }
-                is Loading.Ready -> Board(level, l.grid, hints, savedBoard, onBoardChanged, onHintUsed, onSolved, onExit)
+    val picture = City.ofLevel(level).picture
+    BoxWithConstraints(modifier.fillMaxSize()) {
+        val landscape = maxWidth > maxHeight
+        val u = DesignUnits((if (landscape) min(maxWidth * LANDSCAPE_PANEL_SHARE, LANDSCAPE_PANEL_MAX) else maxWidth) / DesignUnits.WIDTH)
+        val pictureHeight = if (landscape) maxHeight else min(u(PICTURE_HEIGHT), maxHeight)
+        val screen = IntSize(constraints.maxWidth, constraints.maxHeight)
+        val blur = rememberCityBlur(picture, screen, pictureHeight / maxHeight)
+        CityBackdrop(picture, blur, pictureHeight)
+        when (val l = loading) {
+            Loading.InProgress -> TopBar(level, u, onExit)
+            Loading.Failed -> Column {
+                TopBar(level, u, onExit)
+                Text(
+                    stringResource(R.string.game_load_failed),
+                    color = GameColors.Ink,
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.Bold,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier
+                        .padding(32.dp)
+                        .fillMaxWidth()
+                        .background(GameColors.Plate, RoundedCornerShape(16.dp))
+                        .padding(24.dp),
+                )
             }
+            is Loading.Ready -> Board(
+                level, l.grid, hints, savedBoard, onBoardChanged, onHintUsed, onSolved, onExit, u, landscape, keyboardStyle,
+                glass = { frostedGlass(blur, screen, u(BoardMetrics.PANEL_CORNER), u(BoardMetrics.PANEL_EDGE)) },
+            )
         }
     }
 }
@@ -163,6 +193,10 @@ private fun Board(
     onHintUsed: () -> Unit,
     onSolved: (Int) -> Unit,
     onExit: () -> Unit,
+    u: DesignUnits,
+    landscape: Boolean,
+    keyboardStyle: KeyboardStyle,
+    glass: @Composable Modifier.() -> Modifier,
 ) {
     var state by rememberSaveable(grid, stateSaver = boardSaver(grid)) { mutableStateOf(resume(grid, savedBoard)) }
     // Saves the board a moment after the player stops typing.
@@ -200,22 +234,25 @@ private fun Board(
         play(GameAction.SelectClue(word.cluePosition, clue.wordIds.indexOf(word.id)))
     }
 
-    val stars = StarCalculator.starsFor(state.hintsUsed)
     val onSettings = { notice = resources.getString(R.string.map_coming_soon) }
     val board: @Composable (Modifier) -> Unit = { mod ->
         PuzzleBoard(
             state = state,
+            u = u,
             onCell = { play(GameAction.SelectCell(it)) },
             onClue = { position, index -> play(GameAction.SelectClue(position, index)) },
+            glass = glass,
             modifier = mod,
+            alignment = BoardAlignment,
         )
     }
     val clueBar: @Composable (Modifier) -> Unit = { mod ->
-        ClueBar(word = state.selectedWord, onPrevious = { selectWordAt(-1) }, onNext = { selectWordAt(1) }, modifier = mod)
+        ClueBar(word = state.selectedWord, u = u, onPrevious = { selectWordAt(-1) }, onNext = { selectWordAt(1) }, modifier = mod)
     }
     val actions: @Composable (Modifier) -> Unit = { mod ->
         GameActions(
             hints = hints,
+            u = u,
             onCheck = {
                 play(GameAction.Check)
                 val wrong = state.markedWrong.size
@@ -239,34 +276,28 @@ private fun Board(
         )
     }
     val keyboard: @Composable () -> Unit = {
-        GameKeyboard(onLetter = { play(GameAction.InputLetter(it)) }, onDelete = { play(GameAction.Delete) })
+        GameKeyboard(u, keyboardStyle, onLetter = { play(GameAction.InputLetter(it)) }, onDelete = { play(GameAction.Delete) })
     }
 
-    BoxWithConstraints(Modifier.fillMaxSize()) {
-        val panel = min(maxWidth * LANDSCAPE_PANEL_SHARE, LANDSCAPE_PANEL_MAX)
-        if (maxWidth > maxHeight) {
+    Box(Modifier.fillMaxSize()) {
+        if (landscape) {
             // Landscape: the board fills the left side, everything you tap is on the right.
             Row(Modifier.fillMaxSize().displayCutoutPadding()) {
                 board(Modifier.weight(1f).fillMaxHeight().statusBarsPadding().navigationBarsPadding().padding(8.dp))
-                Column(
-                    Modifier
-                        .width(panel)
-                        .fillMaxHeight(),
-                    verticalArrangement = Arrangement.Bottom,
-                ) {
-                    TopBar(level, stars, onExit, onSettings)
+                Column(Modifier.width(u(DesignUnits.WIDTH)).fillMaxHeight(), verticalArrangement = Arrangement.Bottom) {
+                    TopBar(level, u, onExit, onSettings)
                     Spacer(Modifier.weight(1f))
-                    clueBar(Modifier.padding(horizontal = 8.dp))
-                    actions(Modifier.padding(start = 12.dp, end = 12.dp, top = 6.dp, bottom = 6.dp))
+                    clueBar(Modifier.padding(horizontal = u(24)))
+                    actions(Modifier.padding(start = u(24), end = u(38), top = u(26), bottom = u(20)))
                     keyboard()
                 }
             }
         } else {
             Column(Modifier.fillMaxSize()) {
-                TopBar(level, stars, onExit, onSettings)
-                board(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 8.dp, vertical = 6.dp))
-                clueBar(Modifier.padding(horizontal = 12.dp))
-                actions(Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 8.dp))
+                TopBar(level, u, onExit, onSettings)
+                board(Modifier.weight(1f).fillMaxWidth().padding(start = u(8), end = u(8), top = u(24), bottom = u(24)))
+                clueBar(Modifier.padding(horizontal = u(44)))
+                actions(Modifier.padding(start = u(44), end = u(44), top = u(30), bottom = u(24)))
                 keyboard()
             }
         }
@@ -280,56 +311,31 @@ private fun Board(
 }
 
 @Composable
-private fun TopBar(level: Int, stars: Int?, onBack: () -> Unit, onSettings: (() -> Unit)? = null) {
+private fun TopBar(level: Int, u: DesignUnits, onBack: () -> Unit, onSettings: (() -> Unit)? = null) {
+    val statusBar = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
     Row(
         verticalAlignment = Alignment.CenterVertically,
-        modifier = Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 4.dp, vertical = 2.dp),
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = u(44), end = u(44), top = maxOf(statusBar + u(12), u(80)))
+            .height(u(122)),
     ) {
-        IconButton(stringResource(R.string.game_back), onBack) {
-            Canvas(Modifier.size(24.dp)) {
-                val path = Path().apply {
-                    moveTo(size.width * 0.62f, size.height * 0.18f)
-                    lineTo(size.width * 0.3f, size.height * 0.5f)
-                    lineTo(size.width * 0.62f, size.height * 0.82f)
-                }
-                drawPath(path, GameColors.Accent, style = Stroke(2.8.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-            }
-        }
-        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f)) {
-            Text(stringResource(R.string.map_level_title, level), color = GameColors.Ink, fontSize = 21.sp, fontWeight = FontWeight.ExtraBold)
-            Text(
-                stringResource(MapWorld.entries[MapProgress.worldOf(level)].title),
-                color = GameColors.Muted,
-                fontSize = 13.sp,
+        WhitePlate(stringResource(R.string.game_back), u, Modifier.size(u(122)), onBack) { ChevronSide(u(62), pointsLeft = true) }
+        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f).padding(horizontal = u(16))) {
+            CityText(stringResource(City.ofLevel(level).title), u(62), Color.White, align = TextAlign.Center)
+            CityText(
+                "${stringResource(R.string.map_level_title, MapProgress.numberInWorld(level))} / ${MapProgress.LEVELS_PER_WORLD}",
+                u(38), Color.White, align = TextAlign.Center,
             )
-            if (stars != null) {
-                Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
-                    repeat(MapProgress.MAX_STARS) { Star(earned = it < stars, size = 15.dp) }
-                }
-            }
         }
         if (onSettings != null) {
-            IconButton(stringResource(R.string.top_bar_settings), onSettings) {
-                Box(Modifier.size(26.dp).clip(CircleShape).background(GameColors.Accent), contentAlignment = Alignment.Center) {
-                    GearIcon()
-                }
+            WhitePlate(stringResource(R.string.top_bar_settings), u, Modifier.size(u(122)), onSettings) {
+                Box(Modifier.size(u(74)).background(GameColors.Accent, CircleShape), contentAlignment = Alignment.Center) { GearIcon() }
             }
         } else {
-            Spacer(Modifier.size(48.dp))
+            Spacer(Modifier.size(u(122)))
         }
     }
-}
-
-@Composable
-private fun IconButton(description: String, onClick: () -> Unit, icon: @Composable () -> Unit) {
-    Box(
-        contentAlignment = Alignment.Center,
-        modifier = Modifier
-            .size(48.dp)
-            .clip(CircleShape)
-            .clickable(role = Role.Button, onClick = onClick)
-            .semantics { contentDescription = description },
-    ) { icon() }
 }
 
 @Composable
@@ -389,34 +395,26 @@ private fun WinWindow(stars: Int, hintsUsed: Int, onContinue: () -> Unit) {
     }
 }
 
-/** The screen is white, so the status and navigation bar icons turn dark while it is shown. */
+/** The light keyboard reaches under the navigation bar, so its icons turn dark while it is shown. */
 @Composable
-private fun DarkSystemBarIcons() {
+private fun NavigationBarIcons(dark: Boolean) {
     val view = LocalView.current
-    DisposableEffect(view) {
+    DisposableEffect(view, dark) {
         val window = (view.context as? Activity)?.window
         val controller = window?.let { WindowCompat.getInsetsController(it, view) }
-        val status = controller?.isAppearanceLightStatusBars
-        val navigation = controller?.isAppearanceLightNavigationBars
-        controller?.isAppearanceLightStatusBars = true
-        controller?.isAppearanceLightNavigationBars = true
-        onDispose {
-            if (status != null) controller.isAppearanceLightStatusBars = status
-            if (navigation != null) controller.isAppearanceLightNavigationBars = navigation
-        }
+        val before = controller?.isAppearanceLightNavigationBars
+        controller?.isAppearanceLightNavigationBars = dark
+        onDispose { if (before != null) controller.isAppearanceLightNavigationBars = before }
     }
 }
 
-/** Continues a saved board; letters on cells that are not letter cells of this grid are dropped. */
+/** Continues a saved board. A board that does not fit this grid was left on an older version of the level: start again. */
 private fun resume(grid: PuzzleGrid, saved: SavedBoard?): BoardState {
-    if (saved == null) return GameEngine.start(grid)
     val cells = grid.letterPositions
-    return GameEngine.start(
-        grid,
-        saved.entries.filterKeys { it in cells },
-        saved.revealed.filter { it in cells }.toSet(),
-        saved.hintsUsed,
-    )
+    if (saved == null || saved.entries.keys.any { it !in cells } || saved.revealed.any { it !in cells }) {
+        return GameEngine.start(grid)
+    }
+    return GameEngine.start(grid, saved.entries, saved.revealed, saved.hintsUsed)
 }
 
 /** Keeps the board across rotation and process death: letters, hints and the selection. */

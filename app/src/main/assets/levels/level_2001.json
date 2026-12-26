@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 2001,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Make better", "tr": "Geliştirmek", "es": "Mejorar", "pt": "Melhorar", "fr": "Améliorer", "de": "Verbessern", "it": "Migliorare"}, "answer": "IMPROVE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Find the size of something", "tr": "Ölçmek", "es": "Medir", "pt": "Medir", "fr": "Mesurer", "de": "Messen", "it": "Misurare"}, "answer": "MEASURE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Strong warm feeling for someone", "tr": "Sevgi", "es": "Amor", "pt": "Amor", "fr": "Amour", "de": "Liebe", "it": "Amore"}, "answer": "LOVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "It opens a lock", "tr": "Anahtar", "es": "Llave", "pt": "Chave", "fr": "Clé", "de": "Schlüssel", "it": "Chiave"}, "picture": "🔑", "answer": "KEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Person who grows food", "tr": "Çiftçi", "es": "Granjero", "pt": "Fazendeiro", "fr": "Fermier", "de": "Bauer", "it": "Contadino"}, "answer": "FARMER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "It makes paper stick", "tr": "Yapıştırıcı", "es": "Pegamento", "pt": "Cola", "fr": "Colle", "de": "Kleber", "it": "Colla"}, "answer": "GLUE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 4, "column": 6}},
+    {"id": "w07", "clues": {"en": "It helps you do things", "tr": "Faydalı", "es": "Útil", "pt": "Útil", "fr": "Utile", "de": "Nützlich", "it": "Utile"}, "answer": "USEFUL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Think something is true", "tr": "İnanmak", "es": "Creer", "pt": "Acreditar", "fr": "Croire", "de": "Glauben", "it": "Credere"}, "answer": "BELIEVE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
+  ]
+}

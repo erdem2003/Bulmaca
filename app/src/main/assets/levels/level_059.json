@@ -1,20 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 59,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Red fruit used in salads", "tr": "Domates", "es": "Tomate", "pt": "Tomate", "fr": "Tomate", "de": "Tomate", "it": "Pomodoro"}, "picture": "🍅", "answer": "TOMATO", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Chance of getting hurt", "tr": "Tehlike", "es": "Peligro", "pt": "Perigo", "fr": "Danger", "de": "Gefahr", "it": "Pericolo"}, "picture": "⚠️", "answer": "DANGER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w03", "clues": {"en": "Water that shoots up in a park", "tr": "Çeşme", "es": "Fuente", "pt": "Fonte", "fr": "Fontaine", "de": "Brunnen", "it": "Fontana"}, "answer": "FOUNTAIN", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w04", "clues": {"en": "Person who paints pictures", "tr": "Ressam", "es": "Pintor", "pt": "Pintor", "fr": "Peintre", "de": "Maler", "it": "Pittore"}, "answer": "PAINTER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 4}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "Ability to wait calmly", "tr": "Sabır", "es": "Paciencia", "pt": "Paciência", "fr": "Patience", "de": "Geduld", "it": "Pazienza"}, "answer": "PATIENCE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w06", "clues": {"en": "Give someone ideas", "tr": "İlham vermek", "es": "Inspirar", "pt": "Inspirar", "fr": "Inspirer", "de": "Inspirieren", "it": "Ispirare"}, "answer": "INSPIRE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w07", "clues": {"en": "Red sea animal with big claws", "tr": "Istakoz", "es": "Langosta", "pt": "Lagosta", "fr": "Homard", "de": "Hummer", "it": "Aragosta"}, "picture": "🦞", "answer": "LOBSTER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Bite food many times", "tr": "Çiğnemek", "es": "Masticar", "pt": "Mastigar", "fr": "Mâcher", "de": "Kauen", "it": "Masticare"}, "answer": "CHEW", "direction": "DOWN", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}},
-    {"id": "w09", "clues": {"en": "Love very much", "tr": "Bayılmak", "es": "Adorar", "pt": "Adorar", "fr": "Adorer", "de": "Vergöttern", "it": "Adorare"}, "answer": "ADORE", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 7, "column": 7}},
-    {"id": "w10", "clues": {"en": "Round metal money", "tr": "Madeni para", "es": "Moneda", "pt": "Moeda", "fr": "Pièce", "de": "Münze", "it": "Moneta"}, "answer": "COIN", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
-    {"id": "w11", "clues": {"en": "Not forget", "tr": "Hatırlamak", "es": "Recordar", "pt": "Lembrar", "fr": "Se souvenir", "de": "Erinnern", "it": "Ricordare"}, "answer": "REMEMBER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+    {"id": "w01", "clues": {"en": "Married man", "tr": "Koca, eş", "es": "Marido", "pt": "Marido", "fr": "Mari", "de": "Ehemann", "it": "Marito"}, "answer": "HUSBAND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Not wet", "tr": "Kuru", "es": "Seco", "pt": "Seco", "fr": "Sec", "de": "Trocken", "it": "Asciutto"}, "answer": "DRY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Sixty minutes", "tr": "Saat, 60 dakika", "es": "Hora", "pt": "Hora", "fr": "Heure", "de": "Stunde", "it": "Ora"}, "answer": "HOUR", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Not no", "tr": "Evet", "es": "Sí", "pt": "Sim", "fr": "Oui", "de": "Ja", "it": "Sì"}, "answer": "YES", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 2, "column": 4}},
+    {"id": "w05", "clues": {"en": "Meat in round bread", "tr": "Ekmek arası köfte", "es": "Carne en pan redondo", "pt": "Carne no pão redondo", "fr": "Viande dans un pain rond", "de": "Fleisch im runden Brötchen", "it": "Carne in un panino tondo"}, "picture": "🍔", "answer": "BURGER", "direction": "DOWN", "cluePosition": {"row": 2, "column": 7}, "startPosition": {"row": 3, "column": 7}},
+    {"id": "w06", "clues": {"en": "Would like", "tr": "İstemek", "es": "Querer", "pt": "Querer", "fr": "Vouloir", "de": "Wollen", "it": "Volere"}, "answer": "WANT", "direction": "DOWN", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "It cuts food", "tr": "Bıçak", "es": "Cuchillo", "pt": "Faca", "fr": "Couteau", "de": "Messer", "it": "Coltello"}, "answer": "KNIFE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w08", "clues": {"en": "Color of the night", "tr": "Siyah", "es": "Negro", "pt": "Preto", "fr": "Noir", "de": "Schwarz", "it": "Nero"}, "answer": "BLACK", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w09", "clues": {"en": "Not one thing", "tr": "Hiçbir şey", "es": "Nada", "pt": "Nada", "fr": "Rien", "de": "Nichts", "it": "Niente"}, "answer": "NOTHING", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w10", "clues": {"en": "Not far", "tr": "Yakın", "es": "Cerca", "pt": "Perto", "fr": "Près", "de": "Nah", "it": "Vicino"}, "answer": "NEAR", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 4}, "startPosition": {"row": 8, "column": 4}}
   ]
 }

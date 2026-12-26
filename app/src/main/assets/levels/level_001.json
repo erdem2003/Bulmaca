@@ -5,11 +5,10 @@
   "rows": 5,
   "columns": 6,
   "words": [
-    {"id": "w01", "clues": {"en": "Not a boy", "tr": "Kız", "es": "Niña", "pt": "Menina", "fr": "Fille", "de": "Mädchen", "it": "Bambina"}, "answer": "GIRL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "You wear it on your foot", "tr": "Ayakkabı", "es": "Zapato", "pt": "Sapato", "fr": "Chaussure", "de": "Schuh", "it": "Scarpa"}, "picture": "👟", "answer": "SHOE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w03", "clues": {"en": "You smell with it", "tr": "Burun", "es": "Nariz", "pt": "Nariz", "fr": "Nez", "de": "Nase", "it": "Naso"}, "picture": "👃", "answer": "NOSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w04", "clues": {"en": "It lives in water", "tr": "Balık", "es": "Pez", "pt": "Peixe", "fr": "Poisson", "de": "Fisch", "it": "Pesce"}, "picture": "🐟", "answer": "FISH", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w05", "clues": {"en": "It shines in the day", "tr": "Güneş", "es": "Sol", "pt": "Sol", "fr": "Soleil", "de": "Sonne", "it": "Sole"}, "answer": "SUN", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w06", "clues": {"en": "Color of the sky", "tr": "Mavi", "es": "Azul", "pt": "Azul", "fr": "Bleu", "de": "Blau", "it": "Blu"}, "answer": "BLUE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}}
+    {"id": "w01", "clues": {"en": "Red or green fruit", "tr": "Elma", "es": "Manzana", "pt": "Maçã", "fr": "Pomme", "de": "Apfel", "it": "Mela"}, "picture": "🍎", "answer": "APPLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "The Earth and everything on it", "tr": "Dünya", "es": "Mundo", "pt": "Mundo", "fr": "Monde", "de": "Welt", "it": "Mondo"}, "answer": "WORLD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "You can't see far outside", "tr": "Sisli", "es": "Con niebla", "pt": "Com neblina", "fr": "Brumeux", "de": "Neblig", "it": "Nebbioso"}, "answer": "FOGGY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Picture from a camera", "tr": "Çekilen resim", "es": "La haces con la cámara", "pt": "Imagem da câmera", "fr": "Image prise avec un appareil", "de": "Bild aus der Kamera", "it": "Scatto della macchina"}, "answer": "PHOTO", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "You walk with it", "tr": "Bacak", "es": "Pierna", "pt": "Perna", "fr": "Jambe", "de": "Bein", "it": "Gamba"}, "picture": "🦵", "answer": "LEG", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}}
   ]
 }

@@ -1,18 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 31,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "You paint with it", "tr": "Fırça", "es": "Pincel", "pt": "Pincel", "fr": "Pinceau", "de": "Pinsel", "it": "Pennello"}, "picture": "🖌️", "answer": "BRUSH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Long time with no rain", "tr": "Kuraklık", "es": "Sequía", "pt": "Seca", "fr": "Sécheresse", "de": "Dürre", "it": "Siccità"}, "answer": "DROUGHT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Wife of a king", "tr": "Kraliçe", "es": "Reina", "pt": "Rainha", "fr": "Reine", "de": "Königin", "it": "Regina"}, "answer": "QUEEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "You wear it on your head", "tr": "Şapka", "es": "Sombrero", "pt": "Chapéu", "fr": "Chapeau", "de": "Hut", "it": "Cappello"}, "picture": "🎩", "answer": "HAT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "Red block for building walls", "tr": "Tuğla", "es": "Ladrillo", "pt": "Tijolo", "fr": "Brique", "de": "Ziegel", "it": "Mattone"}, "picture": "🧱", "answer": "BRICK", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
-    {"id": "w06", "clues": {"en": "Warm wool top", "tr": "Kazak", "es": "Suéter", "pt": "Suéter", "fr": "Pull", "de": "Pullover", "it": "Maglione"}, "answer": "SWEATER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w07", "clues": {"en": "Rope bed between two trees", "tr": "Hamak", "es": "Hamaca", "pt": "Rede", "fr": "Hamac", "de": "Hängematte", "it": "Amaca"}, "answer": "HAMMOCK", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w08", "clues": {"en": "You eat with it, next to the knife", "tr": "Çatal", "es": "Tenedor", "pt": "Garfo", "fr": "Fourchette", "de": "Gabel", "it": "Forchetta"}, "answer": "FORK", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w09", "clues": {"en": "Tiny piece of fire", "tr": "Kıvılcım", "es": "Chispa", "pt": "Faísca", "fr": "Étincelle", "de": "Funke", "it": "Scintilla"}, "answer": "SPARK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}}
+    {"id": "w01", "clues": {"en": "Huge home of a king", "tr": "Saray", "es": "Palacio", "pt": "Palácio", "fr": "Palais", "de": "Palast", "it": "Palazzo"}, "answer": "PALACE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Boy with the same parents as you", "tr": "Erkek kardeş", "es": "Hermano", "pt": "Irmão", "fr": "Frère", "de": "Bruder", "it": "Fratello"}, "answer": "BROTHER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Color of the sky", "tr": "Mavi", "es": "Azul", "pt": "Azul", "fr": "Bleu", "de": "Blau", "it": "Blu"}, "answer": "BLUE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Red and blue together", "tr": "Mor", "es": "Morado", "pt": "Roxo", "fr": "Violet", "de": "Lila", "it": "Viola"}, "picture": "🟣", "answer": "PURPLE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Shirts, trousers, dresses", "tr": "Giysiler", "es": "Ropa", "pt": "Roupas", "fr": "Vêtements", "de": "Kleidung", "it": "Vestiti"}, "answer": "CLOTHES", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Blue space above you", "tr": "Gökyüzü", "es": "Cielo", "pt": "Céu", "fr": "Ciel", "de": "Himmel", "it": "Cielo"}, "answer": "SKY", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w07", "clues": {"en": "Not late", "tr": "Erken", "es": "Temprano", "pt": "Cedo", "fr": "Tôt", "de": "Früh", "it": "Presto"}, "answer": "EARLY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}}
   ]
 }

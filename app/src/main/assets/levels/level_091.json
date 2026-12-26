@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 91,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Costs little money", "tr": "Ucuz", "es": "Barato", "pt": "Barato", "fr": "Bon marché", "de": "Billig", "it": "Economico"}, "answer": "CHEAP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Shine with a moving light", "tr": "Pırıldamak", "es": "Rielar", "pt": "Tremeluzir", "fr": "Miroiter", "de": "Flimmern", "it": "Luccicare"}, "answer": "SHIMMER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Early part of the day", "tr": "Sabah", "es": "Mañana", "pt": "Manhã", "fr": "Matin", "de": "Morgen", "it": "Mattina"}, "answer": "MORNING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w04", "clues": {"en": "Very light rain", "tr": "Çisenti", "es": "Llovizna", "pt": "Garoa", "fr": "Bruine", "de": "Nieselregen", "it": "Pioggerella"}, "answer": "DRIZZLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Person who makes bread", "tr": "Fırıncı", "es": "Panadero", "pt": "Padeiro", "fr": "Boulanger", "de": "Bäcker", "it": "Fornaio"}, "answer": "BAKER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "Clothing that hangs from the waist", "tr": "Etek", "es": "Falda", "pt": "Saia", "fr": "Jupe", "de": "Rock", "it": "Gonna"}, "answer": "SKIRT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w07", "clues": {"en": "Turn round and round", "tr": "Girdap", "es": "Remolino", "pt": "Redemoinho", "fr": "Tourbillon", "de": "Wirbel", "it": "Vortice"}, "picture": "🌀", "answer": "SWIRL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w08", "clues": {"en": "Seat on ropes in a park", "tr": "Salıncak", "es": "Columpio", "pt": "Balanço", "fr": "Balançoire", "de": "Schaukel", "it": "Altalena"}, "answer": "SWING", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w09", "clues": {"en": "Use badly", "tr": "İsraf etmek", "es": "Malgastar", "pt": "Desperdiçar", "fr": "Gaspiller", "de": "Verschwenden", "it": "Sprecare"}, "answer": "WASTE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+    {"id": "w01", "clues": {"en": "It shows the time", "tr": "Duvar saati", "es": "Reloj de pared", "pt": "Relógio de parede", "fr": "Horloge", "de": "Wanduhr", "it": "Orologio"}, "picture": "🕰️", "answer": "CLOCK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Make food", "tr": "Yemek pişirmek", "es": "Cocinar", "pt": "Cozinhar", "fr": "Cuisiner", "de": "Kochen", "it": "Cucinare"}, "picture": "🧑‍🍳", "answer": "COOK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Number, 15", "tr": "On beş", "es": "Quince", "pt": "Quinze", "fr": "Quinze", "de": "Fünfzehn", "it": "Quindici"}, "answer": "FIFTEEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Small sweet biscuit", "tr": "Kurabiye", "es": "Galleta", "pt": "Biscoito", "fr": "Biscuit", "de": "Keks", "it": "Biscotto"}, "picture": "🍪", "answer": "COOKIE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Small bag sewn into trousers", "tr": "Cep", "es": "Bolsillo", "pt": "Bolso", "fr": "Poche", "de": "Tasche", "it": "Tasca"}, "answer": "POCKET", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "It makes cool air", "tr": "Vantilatör", "es": "Ventilador", "pt": "Ventilador", "fr": "Ventilateur", "de": "Ventilator", "it": "Ventilatore"}, "answer": "FAN", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Be happy or sad", "tr": "Hissetmek", "es": "Sentir", "pt": "Sentir", "fr": "Ressentir", "de": "Fühlen", "it": "Sentire"}, "answer": "FEEL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Not old", "tr": "Genç", "es": "Joven", "pt": "Jovem", "fr": "Jeune", "de": "Jung", "it": "Giovane"}, "answer": "YOUNG", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

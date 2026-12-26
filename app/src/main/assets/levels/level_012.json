@@ -1,17 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 12,
-  "difficulty": 2,
-  "rows": 8,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Light, soft thing on a bird", "tr": "Tüy", "es": "Pluma", "pt": "Pena", "fr": "Plume", "de": "Feder", "it": "Piuma"}, "answer": "FEATHER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Top of a room", "tr": "Tavan", "es": "Techo", "pt": "Teto", "fr": "Plafond", "de": "Zimmerdecke", "it": "Soffitto"}, "answer": "CEILING", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "King of the animals", "tr": "Aslan", "es": "León", "pt": "Leão", "fr": "Roi des animaux", "de": "Löwe", "it": "Leone"}, "picture": "🦁", "answer": "LION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Not weak", "tr": "Güçlü", "es": "Fuerte", "pt": "Forte", "fr": "Fort", "de": "Stark", "it": "Forte"}, "answer": "STRONG", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w05", "clues": {"en": "You wear it on your hand", "tr": "Eldiven", "es": "Guante", "pt": "Luva", "fr": "Gant", "de": "Handschuh", "it": "Guanto"}, "picture": "🧤", "answer": "GLOVE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w06", "clues": {"en": "Small river", "tr": "Dere", "es": "Arroyo", "pt": "Riacho", "fr": "Ruisseau", "de": "Bach", "it": "Ruscello"}, "answer": "STREAM", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
-    {"id": "w07", "clues": {"en": "Discover new places", "tr": "Keşfetmek", "es": "Descubrir lugares", "pt": "Descobrir lugares", "fr": "Découvrir des lieux", "de": "Erforschen", "it": "Scoprire luoghi"}, "answer": "EXPLORE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Small white grains", "tr": "Pirinç", "es": "Arroz", "pt": "Arroz", "fr": "Riz", "de": "Reis", "it": "Riso"}, "picture": "🍚", "answer": "RICE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
+    {"id": "w01", "clues": {"en": "It shines at night", "tr": "Yıldız", "es": "Estrella", "pt": "Estrela", "fr": "Étoile", "de": "Stern", "it": "Stella"}, "picture": "⭐", "answer": "STAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Evening meal", "tr": "Akşam yemeği", "es": "Cena", "pt": "Jantar", "fr": "Repas du soir", "de": "Abendessen", "it": "Cena"}, "answer": "DINNER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Number after eleven", "tr": "On iki", "es": "Doce", "pt": "Doze", "fr": "Douze", "de": "Zwölf", "it": "Dodici"}, "answer": "TWELVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "With many rules", "tr": "Sert, kuralcı", "es": "Severo", "pt": "Rigoroso", "fr": "Sévère", "de": "Streng", "it": "Severo"}, "answer": "STRICT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Two of something", "tr": "Çift", "es": "Dos cosas iguales", "pt": "Dupla", "fr": "Deux choses ensemble", "de": "Zwei Stück", "it": "Due cose insieme"}, "answer": "PAIR", "direction": "DOWN", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Son of a king", "tr": "Prens", "es": "Hijo del rey", "pt": "Filho do rei", "fr": "Fils du roi", "de": "Königssohn", "it": "Figlio del re"}, "answer": "PRINCE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "You hit it to make music", "tr": "Davul", "es": "Tambor", "pt": "Tambor", "fr": "Tambour", "de": "Trommel", "it": "Tamburo"}, "picture": "🥁", "answer": "DRUM", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
   ]
 }

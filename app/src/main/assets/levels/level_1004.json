@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 1004,
+  "difficulty": 1,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Place where children learn", "tr": "Okul", "es": "Escuela", "pt": "Escola", "fr": "École", "de": "Schule", "it": "Scuola"}, "picture": "🏫", "answer": "SCHOOL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Vegetable that makes you cry", "tr": "Soğan", "es": "Cebolla", "pt": "Cebola", "fr": "Oignon", "de": "Zwiebel", "it": "Cipolla"}, "answer": "ONION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "You walk on it in a room", "tr": "Zemin", "es": "Suelo", "pt": "Chão", "fr": "Sol", "de": "Boden", "it": "Pavimento"}, "answer": "FLOOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Wax light with a flame", "tr": "Mum", "es": "Vela", "pt": "Vela", "fr": "Bougie", "de": "Kerze", "it": "Candela"}, "picture": "🕯️", "answer": "CANDLE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Small red fruit with a stone", "tr": "Kiraz", "es": "Cereza", "pt": "Cereja", "fr": "Cerise", "de": "Kirsche", "it": "Ciliegia"}, "answer": "CHERRY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "She helps the doctor", "tr": "Hemşire", "es": "Enfermera", "pt": "Enfermeira", "fr": "Infirmière", "de": "Krankenschwester", "it": "Infermiera"}, "answer": "NURSE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "You write with ink in it", "tr": "Tükenmez kalem", "es": "Bolígrafo", "pt": "Caneta", "fr": "Stylo", "de": "Kuli", "it": "Penna"}, "picture": "🖊️", "answer": "PEN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w08", "clues": {"en": "You write on it", "tr": "Kâğıt", "es": "Papel", "pt": "Papel", "fr": "Feuille pour écrire", "de": "Schreibt man darauf", "it": "Carta"}, "answer": "PAPER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "Person you like and trust", "tr": "Arkadaş", "es": "Amigo", "pt": "Amigo", "fr": "Ami", "de": "Freund", "it": "Amico"}, "answer": "FRIEND", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

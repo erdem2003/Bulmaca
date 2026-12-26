@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 58,
-  "difficulty": 3,
-  "rows": 11,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Knowing without learning", "tr": "İçgüdü", "es": "Instinto", "pt": "Instinto", "fr": "Instinct", "de": "Instinkt", "it": "Istinto"}, "answer": "INSTINCT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Paper cover for a letter", "tr": "Zarf", "es": "Sobre", "pt": "Envelope", "fr": "Enveloppe", "de": "Umschlag", "it": "Busta"}, "answer": "ENVELOPE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Facts that prove something", "tr": "Kanıt", "es": "Prueba", "pt": "Prova", "fr": "Preuve", "de": "Beweis", "it": "Prova"}, "answer": "EVIDENCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "People live in it", "tr": "Ev (bina)", "es": "Casa", "pt": "Casa", "fr": "Maison", "de": "Haus", "it": "Casa"}, "picture": "🏠", "answer": "HOUSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w05", "clues": {"en": "Hard to lift", "tr": "Ağır", "es": "Pesado", "pt": "Pesado", "fr": "Lourd", "de": "Schwer", "it": "Pesante"}, "answer": "HEAVY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w06", "clues": {"en": "Steps between floors", "tr": "Basamaklar", "es": "Escaleras", "pt": "Escada", "fr": "Escalier", "de": "Treppe", "it": "Scale"}, "answer": "STAIRS", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w07", "clues": {"en": "Man-made river for boats", "tr": "Kanal", "es": "Canal", "pt": "Canal", "fr": "Canal", "de": "Kanal", "it": "Canale"}, "answer": "CANAL", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w08", "clues": {"en": "You think with it", "tr": "Beyin", "es": "Cerebro", "pt": "Cérebro", "fr": "Cerveau", "de": "Gehirn", "it": "Cervello"}, "picture": "🧠", "answer": "BRAIN", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 6, "column": 7}},
-    {"id": "w09", "clues": {"en": "Give food to", "tr": "Beslemek", "es": "Alimentar", "pt": "Alimentar", "fr": "Nourrir", "de": "Füttern", "it": "Nutrire"}, "answer": "FEED", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 8, "column": 2}},
-    {"id": "w10", "clues": {"en": "Orange animal with a bushy tail", "tr": "Tilki", "es": "Zorro", "pt": "Raposa", "fr": "Renard", "de": "Fuchs", "it": "Volpe"}, "picture": "🦊", "answer": "FOX", "direction": "DOWN", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 8, "column": 2}},
-    {"id": "w11", "clues": {"en": "Make something clear", "tr": "Açıklamak", "es": "Explicar", "pt": "Explicar", "fr": "Expliquer", "de": "Erklären", "it": "Spiegare"}, "answer": "EXPLAIN", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 10, "column": 1}}
+    {"id": "w01", "clues": {"en": "Good at thinking", "tr": "Akıllı", "es": "Inteligente", "pt": "Inteligente", "fr": "Intelligent", "de": "Klug", "it": "Intelligente"}, "answer": "SMART", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Stop sleeping", "tr": "Uyanmak", "es": "Despertar", "pt": "Acordar", "fr": "Se réveiller", "de": "Aufwachen", "it": "Svegliarsi"}, "answer": "WAKE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w03", "clues": {"en": "Red road sign says it", "tr": "Durmak", "es": "Parar", "pt": "Parar", "fr": "S'arrêter", "de": "Anhalten", "it": "Fermarsi"}, "picture": "🛑", "answer": "STOP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "You dry yourself with it", "tr": "Havlu", "es": "Toalla", "pt": "Toalha", "fr": "Serviette", "de": "Handtuch", "it": "Asciugamano"}, "answer": "TOWEL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Men, women and children", "tr": "İnsanlar", "es": "Gente", "pt": "Pessoas", "fr": "Les gens", "de": "Leute", "it": "Gente"}, "answer": "PEOPLE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Many times", "tr": "Sık sık", "es": "A menudo", "pt": "Frequentemente", "fr": "Souvent", "de": "Häufig", "it": "Spesso"}, "answer": "OFTEN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "You sleep there on holiday", "tr": "Tatilde kalınan yer", "es": "Duermes allí de viaje", "pt": "Lugar para turistas", "fr": "On y dort en voyage", "de": "Dort schläft man auf Reisen", "it": "Ci dormi in viaggio"}, "picture": "🏨", "answer": "HOTEL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Day after Sunday", "tr": "Pazartesi", "es": "Lunes", "pt": "Segunda-feira", "fr": "Lundi", "de": "Montag", "it": "Lunedì"}, "answer": "MONDAY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}}
   ]
 }

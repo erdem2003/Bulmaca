@@ -1,21 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 69,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Make something new", "tr": "Yaratmak", "es": "Crear", "pt": "Criar", "fr": "Créer", "de": "Erschaffen", "it": "Creare"}, "answer": "CREATE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Wants rules followed", "tr": "Disiplinli", "es": "Estricto", "pt": "Rigoroso", "fr": "Strict", "de": "Streng", "it": "Severo"}, "answer": "STRICT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w03", "clues": {"en": "Force that pulls things down", "tr": "Yerçekimi", "es": "Gravedad", "pt": "Gravidade", "fr": "Gravité", "de": "Schwerkraft", "it": "Gravità"}, "answer": "GRAVITY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w04", "clues": {"en": "Quiet and calm", "tr": "Huzur dolu", "es": "Plácido", "pt": "Tranquilo", "fr": "Tranquille", "de": "Friedvoll", "it": "Tranquillo"}, "answer": "TRANQUIL", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w05", "clues": {"en": "It comes from a fire", "tr": "Duman", "es": "Humo", "pt": "Fumaça", "fr": "Fumée", "de": "Rauch", "it": "Fumo"}, "picture": "💨", "answer": "SMOKE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w06", "clues": {"en": "A knight holds it to stay safe", "tr": "Kalkan", "es": "Escudo", "pt": "Escudo", "fr": "Bouclier", "de": "Schild", "it": "Scudo"}, "picture": "🛡️", "answer": "SHIELD", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w07", "clues": {"en": "Fight against", "tr": "Direnmek", "es": "Resistir", "pt": "Resistir", "fr": "Résister", "de": "Widerstehen", "it": "Resistere"}, "answer": "RESIST", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Very, very clever person", "tr": "Dahi", "es": "Genio", "pt": "Gênio", "fr": "Génie", "de": "Genie", "it": "Genio"}, "answer": "GENIUS", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
-    {"id": "w09", "clues": {"en": "Show that it is true", "tr": "Kanıtlamak", "es": "Demostrar", "pt": "Provar", "fr": "Prouver", "de": "Beweisen", "it": "Dimostrare"}, "answer": "PROVE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w10", "clues": {"en": "Say you will surely do it", "tr": "Söz vermek", "es": "Prometer", "pt": "Prometer", "fr": "Promettre", "de": "Versprechen", "it": "Promettere"}, "answer": "PROMISE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w11", "clues": {"en": "Wish for something good", "tr": "Umut etmek", "es": "Esperar", "pt": "Esperar", "fr": "Espérer", "de": "Hoffen", "it": "Sperare"}, "answer": "HOPE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
-    {"id": "w12", "clues": {"en": "Green fruit shaped like a bell", "tr": "Armut", "es": "Pera", "pt": "Pera", "fr": "Poire", "de": "Birne", "it": "Pera"}, "picture": "🍐", "answer": "PEAR", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+    {"id": "w01", "clues": {"en": "She is your girl", "tr": "Kız evlat", "es": "Hija", "pt": "Filha", "fr": "Fille de ses parents", "de": "Tochter", "it": "Figlia"}, "answer": "DAUGHTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You like it most", "tr": "En sevilen", "es": "Preferido", "pt": "Preferido", "fr": "Préféré", "de": "Lieblings-", "it": "Preferito"}, "answer": "FAVORITE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Children play with it", "tr": "Oyuncak", "es": "Juguete", "pt": "Brinquedo", "fr": "Jouet", "de": "Spielzeug", "it": "Giocattolo"}, "answer": "TOY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Number, 50", "tr": "Elli", "es": "Cincuenta", "pt": "Cinquenta", "fr": "Cinquante", "de": "Fünfzig", "it": "Cinquanta"}, "answer": "FIFTY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Sand next to the sea", "tr": "Plaj", "es": "Playa", "pt": "Praia", "fr": "Plage", "de": "Strand", "it": "Spiaggia"}, "picture": "🏖️", "answer": "BEACH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "It flies in the sky", "tr": "Uçak", "es": "Avión", "pt": "Avião", "fr": "Avion", "de": "Flugzeug", "it": "Aereo"}, "answer": "PLANE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w07", "clues": {"en": "Feeling good", "tr": "Mutlu", "es": "Feliz", "pt": "Feliz", "fr": "Heureux", "de": "Glücklich", "it": "Felice"}, "picture": "😊", "answer": "HAPPY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w08", "clues": {"en": "Pain above your eyes", "tr": "Baş ağrısı", "es": "Dolor de cabeza", "pt": "Dor de cabeça", "fr": "Mal de tête", "de": "Kopfschmerzen", "it": "Mal di testa"}, "picture": "🤕", "answer": "HEADACHE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "A very big boat", "tr": "Gemi", "es": "Barco grande", "pt": "Navio", "fr": "Navire", "de": "Schiff", "it": "Nave"}, "answer": "SHIP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w10", "clues": {"en": "It gives us wool", "tr": "Koyun", "es": "Oveja", "pt": "Ovelha", "fr": "Mouton", "de": "Schaf", "it": "Pecora"}, "answer": "SHEEP", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 8, "column": 2}}
   ]
 }

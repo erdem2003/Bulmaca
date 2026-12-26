@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 14,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Season of flowers", "tr": "İlkbahar", "es": "Primavera", "pt": "Primavera", "fr": "Printemps", "de": "Frühling", "it": "Primavera"}, "answer": "SPRING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "You see yourself in it", "tr": "Ayna", "es": "Espejo", "pt": "Espelho", "fr": "Miroir", "de": "Spiegel", "it": "Specchio"}, "answer": "MIRROR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w03", "clues": {"en": "Loud, unpleasant sound", "tr": "Gürültü", "es": "Ruido", "pt": "Barulho", "fr": "Bruit", "de": "Lärm", "it": "Rumore"}, "answer": "NOISE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w04", "clues": {"en": "Big orange autumn vegetable", "tr": "Balkabağı", "es": "Calabaza", "pt": "Abóbora", "fr": "Citrouille", "de": "Kürbis", "it": "Zucca"}, "picture": "🎃", "answer": "PUMPKIN", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Child of your aunt or uncle", "tr": "Kuzen", "es": "Primo", "pt": "Primo", "fr": "Cousin", "de": "Cousin", "it": "Cugino"}, "answer": "COUSIN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w06", "clues": {"en": "Very, very big", "tr": "Devasa", "es": "Enorme", "pt": "Enorme", "fr": "Énorme", "de": "Riesig", "it": "Enorme"}, "answer": "ENORMOUS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w07", "clues": {"en": "Green plant on the ground", "tr": "Çimen", "es": "Hierba", "pt": "Grama", "fr": "Herbe", "de": "Rasen", "it": "Erba"}, "answer": "GRASS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
-    {"id": "w08", "clues": {"en": "Able to wait calmly", "tr": "Sabırlı", "es": "Paciente", "pt": "Paciente", "fr": "Patient", "de": "Geduldig", "it": "Paziente"}, "answer": "PATIENT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+    {"id": "w01", "clues": {"en": "After first", "tr": "İkinci", "es": "Número dos", "pt": "Número dois", "fr": "Deuxième", "de": "Zweiter", "it": "Numero due"}, "picture": "🥈", "answer": "SECOND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Sport with a racket and net", "tr": "Raket sporu", "es": "Deporte con raqueta", "pt": "Esporte com raquete", "fr": "Sport avec une raquette", "de": "Sport mit Schläger und Netz", "it": "Sport con la racchetta"}, "picture": "🎾", "answer": "TENNIS", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "The hottest season", "tr": "Yaz mevsimi", "es": "Verano", "pt": "Verão", "fr": "Été", "de": "Heiße Jahreszeit", "it": "Estate"}, "answer": "SUMMER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "A small rock", "tr": "Taş", "es": "Piedra", "pt": "Pedra", "fr": "Pierre", "de": "Stein", "it": "Pietra"}, "answer": "STONE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Letter on a computer", "tr": "Elektronik posta", "es": "Correo electrónico", "pt": "Correio eletrônico", "fr": "Courrier électronique", "de": "Elektronische Post", "it": "Posta elettronica"}, "picture": "📧", "answer": "EMAIL", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w06", "clues": {"en": "Mother", "tr": "Anne, anneciğim", "es": "Mamá", "pt": "Mamãe", "fr": "Maman", "de": "Mama", "it": "Mamma"}, "answer": "MOM", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w07", "clues": {"en": "A new thought", "tr": "Fikir", "es": "Ocurrencia", "pt": "Pensamento novo", "fr": "Pensée nouvelle", "de": "Einfall", "it": "Pensiero nuovo"}, "answer": "IDEA", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Parents and their children", "tr": "Aile", "es": "Familia", "pt": "Família", "fr": "Famille", "de": "Familie", "it": "Famiglia"}, "answer": "FAMILY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

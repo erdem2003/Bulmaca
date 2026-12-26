@@ -7,7 +7,7 @@
     <!-- System splash (Android 12+ API, backported by core-splashscreen). -->
     <style name="Theme.WordAla.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
-        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_splash_cat</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_splash_world</item>
         <item name="postSplashScreenTheme">@style/Theme.WordAla</item>
     </style>
 </resources>

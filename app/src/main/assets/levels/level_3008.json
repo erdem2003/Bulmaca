@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 3008,
+  "difficulty": 3,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Everything that exists", "tr": "Kainat", "es": "Universo", "pt": "Universo", "fr": "Univers", "de": "Universum", "it": "Universo"}, "answer": "UNIVERSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Big tree with acorns", "tr": "Meşe", "es": "Roble", "pt": "Carvalho", "fr": "Chêne", "de": "Eiche", "it": "Quercia"}, "answer": "OAK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Soft hair of an animal", "tr": "Kürk", "es": "Pelaje", "pt": "Pelo", "fr": "Fourrure", "de": "Fell", "it": "Pelliccia"}, "answer": "FUR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Close one eye quickly", "tr": "Göz kırpmak", "es": "Guiñar", "pt": "Piscar", "fr": "Cligner", "de": "Zwinkern", "it": "Ammiccare"}, "picture": "😉", "answer": "WINK", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "Disagree with angry words", "tr": "Tartışmak", "es": "Discutir", "pt": "Discutir", "fr": "Se disputer", "de": "Streiten", "it": "Litigare"}, "answer": "ARGUE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w06", "clues": {"en": "Thin piece cut from bread", "tr": "Dilim", "es": "Rebanada", "pt": "Fatia", "fr": "Tranche", "de": "Scheibe", "it": "Fetta"}, "answer": "SLICE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w07", "clues": {"en": "Soft and kind", "tr": "Nazik", "es": "Delicado", "pt": "Gentil", "fr": "Doux", "de": "Sanft", "it": "Gentile"}, "answer": "GENTLE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w08", "clues": {"en": "Small balls of ice from the sky", "tr": "Dolu", "es": "Granizo", "pt": "Granizo", "fr": "Grêle", "de": "Hagel", "it": "Grandine"}, "answer": "HAIL", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w09", "clues": {"en": "Calm and quiet", "tr": "Huzurlu", "es": "Pacífico", "pt": "Pacífico", "fr": "Paisible", "de": "Friedlich", "it": "Pacifico"}, "answer": "PEACEFUL", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
+  ]
+}

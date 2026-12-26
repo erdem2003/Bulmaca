@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 3001,
+  "difficulty": 3,
+  "rows": 8,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Group of travellers with camels", "tr": "Kervan", "es": "Caravana", "pt": "Caravana", "fr": "Caravane", "de": "Karawane", "it": "Carovana"}, "answer": "CARAVAN", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Leave behind forever", "tr": "Terk etmek", "es": "Abandonar", "pt": "Abandonar", "fr": "Abandonner", "de": "Aufgeben", "it": "Abbandonare"}, "answer": "ABANDON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Very, very old", "tr": "Çok eski, antik", "es": "Antiguo", "pt": "Antigo", "fr": "Antique", "de": "Uralt", "it": "Antico"}, "answer": "ANCIENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Open your mouth wide when sleepy", "tr": "Esnemek", "es": "Bostezar", "pt": "Bocejar", "fr": "Bâiller", "de": "Gähnen", "it": "Sbadigliare"}, "picture": "🥱", "answer": "YAWN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Feeling of not being sure", "tr": "Şüphe", "es": "Duda", "pt": "Dúvida", "fr": "Doute", "de": "Zweifel", "it": "Dubbio"}, "answer": "DOUBT", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w06", "clues": {"en": "Go up", "tr": "Yükselmek", "es": "Ascender", "pt": "Subir", "fr": "Monter", "de": "Aufsteigen", "it": "Salire"}, "answer": "ASCEND", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Not shallow", "tr": "Derin", "es": "Profundo", "pt": "Fundo", "fr": "Profond", "de": "Tief", "it": "Profondo"}, "answer": "DEEP", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Join together", "tr": "Birleşmek", "es": "Unir", "pt": "Unir", "fr": "Unir", "de": "Vereinen", "it": "Unire"}, "answer": "UNITE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
+  ]
+}

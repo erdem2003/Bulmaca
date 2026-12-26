@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 4010,
+  "difficulty": 4,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Say firmly that you want it", "tr": "Üstelemek", "es": "Insistir", "pt": "Insistir", "fr": "Insister", "de": "Bestehen", "it": "Insistere"}, "answer": "INSIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Solve a mystery slowly", "tr": "Çözümlemek", "es": "Desentrañar", "pt": "Desvendar", "fr": "Démêler", "de": "Enträtseln", "it": "Districare"}, "answer": "UNRAVEL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Winning a game or a battle", "tr": "Zafer", "es": "Victoria", "pt": "Vitória", "fr": "Victoire", "de": "Sieg", "it": "Vittoria"}, "answer": "VICTORY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "It helps you solve a mystery", "tr": "İpucu", "es": "Pista", "pt": "Pista", "fr": "Indice", "de": "Hinweis", "it": "Indizio"}, "answer": "CLUE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Hanging stick of ice", "tr": "Buz sarkıtı", "es": "Carámbano", "pt": "Pingente de gelo", "fr": "Chandelle de glace", "de": "Eiszapfen", "it": "Ghiacciolo"}, "answer": "ICICLE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 1}, "startPosition": {"row": 3, "column": 2}},
+    {"id": "w06", "clues": {"en": "Float slowly with wind or water", "tr": "Sürüklenmek", "es": "Derivar", "pt": "Derivar", "fr": "Dériver", "de": "Treiben", "it": "Andare alla deriva"}, "answer": "DRIFT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w07", "clues": {"en": "How you feel right now", "tr": "Ruh hali", "es": "Humor", "pt": "Humor", "fr": "Humeur", "de": "Laune", "it": "Umore"}, "answer": "MOOD", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Place where a king is buried", "tr": "Mezar", "es": "Tumba", "pt": "Túmulo", "fr": "Tombeau", "de": "Grab", "it": "Tomba"}, "answer": "TOMB", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "Roof of leaves high in a forest", "tr": "Ağaç örtüsü", "es": "Dosel", "pt": "Dossel", "fr": "Canopée", "de": "Blätterdach", "it": "Volta arborea"}, "answer": "CANOPY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "Bright and full of life", "tr": "Cıvıl cıvıl", "es": "Vibrante", "pt": "Vibrante", "fr": "Éclatant", "de": "Lebendig", "it": "Vibrante"}, "answer": "VIBRANT", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

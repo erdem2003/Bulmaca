@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 2007,
+  "difficulty": 2,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Brown nut you can roast", "tr": "Kestane", "es": "Castaña", "pt": "Castanha", "fr": "Châtaigne", "de": "Kastanie", "it": "Castagna"}, "picture": "🌰", "answer": "CHESTNUT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Metal pin you turn into wood", "tr": "Vida", "es": "Tornillo", "pt": "Parafuso", "fr": "Vis", "de": "Schraube", "it": "Vite"}, "picture": "🔩", "answer": "SCREW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Round metal money", "tr": "Madeni para", "es": "Moneda", "pt": "Moeda", "fr": "Pièce", "de": "Münze", "it": "Moneta"}, "answer": "COIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Study of the past", "tr": "Tarih", "es": "Historia", "pt": "História", "fr": "Histoire", "de": "Geschichte", "it": "Storia"}, "answer": "HISTORY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Not weak", "tr": "Güçlü", "es": "Fuerte", "pt": "Forte", "fr": "Fort", "de": "Stark", "it": "Forte"}, "answer": "STRONG", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Your mother's sister", "tr": "Teyze", "es": "Tía", "pt": "Tia", "fr": "Tante", "de": "Tante", "it": "Zia"}, "answer": "AUNT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w07", "clues": {"en": "Hard to lift", "tr": "Ağır", "es": "Pesado", "pt": "Pesado", "fr": "Lourd", "de": "Schwer", "it": "Pesante"}, "answer": "HEAVY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w08", "clues": {"en": "The biggest sea animal", "tr": "Balina", "es": "Ballena", "pt": "Baleia", "fr": "Baleine", "de": "Wal", "it": "Balena"}, "answer": "WHALE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "Sharp point on a rose", "tr": "Diken", "es": "Espina", "pt": "Espinho", "fr": "Épine", "de": "Dorn", "it": "Spina"}, "answer": "THORN", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w10", "clues": {"en": "Children play with it", "tr": "Oyuncak", "es": "Juguete", "pt": "Brinquedo", "fr": "Jouet", "de": "Spielzeug", "it": "Giocattolo"}, "picture": "🧸", "answer": "TOY", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 4}, "startPosition": {"row": 8, "column": 5}}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 1002,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Parents and their children", "tr": "Aile", "es": "Familia", "pt": "Família", "fr": "Famille", "de": "Familie", "it": "Famiglia"}, "answer": "FAMILY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Clever sea animal that jumps", "tr": "Yunus", "es": "Delfín", "pt": "Golfinho", "fr": "Dauphin", "de": "Delfin", "it": "Delfino"}, "picture": "🐬", "answer": "DOLPHIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w03", "clues": {"en": "Small sweet from a shop", "tr": "Şekerleme", "es": "Caramelo", "pt": "Bala", "fr": "Bonbon", "de": "Bonbon", "it": "Caramella"}, "picture": "🍬", "answer": "CANDY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Long orange vegetable", "tr": "Havuç", "es": "Zanahoria", "pt": "Cenoura", "fr": "Carotte", "de": "Karotte", "it": "Carota"}, "picture": "🥕", "answer": "CARROT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Not a boy", "tr": "Kız", "es": "Niña", "pt": "Menina", "fr": "Fille", "de": "Mädchen", "it": "Bambina"}, "answer": "GIRL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "It has 24 hours", "tr": "Gün", "es": "Día", "pt": "Dia", "fr": "Jour", "de": "Tag", "it": "Giorno"}, "answer": "DAY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "With little money", "tr": "Fakir", "es": "Pobre", "pt": "Pobre", "fr": "Pauvre", "de": "Arm", "it": "Povero"}, "answer": "POOR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w08", "clues": {"en": "Go to see someone", "tr": "Ziyaret etmek", "es": "Visitar", "pt": "Visitar", "fr": "Visiter", "de": "Besuchen", "it": "Visitare"}, "answer": "VISIT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}}
+  ]
+}

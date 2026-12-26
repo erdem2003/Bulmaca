@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 1009,
+  "difficulty": 1,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Boy with the same parents as you", "tr": "Erkek kardeş", "es": "Hermano", "pt": "Irmão", "fr": "Frère", "de": "Bruder", "it": "Fratello"}, "answer": "BROTHER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Colors in the sky after rain", "tr": "Gökkuşağı", "es": "Arcoíris", "pt": "Arco-íris", "fr": "Arc-en-ciel", "de": "Regenbogen", "it": "Arcobaleno"}, "answer": "RAINBOW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Soft, furry orange fruit", "tr": "Şeftali", "es": "Melocotón", "pt": "Pêssego", "fr": "Pêche", "de": "Pfirsich", "it": "Pesca"}, "answer": "PEACH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Jewelry on a finger", "tr": "Yüzük", "es": "Anillo", "pt": "Anel", "fr": "Bague", "de": "Schmuck am Finger", "it": "Anello"}, "answer": "RING", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w05", "clues": {"en": "Opposite of south", "tr": "Kuzey", "es": "Norte", "pt": "Norte", "fr": "Nord", "de": "Norden", "it": "Nord"}, "answer": "NORTH", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w06", "clues": {"en": "Yellow food made from milk", "tr": "Peynir", "es": "Queso", "pt": "Queijo", "fr": "Fromage", "de": "Käse", "it": "Formaggio"}, "picture": "🧀", "answer": "CHEESE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w07", "clues": {"en": "Night light in the sky", "tr": "Ay (gökyüzü)", "es": "Luna", "pt": "Lua", "fr": "Lune", "de": "Mond", "it": "Luna"}, "picture": "🌙", "answer": "MOON", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "You read it", "tr": "Kitap", "es": "Libro", "pt": "Livro", "fr": "Livre", "de": "Buch", "it": "Libro"}, "picture": "📖", "answer": "BOOK", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w09", "clues": {"en": "You wear it on your hand", "tr": "Eldiven", "es": "Guante", "pt": "Luva", "fr": "Gant", "de": "Handschuh", "it": "Guanto"}, "answer": "GLOVE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}},
+    {"id": "w10", "clues": {"en": "Small sweet biscuit", "tr": "Kurabiye", "es": "Galleta", "pt": "Biscoito", "fr": "Biscuit", "de": "Keks", "it": "Biscotto"}, "answer": "COOKIE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 5010,
+  "difficulty": 5,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Hole an animal lives in", "tr": "İn", "es": "Madriguera", "pt": "Toca", "fr": "Terrier", "de": "Bau", "it": "Tana"}, "answer": "BURROW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Great confusion", "tr": "Kargaşa", "es": "Caos", "pt": "Tumulto", "fr": "Tumulte", "de": "Aufruhr", "it": "Tumulto"}, "answer": "TURMOIL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Beginner", "tr": "Acemi", "es": "Principiante", "pt": "Principiante", "fr": "Débutant", "de": "Neuling", "it": "Principiante"}, "answer": "NOVICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "With almost no taste", "tr": "Tatsız", "es": "Soso", "pt": "Insosso", "fr": "Fade", "de": "Fad", "it": "Insipido"}, "answer": "BLAND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Shining brightly", "tr": "Işıl ışıl", "es": "Radiante", "pt": "Radiante", "fr": "Radieux", "de": "Strahlend", "it": "Radioso"}, "answer": "RADIANT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Hate deeply", "tr": "Tiksinmek", "es": "Detestar", "pt": "Detestar", "fr": "Détester", "de": "Verabscheuen", "it": "Detestare"}, "answer": "ABHOR", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w07", "clues": {"en": "Slowly grow smaller, like the moon", "tr": "Ay gibi küçülmek", "es": "Menguar", "pt": "Minguar", "fr": "Décroître", "de": "Abnehmen", "it": "Calare"}, "answer": "WANE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Used too often, not original", "tr": "Basmakalıp", "es": "Trillado", "pt": "Batido, banal", "fr": "Rebattu", "de": "Abgedroschen", "it": "Trito e ritrito"}, "answer": "TRITE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w09", "clues": {"en": "Very deep gap", "tr": "Derin yarık", "es": "Sima", "pt": "Abismo", "fr": "Gouffre", "de": "Tiefe Kluft", "it": "Baratro"}, "answer": "CHASM", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w10", "clues": {"en": "Showing great learning", "tr": "Derin bilgili", "es": "Muy culto", "pt": "Muito culto", "fr": "Très savant", "de": "Hochgebildet", "it": "Dottissimo"}, "answer": "ERUDITE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 27,
-  "difficulty": 4,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Huge slow river of ice", "tr": "Buzul", "es": "Glaciar", "pt": "Geleira", "fr": "Glacier", "de": "Gletscher", "it": "Ghiacciaio"}, "answer": "GLACIER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w02", "clues": {"en": "Long yellow fruit", "tr": "Muz", "es": "Plátano", "pt": "Banana", "fr": "Banane", "de": "Banane", "it": "Banana"}, "picture": "🍌", "answer": "BANANA", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w03", "clues": {"en": "Eat in tiny bites", "tr": "Kemirmek", "es": "Mordisquear", "pt": "Mordiscar", "fr": "Grignoter", "de": "Knabbern", "it": "Sgranocchiare"}, "answer": "NIBBLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Smooth stone for statues", "tr": "Mermer", "es": "Mármol", "pt": "Mármore", "fr": "Marbre", "de": "Marmor", "it": "Marmo"}, "answer": "MARBLE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w05", "clues": {"en": "Desert animal with a hump", "tr": "Deve", "es": "Camello", "pt": "Camelo", "fr": "Chameau", "de": "Kamel", "it": "Cammello"}, "picture": "🐫", "answer": "CAMEL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w06", "clues": {"en": "Tall pole that holds a sail", "tr": "Direk", "es": "Mástil", "pt": "Mastro", "fr": "Mât", "de": "Mast", "it": "Albero"}, "answer": "MAST", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w07", "clues": {"en": "Big hole inside a mountain", "tr": "Mağara", "es": "Cueva", "pt": "Caverna", "fr": "Grotte", "de": "Höhle", "it": "Grotta"}, "answer": "CAVE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Strong grey metal", "tr": "Demir", "es": "Hierro", "pt": "Ferro", "fr": "Fer", "de": "Eisen", "it": "Ferro"}, "answer": "IRON", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 6, "column": 6}},
-    {"id": "w09", "clues": {"en": "Clean and in order", "tr": "Düzenli", "es": "Ordenado", "pt": "Arrumado", "fr": "Soigné", "de": "Ordentlich", "it": "Ordinato"}, "answer": "NEAT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w10", "clues": {"en": "Mix with a spoon", "tr": "Karıştırmak", "es": "Remover", "pt": "Mexer", "fr": "Remuer", "de": "Umrühren", "it": "Mescolare"}, "answer": "STIR", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w11", "clues": {"en": "Give for a short time", "tr": "Ödünç vermek", "es": "Prestar", "pt": "Emprestar", "fr": "Prêter", "de": "Leihen", "it": "Prestare"}, "answer": "LEND", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 4}, "startPosition": {"row": 9, "column": 4}}
+    {"id": "w01", "clues": {"en": "Feeling fear", "tr": "Korkmuş", "es": "Asustado", "pt": "Com medo", "fr": "Effrayé", "de": "Ängstlich", "it": "Impaurito"}, "answer": "AFRAID", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Number, 40", "tr": "Kırk", "es": "Cuarenta", "pt": "Quarenta", "fr": "Quarante", "de": "Vierzig", "it": "Quaranta"}, "answer": "FORTY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Lesson with numbers", "tr": "Sayılar dersi", "es": "Clase de números", "pt": "Aula de números", "fr": "Cours avec des nombres", "de": "Fach mit Zahlen", "it": "Lezione con i numeri"}, "picture": "🧮", "answer": "MATH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "You wear it when you cook", "tr": "Önlük", "es": "Delantal", "pt": "Avental", "fr": "Tablier", "de": "Schürze", "it": "Grembiule"}, "answer": "APRON", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w05", "clues": {"en": "Round fruit with juice", "tr": "Portakal", "es": "Fruta para zumo", "pt": "Laranja", "fr": "Fruit rond pour le jus", "de": "Runde Frucht mit Saft", "it": "Arancia"}, "picture": "🍊", "answer": "ORANGE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w06", "clues": {"en": "It grows on your head", "tr": "Saç", "es": "Pelo", "pt": "Cabelo", "fr": "Cheveux", "de": "Haare", "it": "Capelli"}, "answer": "HAIR", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Twelve months", "tr": "Yıl", "es": "Año", "pt": "Ano", "fr": "Année", "de": "Jahr", "it": "Anno"}, "answer": "YEAR", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Make different", "tr": "Değiştirmek", "es": "Cambiar", "pt": "Mudar", "fr": "Changer", "de": "Ändern", "it": "Cambiare"}, "answer": "CHANGE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}}
   ]
 }

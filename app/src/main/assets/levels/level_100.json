@@ -1,21 +1,20 @@
 {
   "schemaVersion": 2,
   "id": 100,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 10,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "You eat with it", "tr": "Ağız", "es": "Boca", "pt": "Boca", "fr": "Bouche", "de": "Mund", "it": "Bocca"}, "picture": "👄", "answer": "MOUTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Important task", "tr": "Görev", "es": "Misión", "pt": "Missão", "fr": "Mission", "de": "Auftrag", "it": "Missione"}, "answer": "MISSION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w03", "clues": {"en": "Good feeling when worry ends", "tr": "Rahatlama", "es": "Alivio", "pt": "Alívio", "fr": "Soulagement", "de": "Erleichterung", "it": "Sollievo"}, "picture": "😌", "answer": "RELIEF", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w04", "clues": {"en": "Stop being angry with someone", "tr": "Affetmek", "es": "Perdonar", "pt": "Perdoar", "fr": "Pardonner", "de": "Vergeben", "it": "Perdonare"}, "answer": "FORGIVE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Home of bees", "tr": "Kovan", "es": "Colmena", "pt": "Colmeia", "fr": "Ruche", "de": "Bienenstock", "it": "Alveare"}, "answer": "HIVE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 4, "column": 4}},
-    {"id": "w06", "clues": {"en": "Quick and light in movement", "tr": "Atik", "es": "Ágil", "pt": "Ágil", "fr": "Agile", "de": "Behände", "it": "Agile"}, "answer": "NIMBLE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w07", "clues": {"en": "Wonderful thing", "tr": "Harika", "es": "Maravilla", "pt": "Maravilha", "fr": "Merveille", "de": "Wunder", "it": "Meraviglia"}, "answer": "MARVEL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Very brave", "tr": "Yiğit", "es": "Valiente", "pt": "Valente", "fr": "Vaillant", "de": "Tapfer", "it": "Valoroso"}, "answer": "VALIANT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w09", "clues": {"en": "Place where you buy things", "tr": "Dükkan", "es": "Tienda", "pt": "Loja", "fr": "Magasin", "de": "Laden", "it": "Negozio"}, "answer": "SHOP", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 8, "column": 6}},
-    {"id": "w10", "clues": {"en": "It rings in a tower", "tr": "Çan", "es": "Campana", "pt": "Sino", "fr": "Cloche", "de": "Glocke", "it": "Campana"}, "picture": "🔔", "answer": "BELL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
-    {"id": "w11", "clues": {"en": "Quick and energetic", "tr": "Tempolu", "es": "Enérgico", "pt": "Enérgico", "fr": "Alerte", "de": "Flott", "it": "Svelto"}, "answer": "BRISK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 8, "column": 3}},
-    {"id": "w12", "clues": {"en": "Soft edge of your mouth", "tr": "Dudak", "es": "Labio", "pt": "Lábio", "fr": "Lèvre", "de": "Lippe", "it": "Labbro"}, "answer": "LIP", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 3}, "startPosition": {"row": 11, "column": 4}}
+    {"id": "w01", "clues": {"en": "Person at school", "tr": "Öğrenci", "es": "Alumno", "pt": "Aluno", "fr": "Élève", "de": "Schüler", "it": "Alunno"}, "picture": "🧑‍🎓", "answer": "STUDENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Hot drink from leaves", "tr": "Çay (içecek)", "es": "Té", "pt": "Chá", "fr": "Thé", "de": "Tee", "it": "Tè"}, "answer": "TEA", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Huge home of a king", "tr": "Saray", "es": "Palacio", "pt": "Palácio", "fr": "Palais", "de": "Palast", "it": "Palazzo"}, "answer": "PALACE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Not like the others", "tr": "Özel", "es": "Diferente del resto", "pt": "Diferente dos outros", "fr": "Pas ordinaire", "de": "Besonders", "it": "Speciale"}, "answer": "SPECIAL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "It shines in the day", "tr": "Güneş", "es": "Sol", "pt": "Sol", "fr": "Soleil", "de": "Sonne", "it": "Sole"}, "answer": "SUN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "You get it on your birthday", "tr": "Hediye", "es": "Regalo", "pt": "Presentinho", "fr": "Cadeau", "de": "Geschenk", "it": "Regalo"}, "picture": "🎁", "answer": "PRESENT", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w07", "clues": {"en": "Have fun with a ball or toys", "tr": "Oynamak", "es": "Jugar", "pt": "Brincar", "fr": "Jouer", "de": "Spielen", "it": "Giocare"}, "answer": "PLAY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w08", "clues": {"en": "Think something is true", "tr": "İnanmak", "es": "Creer", "pt": "Acreditar", "fr": "Croire", "de": "Glauben", "it": "Credere"}, "answer": "BELIEVE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w09", "clues": {"en": "Raised floor in a theatre", "tr": "Sahne", "es": "Escenario", "pt": "Palco", "fr": "Scène", "de": "Bühne", "it": "Palco"}, "answer": "STAGE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "It makes honey", "tr": "Arı", "es": "Abeja", "pt": "Abelha", "fr": "Abeille", "de": "Biene", "it": "Ape"}, "picture": "🐝", "answer": "BEE", "direction": "DOWN", "cluePosition": {"row": 7, "column": 5}, "startPosition": {"row": 7, "column": 6}},
+    {"id": "w11", "clues": {"en": "Take air in and out", "tr": "Nefes almak", "es": "Respirar", "pt": "Respirar", "fr": "Respirer", "de": "Atmen", "it": "Respirare"}, "answer": "BREATHE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
   ]
 }

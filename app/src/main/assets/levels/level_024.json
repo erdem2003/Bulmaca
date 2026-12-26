@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 24,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Thin piece cut from bread", "tr": "Dilim", "es": "Rebanada", "pt": "Fatia", "fr": "Tranche", "de": "Scheibe", "it": "Fetta"}, "answer": "SLICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Thin in a nice way", "tr": "İnce", "es": "Esbelto", "pt": "Esbelto", "fr": "Svelte", "de": "Schlank", "it": "Snello"}, "answer": "SLENDER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Son of a king", "tr": "Prens", "es": "Príncipe", "pt": "Príncipe", "fr": "Prince", "de": "Prinz", "it": "Principe"}, "answer": "PRINCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "Soft plant used for shirts", "tr": "Pamuk", "es": "Algodón", "pt": "Algodão", "fr": "Coton", "de": "Baumwolle", "it": "Cotone"}, "answer": "COTTON", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w05", "clues": {"en": "Big round hole on the moon", "tr": "Krater", "es": "Cráter", "pt": "Cratera", "fr": "Cratère", "de": "Krater", "it": "Cratere"}, "answer": "CRATER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w06", "clues": {"en": "Place where a king is buried", "tr": "Mezar", "es": "Tumba", "pt": "Túmulo", "fr": "Tombeau", "de": "Grab", "it": "Tomba"}, "answer": "TOMB", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w07", "clues": {"en": "Cars drive on it", "tr": "Yol", "es": "Carretera", "pt": "Estrada", "fr": "Route", "de": "Straße", "it": "Strada"}, "answer": "ROAD", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w08", "clues": {"en": "Colorful sea rock made by tiny animals", "tr": "Mercan", "es": "Coral", "pt": "Coral", "fr": "Corail", "de": "Koralle", "it": "Corallo"}, "answer": "CORAL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w09", "clues": {"en": "You see it while asleep", "tr": "Rüya", "es": "Sueño", "pt": "Sonho", "fr": "Rêve", "de": "Traum", "it": "Sogno"}, "answer": "DREAM", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w10", "clues": {"en": "Yellow precious metal", "tr": "Altın", "es": "Oro", "pt": "Ouro", "fr": "Or", "de": "Gold", "it": "Oro"}, "answer": "GOLD", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
-    {"id": "w11", "clues": {"en": "You sleep in it", "tr": "Yatak", "es": "Cama", "pt": "Cama", "fr": "Lit", "de": "Bett", "it": "Letto"}, "picture": "🛏️", "answer": "BED", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 4}, "startPosition": {"row": 8, "column": 5}}
+    {"id": "w01", "clues": {"en": "Glass container for water", "tr": "Şişe", "es": "Botella", "pt": "Garrafa", "fr": "Bouteille", "de": "Flasche", "it": "Bottiglia"}, "answer": "BOTTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Not dirty", "tr": "Temiz", "es": "Limpio", "pt": "Limpo", "fr": "Propre", "de": "Sauber", "it": "Pulito"}, "answer": "CLEAN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w03", "clues": {"en": "People work there at desks", "tr": "Ofis", "es": "Oficina", "pt": "Escritório", "fr": "Bureau", "de": "Büro", "it": "Ufficio"}, "answer": "OFFICE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Big car for many people", "tr": "Otobüs", "es": "Autobús", "pt": "Ônibus", "fr": "Il transporte des passagers", "de": "Großes Fahrzeug für viele", "it": "Autobus"}, "picture": "🚌", "answer": "BUS", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w05", "clues": {"en": "You eat at it", "tr": "Masa", "es": "Mesa", "pt": "Mesa", "fr": "Meuble pour manger", "de": "Tisch", "it": "Tavolo"}, "answer": "TABLE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Man, woman or child", "tr": "Kişi", "es": "Hombre o mujer", "pt": "Homem ou mulher", "fr": "Homme ou femme", "de": "Mensch", "it": "Uomo o donna"}, "answer": "PERSON", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "First number", "tr": "Bir", "es": "Uno", "pt": "Um", "fr": "Un", "de": "Eins", "it": "Uno"}, "picture": "1️⃣", "answer": "ONE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Clear drink", "tr": "Su", "es": "Agua", "pt": "Água", "fr": "Eau", "de": "Nass und klar, zum Trinken", "it": "Acqua"}, "answer": "WATER", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
   ]
 }

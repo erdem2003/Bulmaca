@@ -1,19 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 54,
-  "difficulty": 4,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Unusual", "tr": "Garip", "es": "Insólito", "pt": "Esquisito", "fr": "Étrange", "de": "Merkwürdig", "it": "Insolito"}, "answer": "STRANGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Sea animal shaped like a star", "tr": "Deniz yıldızı", "es": "Estrella de mar", "pt": "Estrela-do-mar", "fr": "Étoile de mer", "de": "Seestern", "it": "Stella marina"}, "answer": "STARFISH", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Joint between hand and arm", "tr": "Bilek", "es": "Muñeca", "pt": "Pulso", "fr": "Poignet", "de": "Handgelenk", "it": "Polso"}, "answer": "WRIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Little book you need to travel abroad", "tr": "Pasaport", "es": "Pasaporte", "pt": "Passaporte", "fr": "Passeport", "de": "Reisepass", "it": "Passaporto"}, "answer": "PASSPORT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w05", "clues": {"en": "Very large sea", "tr": "Okyanus", "es": "Océano", "pt": "Oceano", "fr": "Océan", "de": "Ozean", "it": "Oceano"}, "answer": "OCEAN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w06", "clues": {"en": "Stop before acting, unsure", "tr": "Tereddüt etmek", "es": "Dudar", "pt": "Hesitar", "fr": "Hésiter", "de": "Zögern", "it": "Esitare"}, "answer": "HESITATE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w07", "clues": {"en": "Take without asking", "tr": "Çalmak", "es": "Robar", "pt": "Roubar", "fr": "Voler", "de": "Stehlen", "it": "Rubare"}, "answer": "STEAL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 6, "column": 2}},
-    {"id": "w08", "clues": {"en": "Spring, summer, autumn or winter", "tr": "Mevsim", "es": "Temporada", "pt": "Temporada", "fr": "Saison", "de": "Jahreszeit", "it": "Stagione"}, "answer": "SEASON", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w09", "clues": {"en": "Game with kings and queens on a board", "tr": "Satranç", "es": "Ajedrez", "pt": "Xadrez", "fr": "Échecs", "de": "Schach", "it": "Scacchi"}, "picture": "♟️", "answer": "CHESS", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w10", "clues": {"en": "Answer to a problem", "tr": "Çözüm", "es": "Solución", "pt": "Solução", "fr": "Solution", "de": "Lösung", "it": "Soluzione"}, "answer": "SOLUTION", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+    {"id": "w01", "clues": {"en": "Begin", "tr": "Başlamak", "es": "Comenzar", "pt": "Iniciar", "fr": "Débuter", "de": "Beginnen", "it": "Cominciare"}, "answer": "START", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Go to see someone", "tr": "Ziyaret etmek", "es": "Visitar", "pt": "Visitar", "fr": "Visiter", "de": "Besuchen", "it": "Visitare"}, "answer": "VISIT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "One time", "tr": "Bir kez", "es": "Una vez", "pt": "Uma vez", "fr": "Une fois", "de": "Einmal", "it": "Una volta"}, "answer": "ONCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Do your job", "tr": "Çalışmak", "es": "Trabajar", "pt": "Trabalhar", "fr": "Travailler", "de": "Arbeiten", "it": "Lavorare"}, "answer": "WORK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "6 + 1", "tr": "6 + 1", "es": "6 + 1", "pt": "6 + 1", "fr": "6 + 1", "de": "6 + 1", "it": "6 + 1"}, "answer": "SEVEN", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Say words", "tr": "Konuşmak", "es": "Hablar", "pt": "Falar", "fr": "Parler", "de": "Sprechen", "it": "Parlare"}, "answer": "SPEAK", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "It has 24 hours", "tr": "Gün", "es": "Día", "pt": "Dia", "fr": "Jour", "de": "Tag", "it": "Giorno"}, "answer": "DAY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w08", "clues": {"en": "You need to sleep", "tr": "Yorgun", "es": "Cansado", "pt": "Cansado", "fr": "Fatigué", "de": "Müde", "it": "Stanco"}, "answer": "TIRED", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "You need to eat", "tr": "Aç (yemek)", "es": "Con hambre", "pt": "Com fome", "fr": "Affamé", "de": "Will etwas essen", "it": "Affamato"}, "answer": "HUNGRY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

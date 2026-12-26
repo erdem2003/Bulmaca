@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 2002,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Seat on ropes in a park", "tr": "Salıncak", "es": "Columpio", "pt": "Balanço", "fr": "Balançoire", "de": "Schaukel", "it": "Altalena"}, "answer": "SWING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Make music with your voice", "tr": "Şarkı söylemek", "es": "Cantar", "pt": "Cantar", "fr": "Chanter", "de": "Singen", "it": "Cantare"}, "answer": "SING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Discover new places", "tr": "Keşfetmek", "es": "Descubrir lugares", "pt": "Descobrir lugares", "fr": "Découvrir des lieux", "de": "Erforschen", "it": "Scoprire luoghi"}, "answer": "EXPLORE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "It gives food a strong taste", "tr": "Baharat", "es": "Especia", "pt": "Tempero", "fr": "Épice", "de": "Gewürz", "it": "Spezia"}, "answer": "SPICE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Hard brown fruit from a palm", "tr": "Hindistancevizi", "es": "Coco", "pt": "Coco", "fr": "Noix de coco", "de": "Kokosnuss", "it": "Cocco"}, "picture": "🥥", "answer": "COCONUT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "A bird flies with it", "tr": "Kanat", "es": "Ala", "pt": "Asa", "fr": "Aile", "de": "Flügel", "it": "Ala"}, "answer": "WING", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "You eat soup with it", "tr": "Kaşık", "es": "Cuchara", "pt": "Colher", "fr": "Cuillère", "de": "Löffel", "it": "Cucchiaio"}, "picture": "🥄", "answer": "SPOON", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Gather things as a hobby", "tr": "Biriktirmek", "es": "Coleccionar", "pt": "Colecionar", "fr": "Collectionner", "de": "Sammeln", "it": "Collezionare"}, "answer": "COLLECT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}

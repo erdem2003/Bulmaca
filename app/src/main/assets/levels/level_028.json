@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 28,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Breaks very easily", "tr": "Kırılgan", "es": "Frágil", "pt": "Frágil", "fr": "Fragile", "de": "Zerbrechlich", "it": "Fragile"}, "answer": "FRAGILE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Sea animal that walks sideways", "tr": "Yengeç", "es": "Cangrejo", "pt": "Caranguejo", "fr": "Crabe", "de": "Krabbe", "it": "Granchio"}, "picture": "🦀", "answer": "CRAB", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "It travels on water", "tr": "Tekne", "es": "Barco", "pt": "Barco", "fr": "Bateau", "de": "Boot", "it": "Barca"}, "picture": "⛵", "answer": "BOAT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "You take photos with it", "tr": "Kamera", "es": "Cámara", "pt": "Câmera", "fr": "Appareil photo", "de": "Kamera", "it": "Fotocamera"}, "picture": "📷", "answer": "CAMERA", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w05", "clues": {"en": "Gold cup for the winner", "tr": "Kupa", "es": "Trofeo", "pt": "Troféu", "fr": "Trophée", "de": "Pokal", "it": "Trofeo"}, "answer": "TROPHY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w06", "clues": {"en": "Taste of black coffee", "tr": "Acı", "es": "Amargo", "pt": "Amargo", "fr": "Amer", "de": "Bitter", "it": "Amaro"}, "answer": "BITTER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w07", "clues": {"en": "Line of rocks just under the sea", "tr": "Resif", "es": "Arrecife", "pt": "Recife", "fr": "Récif", "de": "Riff", "it": "Barriera corallina"}, "answer": "REEF", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Cook in hot oil", "tr": "Kızartmak", "es": "Freír", "pt": "Fritar", "fr": "Frire", "de": "Braten", "it": "Friggere"}, "answer": "FRY", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
-    {"id": "w09", "clues": {"en": "Grey powder left after a fire", "tr": "Kül", "es": "Ceniza", "pt": "Cinza", "fr": "Cendre", "de": "Asche", "it": "Cenere"}, "answer": "ASH", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w10", "clues": {"en": "Put under the ground", "tr": "Gömmek", "es": "Enterrar", "pt": "Enterrar", "fr": "Enterrer", "de": "Vergraben", "it": "Seppellire"}, "answer": "BURY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w11", "clues": {"en": "Flat boat made of logs", "tr": "Sal", "es": "Balsa", "pt": "Jangada", "fr": "Radeau", "de": "Floß", "it": "Zattera"}, "answer": "RAFT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}}
+    {"id": "w01", "clues": {"en": "Every time", "tr": "Her zaman", "es": "Siempre", "pt": "Sempre", "fr": "Toujours", "de": "Immer", "it": "Sempre"}, "answer": "ALWAYS", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Time when you learn something", "tr": "Ders", "es": "Lección", "pt": "Lição", "fr": "Leçon", "de": "Unterricht", "it": "Lezione"}, "answer": "LESSON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Clean with water", "tr": "Yıkamak", "es": "Lavar", "pt": "Lavar", "fr": "Laver", "de": "Waschen", "it": "Lavare"}, "answer": "WASH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "You wash under it", "tr": "Duş", "es": "Ducha", "pt": "Chuveiro", "fr": "Douche", "de": "Dusche", "it": "Doccia"}, "answer": "SHOWER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "Place where children learn", "tr": "Okul", "es": "Escuela", "pt": "Escola", "fr": "École", "de": "Schule", "it": "Scuola"}, "picture": "🏫", "answer": "SCHOOL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Small sweet biscuit", "tr": "Kurabiye", "es": "Galleta", "pt": "Biscoito", "fr": "Biscuit", "de": "Keks", "it": "Biscotto"}, "picture": "🍪", "answer": "COOKIE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Young person", "tr": "Çocuk, ufaklık", "es": "Chaval", "pt": "Garoto", "fr": "Gamin", "de": "Kleiner Junge", "it": "Ragazzino"}, "answer": "KID", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Put more, plus", "tr": "Eklemek", "es": "Añadir", "pt": "Adicionar", "fr": "Ajouter", "de": "Hinzufügen", "it": "Aggiungere"}, "picture": "➕", "answer": "ADD", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

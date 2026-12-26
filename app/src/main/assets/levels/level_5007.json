@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 5007,
+  "difficulty": 5,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Show the way", "tr": "Rehberlik etmek", "es": "Guiar", "pt": "Guiar", "fr": "Guider", "de": "Führen", "it": "Guidare"}, "answer": "GUIDE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Reason for doing something", "tr": "Amaç", "es": "Propósito", "pt": "Propósito", "fr": "Objectif", "de": "Zweck", "it": "Scopo"}, "answer": "PURPOSE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Think about carefully", "tr": "Düşünüp taşınmak", "es": "Reflexionar", "pt": "Ponderar", "fr": "Méditer", "de": "Grübeln", "it": "Riflettere"}, "answer": "PONDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w04", "clues": {"en": "Light that guides ships", "tr": "İşaret ateşi", "es": "Baliza", "pt": "Farol", "fr": "Balise", "de": "Leuchtfeuer", "it": "Faro"}, "answer": "BEACON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Full of passion", "tr": "Ateşli, tutkulu", "es": "Apasionado", "pt": "Apaixonado", "fr": "Passionné", "de": "Leidenschaftlich", "it": "Appassionato"}, "answer": "ARDENT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Long for something", "tr": "Özlem duymak", "es": "Anhelar", "pt": "Ansiar", "fr": "Désirer ardemment", "de": "Sich sehnen", "it": "Bramare"}, "answer": "YEARN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Trick to fool someone", "tr": "Hile", "es": "Ardid", "pt": "Ardil", "fr": "Stratagème", "de": "Trick, Finte", "it": "Stratagemma"}, "answer": "RUSE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w08", "clues": {"en": "Sudden wish", "tr": "Anlık heves", "es": "Capricho", "pt": "Capricho", "fr": "Caprice", "de": "Laune", "it": "Capriccio"}, "answer": "WHIM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "No way forward", "tr": "Çıkmaz", "es": "Callejón sin salida", "pt": "Beco sem saída", "fr": "Blocage total", "de": "Sackgasse", "it": "Vicolo cieco"}, "answer": "IMPASSE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

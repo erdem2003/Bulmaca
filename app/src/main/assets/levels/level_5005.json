@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 5005,
+  "difficulty": 5,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Sea animal shaped like a star", "tr": "Deniz yıldızı", "es": "Estrella de mar", "pt": "Estrela-do-mar", "fr": "Étoile de mer", "de": "Seestern", "it": "Stella marina"}, "answer": "STARFISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Slow, easy walk", "tr": "Gezinti", "es": "Paseo", "pt": "Passeio", "fr": "Balade", "de": "Spaziergang", "it": "Passeggiata"}, "answer": "STROLL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Large amount given generously", "tr": "Bolluk", "es": "Abundancia", "pt": "Fartura", "fr": "Abondance", "de": "Fülle", "it": "Abbondanza"}, "answer": "BOUNTY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Show off", "tr": "Hava atmak", "es": "Alardear de", "pt": "Ostentar", "fr": "Étaler, exhiber", "de": "Zur Schau stellen", "it": "Ostentare"}, "answer": "FLAUNT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Put an end to, calm", "tr": "Bastırmak", "es": "Sofocar", "pt": "Sufocar", "fr": "Étouffer, calmer", "de": "Unterdrücken", "it": "Sedare"}, "answer": "QUELL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Quiet and calm", "tr": "Huzur dolu", "es": "Plácido", "pt": "Tranquilo", "fr": "Tranquille", "de": "Friedvoll", "it": "Tranquillo"}, "answer": "TRANQUIL", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Full of clever tricks", "tr": "Cin fikirli", "es": "Astuto", "pt": "Astuto", "fr": "Malin, rusé", "de": "Gerissen", "it": "Astuto"}, "answer": "WILY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Safe place", "tr": "Güvenli yer", "es": "Refugio", "pt": "Refúgio", "fr": "Refuge", "de": "Zufluchtsort", "it": "Rifugio"}, "answer": "HAVEN", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}

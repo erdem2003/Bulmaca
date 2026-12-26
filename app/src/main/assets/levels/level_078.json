@@ -1,20 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 78,
-  "difficulty": 3,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Air going in and out", "tr": "Nefes", "es": "Aliento", "pt": "Fôlego", "fr": "Souffle", "de": "Atem", "it": "Respiro"}, "answer": "BREATH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Clothes for a girl", "tr": "Elbise", "es": "Vestido", "pt": "Vestido", "fr": "Robe", "de": "Kleid", "it": "Vestito"}, "picture": "👗", "answer": "DRESS", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Sea animal that barks", "tr": "Fok", "es": "Foca", "pt": "Foca", "fr": "Phoque", "de": "Robbe", "it": "Foca"}, "answer": "SEAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "Tree with needles", "tr": "Çam", "es": "Pino", "pt": "Pinheiro", "fr": "Pin", "de": "Kiefer", "it": "Pino"}, "answer": "PINE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "Staying steady without falling", "tr": "Denge", "es": "Equilibrio", "pt": "Equilíbrio", "fr": "Équilibre", "de": "Gleichgewicht", "it": "Equilibrio"}, "answer": "BALANCE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Round shape", "tr": "Daire", "es": "Círculo", "pt": "Círculo", "fr": "Cercle", "de": "Kreis", "it": "Cerchio"}, "picture": "⭕", "answer": "CIRCLE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w07", "clues": {"en": "Words that end with the same sound", "tr": "Kafiye", "es": "Rima", "pt": "Rima", "fr": "Rime", "de": "Reim", "it": "Rima"}, "answer": "RHYME", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w08", "clues": {"en": "Having good luck", "tr": "Şanslı", "es": "Afortunado", "pt": "Sortudo", "fr": "Chanceux", "de": "Glückspilz", "it": "Fortunato"}, "answer": "LUCKY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
-    {"id": "w09", "clues": {"en": "Push off the ground with your legs", "tr": "Zıplamak", "es": "Saltar", "pt": "Pular", "fr": "Sauter", "de": "Springen", "it": "Saltare"}, "answer": "JUMP", "direction": "DOWN", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w10", "clues": {"en": "Not easy to notice", "tr": "Belli belirsiz", "es": "Sutil", "pt": "Sutil", "fr": "Subtil", "de": "Subtil", "it": "Sottile"}, "answer": "SUBTLE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w11", "clues": {"en": "Machine that puts words on paper", "tr": "Yazıcı", "es": "Impresora", "pt": "Impressora", "fr": "Imprimante", "de": "Drucker", "it": "Stampante"}, "picture": "🖨️", "answer": "PRINTER", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 10, "column": 1}}
+    {"id": "w01", "clues": {"en": "Day after Wednesday", "tr": "Perşembe", "es": "Jueves", "pt": "Quinta-feira", "fr": "Jeudi", "de": "Donnerstag", "it": "Giovedì"}, "answer": "THURSDAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You cross a river on it", "tr": "Köprü", "es": "Puente", "pt": "Ponte", "fr": "Pont", "de": "Brücke", "it": "Ponte"}, "picture": "🌉", "answer": "BRIDGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w03", "clues": {"en": "Pink farm animal", "tr": "Domuz", "es": "Cerdo", "pt": "Porco", "fr": "Cochon", "de": "Schwein", "it": "Maiale"}, "answer": "PIG", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "House, school or hotel", "tr": "Bina", "es": "Edificio", "pt": "Edifício", "fr": "Bâtiment", "de": "Gebäude", "it": "Edificio"}, "picture": "🏢", "answer": "BUILDING", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "Start", "tr": "Başlamak", "es": "Empezar", "pt": "Começar", "fr": "Commencer", "de": "Anfangen", "it": "Iniziare"}, "answer": "BEGIN", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w06", "clues": {"en": "Number after eight", "tr": "Dokuz", "es": "Nueve", "pt": "Nove", "fr": "Neuf", "de": "Neun", "it": "Nove"}, "answer": "NINE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w07", "clues": {"en": "Animal with wings", "tr": "Kuş", "es": "Pájaro", "pt": "Pássaro", "fr": "Oiseau", "de": "Vogel", "it": "Uccello"}, "picture": "🐦", "answer": "BIRD", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w08", "clues": {"en": "Tiny magic person with wings", "tr": "Peri", "es": "Hada", "pt": "Fada", "fr": "Fée", "de": "Fee", "it": "Fata"}, "answer": "FAIRY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Use your eyes", "tr": "Görmek", "es": "Ver", "pt": "Ver", "fr": "Voir", "de": "Mit den Augen merken", "it": "Vedere"}, "answer": "SEE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 4}, "startPosition": {"row": 7, "column": 5}}
   ]
 }

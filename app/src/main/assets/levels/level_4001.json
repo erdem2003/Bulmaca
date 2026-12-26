@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "id": 4001,
+  "difficulty": 4,
+  "rows": 8,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Blue precious stone", "tr": "Safir", "es": "Zafiro", "pt": "Safira", "fr": "Saphir", "de": "Saphir", "it": "Zaffiro"}, "answer": "SAPPHIRE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Person who paints pictures", "tr": "Ressam", "es": "Pintor", "pt": "Pintor", "fr": "Peintre", "de": "Maler", "it": "Pittore"}, "answer": "PAINTER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Not wild, friendly to people", "tr": "Evcil", "es": "Manso", "pt": "Manso", "fr": "Apprivoisé", "de": "Zahm", "it": "Addomesticato"}, "answer": "TAME", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
+    {"id": "w04", "clues": {"en": "Place where old papers are kept", "tr": "Arşiv", "es": "Archivo", "pt": "Arquivo", "fr": "Archives", "de": "Archiv", "it": "Archivio"}, "answer": "ARCHIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Words that end with the same sound", "tr": "Kafiye", "es": "Rima", "pt": "Rima", "fr": "Rime", "de": "Reim", "it": "Rima"}, "answer": "RHYME", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "Long hair on a lion's neck", "tr": "Yele", "es": "Melena", "pt": "Juba", "fr": "Crinière", "de": "Mähne", "it": "Criniera"}, "answer": "MANE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "Very hard grey stone", "tr": "Granit", "es": "Granito", "pt": "Granito", "fr": "Granit", "de": "Granit", "it": "Granito"}, "answer": "GRANITE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
+  ]
+}

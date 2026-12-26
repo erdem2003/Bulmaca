@@ -26,7 +26,7 @@ import com.crosspaw.app.presentation.splash.rememberSplashSound
 
 /**
  * Entry point. Flow: system splash, then the animated [SplashScreen], whose closing tiles open onto home.
- * Home shows the level map; the events and shop tabs are empty until their designs are approved.
+ * Home shows the city cards.
  */
 class MainActivity : ComponentActivity() {
     /** Home is composed; the system splash stays until then. */

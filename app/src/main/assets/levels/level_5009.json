@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 5009,
+  "difficulty": 5,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Using very few words", "tr": "Az ve kısa sözlü", "es": "Escueto", "pt": "Lacônico", "fr": "Laconique", "de": "Wortkarg", "it": "Laconico"}, "answer": "TERSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Extremely serious", "tr": "Vahim", "es": "Gravísimo", "pt": "Gravíssimo", "fr": "Catastrophique", "de": "Verheerend", "it": "Gravissimo"}, "answer": "DIRE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Grow very well", "tr": "Gelişmek", "es": "Florecer", "pt": "Florescer", "fr": "S'épanouir", "de": "Gedeihen", "it": "Prosperare"}, "answer": "FLOURISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Strong feeling of excitement", "tr": "Heyecan", "es": "Emoción", "pt": "Emoção", "fr": "Frisson", "de": "Nervenkitzel", "it": "Brivido"}, "answer": "THRILL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Full of thanks", "tr": "Minnettar", "es": "Agradecido", "pt": "Grato", "fr": "Reconnaissant", "de": "Dankbar", "it": "Grato"}, "answer": "GRATEFUL", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Very keen", "tr": "Hevesli, tutkun", "es": "Entusiasta", "pt": "Entusiasta", "fr": "Passionné", "de": "Begeistert", "it": "Appassionato"}, "answer": "AVID", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w07", "clues": {"en": "Become less strong", "tr": "Hafiflemek", "es": "Amainar", "pt": "Amainar", "fr": "Faiblir", "de": "Nachlassen", "it": "Attenuarsi"}, "answer": "ABATE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w08", "clues": {"en": "Cause of trouble", "tr": "Baş belası", "es": "Pesadilla", "pt": "Tormento", "fr": "Fléau", "de": "Plage", "it": "Rovina"}, "answer": "BANE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w09", "clues": {"en": "Confident style", "tr": "Gösterişli tarz", "es": "Estilo y garbo", "pt": "Estilo e brio", "fr": "Style et brio", "de": "Schwungvoller Stil", "it": "Stile e brio"}, "answer": "PANACHE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w10", "clues": {"en": "Very calm and peaceful", "tr": "Dingin", "es": "Sereno", "pt": "Sereno", "fr": "Serein", "de": "Gelassen", "it": "Sereno"}, "answer": "SERENE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

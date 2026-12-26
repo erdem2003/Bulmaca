@@ -1,19 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 22,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "It gives food a strong taste", "tr": "Baharat", "es": "Especia", "pt": "Tempero", "fr": "Épice", "de": "Gewürz", "it": "Spezia"}, "answer": "SPICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Wish to eat", "tr": "İştah", "es": "Apetito", "pt": "Apetite", "fr": "Appétit", "de": "Appetit", "it": "Appetito"}, "answer": "APPETITE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Get money for work", "tr": "Kazanmak", "es": "Ganar", "pt": "Ganhar", "fr": "Gagner", "de": "Verdienen", "it": "Guadagnare"}, "answer": "EARN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "Shiny grey metal", "tr": "Gümüş", "es": "Plata", "pt": "Prata", "fr": "Argent", "de": "Silber", "it": "Argento"}, "answer": "SILVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w05", "clues": {"en": "Group of travellers with camels", "tr": "Kervan", "es": "Caravana", "pt": "Caravana", "fr": "Caravane", "de": "Karawane", "it": "Carovana"}, "answer": "CARAVAN", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "Big wide smile", "tr": "Sırıtmak", "es": "Sonreír", "pt": "Sorrir", "fr": "Sourire", "de": "Grinsen", "it": "Sogghignare"}, "picture": "😁", "answer": "GRIN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
-    {"id": "w07", "clues": {"en": "1 + 1", "tr": "1 + 1", "es": "1 + 1", "pt": "1 + 1", "fr": "1 + 1", "de": "1 + 1", "it": "1 + 1"}, "answer": "TWO", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Round dish for soup", "tr": "Kase", "es": "Cuenco", "pt": "Tigela", "fr": "Bol", "de": "Schüssel", "it": "Ciotola"}, "picture": "🥣", "answer": "BOWL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w09", "clues": {"en": "It makes paper stick", "tr": "Yapıştırıcı", "es": "Pegamento", "pt": "Cola", "fr": "Colle", "de": "Kleber", "it": "Colla"}, "answer": "GLUE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}},
-    {"id": "w10", "clues": {"en": "What you do at night", "tr": "Uyumak", "es": "Dormir", "pt": "Dormir", "fr": "Dormir", "de": "Schlafen", "it": "Dormire"}, "answer": "SLEEP", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}}
+    {"id": "w01", "clues": {"en": "Not long or tall", "tr": "Kısa", "es": "Corto", "pt": "Curto", "fr": "Court", "de": "Kurz", "it": "Corto"}, "answer": "SHORT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Not pretty", "tr": "Çirkin", "es": "Feo", "pt": "Feio", "fr": "Laid", "de": "Hässlich", "it": "Brutto"}, "answer": "UGLY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Full of light", "tr": "Parlak", "es": "Brillante", "pt": "Brilhante", "fr": "Lumineux", "de": "Hell", "it": "Luminoso"}, "answer": "BRIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Person who sings", "tr": "Şarkıcı", "es": "Cantante", "pt": "Cantor", "fr": "Chanteur", "de": "Sänger", "it": "Cantante"}, "answer": "SINGER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Fun thing in your free time", "tr": "Boş zaman uğraşı", "es": "Afición", "pt": "Passatempo", "fr": "Passe-temps", "de": "Freizeitspaß", "it": "Passatempo"}, "answer": "HOBBY", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Not the front", "tr": "Arka, sırt", "es": "Espalda", "pt": "Costas", "fr": "Dos", "de": "Rücken", "it": "Schiena"}, "answer": "BACK", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Paper you need to get on a train", "tr": "Bilet", "es": "Billete", "pt": "Bilhete", "fr": "Billet", "de": "Fahrkarte", "it": "Biglietto"}, "picture": "🎫", "answer": "TICKET", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}}
   ]
 }

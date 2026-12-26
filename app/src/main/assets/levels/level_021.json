@@ -1,18 +1,15 @@
 {
   "schemaVersion": 2,
   "id": 21,
-  "difficulty": 2,
-  "rows": 8,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 6,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Think something is true", "tr": "İnanmak", "es": "Creer", "pt": "Acreditar", "fr": "Croire", "de": "Glauben", "it": "Credere"}, "answer": "BELIEVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Person in charge of a ship", "tr": "Kaptan", "es": "Capitán", "pt": "Capitão", "fr": "Capitaine", "de": "Kapitän", "it": "Capitano"}, "answer": "CAPTAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "White ball found in a shell", "tr": "İnci", "es": "Perla", "pt": "Pérola", "fr": "Perle", "de": "Perle", "it": "Perla"}, "answer": "PEARL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "Warm cover for your bed", "tr": "Battaniye", "es": "Manta", "pt": "Cobertor", "fr": "Couverture", "de": "Decke", "it": "Coperta"}, "answer": "BLANKET", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Thin pipe you blow to make music", "tr": "Flüt", "es": "Flauta", "pt": "Flauta", "fr": "Flûte", "de": "Flöte", "it": "Flauto"}, "answer": "FLUTE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Hill of sand", "tr": "Kum tepesi", "es": "Duna", "pt": "Duna", "fr": "Dune", "de": "Düne", "it": "Duna"}, "answer": "DUNE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w07", "clues": {"en": "Not young", "tr": "Yaşlı", "es": "Viejo", "pt": "Velho", "fr": "Vieux", "de": "Alt", "it": "Vecchio"}, "answer": "OLD", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 4, "column": 5}},
-    {"id": "w08", "clues": {"en": "You bake bread in it", "tr": "Fırın", "es": "Horno", "pt": "Forno", "fr": "Four", "de": "Ofen", "it": "Forno"}, "answer": "OVEN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w09", "clues": {"en": "Water that rolls onto the beach", "tr": "Dalga", "es": "Ola", "pt": "Onda", "fr": "Vague", "de": "Welle", "it": "Onda"}, "picture": "🌊", "answer": "WAVE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 7, "column": 4}}
+    {"id": "w01", "clues": {"en": "What you do at night", "tr": "Uyumak", "es": "Dormir", "pt": "Dormir", "fr": "Dormir", "de": "Schlafen", "it": "Dormire"}, "answer": "SLEEP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Person who brings food in a restaurant", "tr": "Garson", "es": "Camarero", "pt": "Garçom", "fr": "Serveur", "de": "Kellner", "it": "Cameriere"}, "answer": "WAITER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Short coat", "tr": "Ceket", "es": "Chaqueta", "pt": "Jaqueta", "fr": "Veste", "de": "Jacke", "it": "Giacca"}, "answer": "JACKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Not go away", "tr": "Kalmak", "es": "Quedarse", "pt": "Ficar", "fr": "Rester", "de": "Bleiben", "it": "Restare"}, "answer": "STAY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Place to sit in a car", "tr": "Koltuk", "es": "Asiento", "pt": "Assento", "fr": "Siège", "de": "Sitz", "it": "Sedile"}, "picture": "💺", "answer": "SEAT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Mother or father", "tr": "Anne ya da baba", "es": "Padre o madre", "pt": "Pai ou mãe", "fr": "Père ou mère", "de": "Mutter oder Vater", "it": "Genitore"}, "answer": "PARENT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}}
   ]
 }

@@ -2,15 +2,13 @@
   "schemaVersion": 2,
   "id": 2,
   "difficulty": 1,
-  "rows": 6,
+  "rows": 5,
   "columns": 6,
   "words": [
-    {"id": "w01", "clues": {"en": "It flies in the sky", "tr": "Uçak", "es": "Avión", "pt": "Avião", "fr": "Avion", "de": "Flugzeug", "it": "Aereo"}, "picture": "✈️", "answer": "PLANE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Water from clouds", "tr": "Yağmur", "es": "Lluvia", "pt": "Chuva", "fr": "Pluie", "de": "Regen", "it": "Pioggia"}, "picture": "🌧️", "answer": "RAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "9 + 1", "tr": "9 + 1", "es": "9 + 1", "pt": "9 + 1", "fr": "9 + 1", "de": "9 + 1", "it": "9 + 1"}, "answer": "TEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "You put food on it", "tr": "Tabak", "es": "Plato", "pt": "Prato", "fr": "Assiette", "de": "Teller", "it": "Piatto"}, "answer": "PLATE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Hot drink from leaves", "tr": "Çay (içecek)", "es": "Té", "pt": "Chá", "fr": "Thé", "de": "Tee", "it": "Tè"}, "answer": "TEA", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
-    {"id": "w06", "clues": {"en": "Your mother's sister", "tr": "Teyze", "es": "Tía", "pt": "Tia", "fr": "Tante", "de": "Tante", "it": "Zia"}, "answer": "AUNT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w07", "clues": {"en": "It has four wheels", "tr": "Araba", "es": "Coche", "pt": "Carro", "fr": "Voiture", "de": "Auto", "it": "Macchina"}, "picture": "🚗", "answer": "CAR", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}}
+    {"id": "w01", "clues": {"en": "You wash your body in it", "tr": "Küvet, banyo", "es": "Bañera", "pt": "Banheira", "fr": "Bain", "de": "Badewanne", "it": "Vasca da bagno"}, "picture": "🛁", "answer": "BATH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Make a happy sound", "tr": "Gülmek", "es": "Reír", "pt": "Rir", "fr": "Rire", "de": "Lachen", "it": "Ridere"}, "picture": "😂", "answer": "LAUGH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "It has buttons", "tr": "Gömlek", "es": "Camisa", "pt": "Camisa", "fr": "Chemise", "de": "Hemd", "it": "Camicia"}, "answer": "SHIRT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Sand next to the sea", "tr": "Plaj", "es": "Playa", "pt": "Praia", "fr": "Plage", "de": "Strand", "it": "Spiaggia"}, "picture": "🏖️", "answer": "BEACH", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Big cat with stripes", "tr": "Kaplan", "es": "Tigre", "pt": "Tigre", "fr": "Tigre", "de": "Großkatze mit Streifen", "it": "Tigre"}, "answer": "TIGER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}}
   ]
 }

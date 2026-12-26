@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 3007,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Flat with no bumps", "tr": "Pürüzsüz", "es": "Liso", "pt": "Liso", "fr": "Lisse", "de": "Glatt", "it": "Liscio"}, "answer": "SMOOTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Hand movement that shows a meaning", "tr": "Jest", "es": "Gesto", "pt": "Gesto", "fr": "Geste", "de": "Geste", "it": "Gesto"}, "answer": "GESTURE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Time when the day gets dark", "tr": "Alacakaranlık", "es": "Anochecer", "pt": "Anoitecer", "fr": "Crépuscule", "de": "Abenddämmerung", "it": "Crepuscolo"}, "answer": "DUSK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Cook in hot oil", "tr": "Kızartmak", "es": "Freír", "pt": "Fritar", "fr": "Frire", "de": "Braten", "it": "Friggere"}, "answer": "FRY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Thin in a nice way", "tr": "İnce", "es": "Esbelto", "pt": "Esbelto", "fr": "Svelte", "de": "Schlank", "it": "Snello"}, "answer": "SLENDER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Competition", "tr": "Yarışma", "es": "Concurso", "pt": "Concurso", "fr": "Concours", "de": "Wettbewerb", "it": "Concorso"}, "answer": "CONTEST", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Bend paper in half", "tr": "Katlamak", "es": "Doblar", "pt": "Dobrar", "fr": "Plier", "de": "Falten", "it": "Piegare"}, "answer": "FOLD", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w08", "clues": {"en": "Happy and bright", "tr": "Neşeli", "es": "Alegre", "pt": "Alegre", "fr": "Joyeux", "de": "Fröhlich", "it": "Allegro"}, "answer": "CHEERFUL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Thick cloud near the ground", "tr": "Sis", "es": "Niebla", "pt": "Neblina", "fr": "Brouillard", "de": "Nebel", "it": "Nebbia"}, "answer": "FOG", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w10", "clues": {"en": "It keeps food cold", "tr": "Buzdolabı", "es": "Nevera", "pt": "Geladeira", "fr": "Frigo", "de": "Kühlschrank", "it": "Frigorifero"}, "answer": "FRIDGE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

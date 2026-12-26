@@ -1,19 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 53,
-  "difficulty": 4,
-  "rows": 11,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Colors in the sky after rain", "tr": "Gökkuşağı", "es": "Arcoíris", "pt": "Arco-íris", "fr": "Arc-en-ciel", "de": "Regenbogen", "it": "Arcobaleno"}, "picture": "🌈", "answer": "RAINBOW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Feeling of being proud", "tr": "Gurur", "es": "Orgullo", "pt": "Orgulho", "fr": "Fierté", "de": "Stolz", "it": "Orgoglio"}, "answer": "PRIDE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w03", "clues": {"en": "Something you remember", "tr": "Anı", "es": "Recuerdo", "pt": "Lembrança", "fr": "Souvenir", "de": "Erinnerung", "it": "Ricordo"}, "answer": "MEMORY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w04", "clues": {"en": "Person who makes the rules in a match", "tr": "Hakem", "es": "Árbitro", "pt": "Árbitro", "fr": "Arbitre", "de": "Schiedsrichter", "it": "Arbitro"}, "answer": "REFEREE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Person who designs machines", "tr": "Mühendis", "es": "Ingeniero", "pt": "Engenheiro", "fr": "Ingénieur", "de": "Ingenieur", "it": "Ingegnere"}, "answer": "ENGINEER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w06", "clues": {"en": "Place where planes land", "tr": "Havalimanı", "es": "Aeropuerto", "pt": "Aeroporto", "fr": "Aéroport", "de": "Flughafen", "it": "Aeroporto"}, "answer": "AIRPORT", "direction": "DOWN", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w07", "clues": {"en": "It always points north", "tr": "Pusula", "es": "Brújula", "pt": "Bússola", "fr": "Boussole", "de": "Kompass", "it": "Bussola"}, "picture": "🧭", "answer": "COMPASS", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Smell very bad", "tr": "Kokmak", "es": "Apestar", "pt": "Feder", "fr": "Puer", "de": "Stinken", "it": "Puzzare"}, "answer": "STINK", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
-    {"id": "w09", "clues": {"en": "Do what you are told", "tr": "İtaat etmek", "es": "Obedecer", "pt": "Obedecer", "fr": "Obéir", "de": "Gehorchen", "it": "Obbedire"}, "answer": "OBEY", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 7, "column": 7}},
-    {"id": "w10", "clues": {"en": "How far it is", "tr": "Mesafe", "es": "Distancia", "pt": "Distância", "fr": "Distance", "de": "Entfernung", "it": "Distanza"}, "answer": "DISTANCE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+    {"id": "w01", "clues": {"en": "Group of students", "tr": "Sınıf", "es": "Grupo de alumnos", "pt": "Turma", "fr": "Groupe d'élèves", "de": "Schulgruppe", "it": "Gruppo di studenti"}, "answer": "CLASS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Below", "tr": "Altında", "es": "Debajo de", "pt": "Embaixo de", "fr": "Sous", "de": "Unter", "it": "Sotto"}, "answer": "UNDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Move fast, no time", "tr": "Acele etmek", "es": "Darse prisa", "pt": "Apressar-se", "fr": "Se dépêcher", "de": "Sich beeilen", "it": "Sbrigarsi"}, "answer": "HURRY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Long soft seat", "tr": "Kanepe", "es": "Asiento largo y blando", "pt": "Assento longo e macio", "fr": "Canapé", "de": "Weiches Möbel zum Sitzen", "it": "Divano"}, "picture": "🛋️", "answer": "COUCH", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "It is at the end of your arm", "tr": "El", "es": "Mano", "pt": "Mão", "fr": "Main", "de": "Sie hat fünf Finger", "it": "Mano"}, "picture": "✋", "answer": "HAND", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Color of a tomato", "tr": "Kırmızı", "es": "Rojo", "pt": "Vermelho", "fr": "Rouge", "de": "Rot", "it": "Rosso"}, "answer": "RED", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w07", "clues": {"en": "You say it after a mistake", "tr": "Üzgünüm, özür", "es": "Perdón", "pt": "Desculpe", "fr": "Désolé", "de": "Entschuldigung", "it": "Scusa"}, "answer": "SORRY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "This day", "tr": "Bugün", "es": "Hoy", "pt": "Hoje", "fr": "Aujourd'hui", "de": "Heute", "it": "Oggi"}, "answer": "TODAY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

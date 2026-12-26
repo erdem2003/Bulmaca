@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 4007,
+  "difficulty": 4,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Smoke goes up through it", "tr": "Baca", "es": "Chimenea", "pt": "Chaminé", "fr": "Cheminée", "de": "Schornstein", "it": "Camino"}, "answer": "CHIMNEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "A king's special chair", "tr": "Taht", "es": "Trono", "pt": "Trono", "fr": "Trône", "de": "Thron", "it": "Trono"}, "answer": "THRONE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Fly high into the sky", "tr": "Süzülerek yükselmek", "es": "Elevarse", "pt": "Elevar-se", "fr": "S'envoler", "de": "Emporsteigen", "it": "Innalzarsi"}, "answer": "SOAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Green precious stone", "tr": "Zümrüt", "es": "Esmeralda", "pt": "Esmeralda", "fr": "Émeraude", "de": "Smaragd", "it": "Smeraldo"}, "answer": "EMERALD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "Person in charge", "tr": "Lider", "es": "Líder", "pt": "Líder", "fr": "Chef", "de": "Anführer", "it": "Capo"}, "answer": "LEADER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "Come out into view", "tr": "Belirmek", "es": "Emerger", "pt": "Emergir", "fr": "Émerger", "de": "Auftauchen", "it": "Emergere"}, "answer": "EMERGE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Put under the ground", "tr": "Gömmek", "es": "Enterrar", "pt": "Enterrar", "fr": "Enterrer", "de": "Vergraben", "it": "Seppellire"}, "answer": "BURY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Hug warmly", "tr": "Kucaklamak", "es": "Abrazar", "pt": "Abraçar", "fr": "Étreindre", "de": "Umarmen", "it": "Abbracciare"}, "picture": "🤗", "answer": "EMBRACE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "Red precious stone", "tr": "Yakut", "es": "Rubí", "pt": "Rubi", "fr": "Rubis", "de": "Rubin", "it": "Rubino"}, "answer": "RUBY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

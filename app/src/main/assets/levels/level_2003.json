@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 2003,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Soft thick part of a bed", "tr": "Şilte", "es": "Colchón", "pt": "Colchão", "fr": "Matelas", "de": "Matratze", "it": "Materasso"}, "answer": "MATTRESS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Move to music", "tr": "Dans", "es": "Baile", "pt": "Dança", "fr": "Danse", "de": "Tanz", "it": "Ballo"}, "picture": "💃", "answer": "DANCE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Cloth that covers a window", "tr": "Perde", "es": "Cortina", "pt": "Cortina", "fr": "Rideau", "de": "Vorhang", "it": "Tendina"}, "answer": "CURTAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Where the sun goes down", "tr": "Batı", "es": "Oeste", "pt": "Oeste", "fr": "Ouest", "de": "Westen", "it": "Ovest"}, "answer": "WEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w05", "clues": {"en": "Light, soft wind", "tr": "Esinti", "es": "Brisa", "pt": "Brisa", "fr": "Brise", "de": "Brise", "it": "Brezza"}, "answer": "BREEZE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w06", "clues": {"en": "Mix with a spoon", "tr": "Karıştırmak", "es": "Remover", "pt": "Mexer", "fr": "Remuer", "de": "Umrühren", "it": "Mescolare"}, "answer": "STIR", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "It makes honey", "tr": "Arı", "es": "Abeja", "pt": "Abelha", "fr": "Abeille", "de": "Biene", "it": "Ape"}, "picture": "🐝", "answer": "BEE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w08", "clues": {"en": "It rubs out pencil marks", "tr": "Silgi", "es": "Goma", "pt": "Borracha", "fr": "Gomme", "de": "Radiergummi", "it": "Gomma"}, "answer": "ERASER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "Person who sings", "tr": "Şarkıcı", "es": "Cantante", "pt": "Cantor", "fr": "Chanteur", "de": "Sänger", "it": "Cantante"}, "answer": "SINGER", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}

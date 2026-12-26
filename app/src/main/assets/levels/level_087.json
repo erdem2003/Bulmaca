@@ -1,20 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 87,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Twelve o'clock at night", "tr": "Gece yarısı", "es": "Medianoche", "pt": "Meia-noite", "fr": "Minuit", "de": "Mitternacht", "it": "Mezzanotte"}, "picture": "🕛", "answer": "MIDNIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Be first in a game", "tr": "Yenmek", "es": "Vencer", "pt": "Vencer", "fr": "Remporter", "de": "Gewinnen", "it": "Vincere"}, "answer": "WIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "Front of your body", "tr": "Göğüs", "es": "Pecho", "pt": "Peito", "fr": "Poitrine", "de": "Brust", "it": "Petto"}, "answer": "CHEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w04", "clues": {"en": "Highest point", "tr": "En yüksek nokta", "es": "Cúspide", "pt": "Pináculo", "fr": "Apogée", "de": "Höhepunkt", "it": "Apice"}, "answer": "PINNACLE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w05", "clues": {"en": "Run after", "tr": "Kovalamak", "es": "Perseguir", "pt": "Perseguir", "fr": "Poursuivre", "de": "Jagen", "it": "Inseguire"}, "answer": "CHASE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
-    {"id": "w06", "clues": {"en": "Hard to find, not enough", "tr": "Kıt", "es": "Escaso", "pt": "Escasso", "fr": "Insuffisant", "de": "Knapp", "it": "Scarso"}, "answer": "SCARCE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w07", "clues": {"en": "Talk about a topic", "tr": "Görüşmek", "es": "Debatir", "pt": "Debater", "fr": "Discuter", "de": "Besprechen", "it": "Discutere"}, "answer": "DISCUSS", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "Power to move or work", "tr": "Enerji", "es": "Energía", "pt": "Energia", "fr": "Énergie", "de": "Energie", "it": "Energia"}, "picture": "⚡", "answer": "ENERGY", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
-    {"id": "w09", "clues": {"en": "Give part to others", "tr": "Paylaşmak", "es": "Compartir", "pt": "Compartilhar", "fr": "Partager", "de": "Teilen", "it": "Condividere"}, "answer": "SHARE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w10", "clues": {"en": "Person in charge", "tr": "Lider", "es": "Líder", "pt": "Líder", "fr": "Chef", "de": "Anführer", "it": "Capo"}, "answer": "LEADER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 9, "column": 2}},
-    {"id": "w11", "clues": {"en": "Old and worn out", "tr": "Eski püskü", "es": "Raído", "pt": "Surrado", "fr": "Miteux", "de": "Schäbig", "it": "Malandato"}, "answer": "SHABBY", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 2}, "startPosition": {"row": 11, "column": 2}}
+    {"id": "w01", "clues": {"en": "Does not like to work", "tr": "Tembel", "es": "Perezoso", "pt": "Preguiçoso", "fr": "Paresseux", "de": "Träge", "it": "Pigro"}, "answer": "LAZY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "With many rules", "tr": "Sert, kuralcı", "es": "Severo", "pt": "Rigoroso", "fr": "Sévère", "de": "Streng", "it": "Severo"}, "answer": "STRICT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Old building for prayer", "tr": "Tapınak", "es": "Templo", "pt": "Templo", "fr": "Lieu de prière antique", "de": "Tempel", "it": "Tempio"}, "answer": "TEMPLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Small", "tr": "Küçük, ufak", "es": "Pequeño", "pt": "Pequeno", "fr": "Petit", "de": "Klein", "it": "Piccolo"}, "answer": "LITTLE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Road in a town", "tr": "Sokak", "es": "Calle", "pt": "Rua", "fr": "Rue", "de": "Straße", "it": "Via"}, "answer": "STREET", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w06", "clues": {"en": "Part of a house", "tr": "Oda", "es": "Habitación", "pt": "Quarto, sala", "fr": "Pièce", "de": "Zimmer", "it": "Stanza"}, "answer": "ROOM", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w07", "clues": {"en": "A clock shows it", "tr": "Zaman", "es": "Tiempo", "pt": "Tempo", "fr": "Temps", "de": "Zeit", "it": "Tempo"}, "picture": "⏰", "answer": "TIME", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w08", "clues": {"en": "Place where you buy things", "tr": "Dükkan", "es": "Tienda", "pt": "Loja", "fr": "Magasin", "de": "Laden", "it": "Negozio"}, "answer": "SHOP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Picture from a camera", "tr": "Çekilen resim", "es": "La haces con la cámara", "pt": "Imagem da câmera", "fr": "Image prise avec un appareil", "de": "Bild aus der Kamera", "it": "Scatto della macchina"}, "picture": "📷", "answer": "PHOTO", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "Not stay still", "tr": "Hareket etmek", "es": "Moverse", "pt": "Mexer-se", "fr": "Bouger", "de": "Sich bewegen", "it": "Muoversi"}, "answer": "MOVE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 3}, "startPosition": {"row": 8, "column": 4}}
   ]
 }

@@ -1,18 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 13,
-  "difficulty": 3,
-  "rows": 9,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Making no sound", "tr": "Sessiz", "es": "Silencioso", "pt": "Silencioso", "fr": "Silencieux", "de": "Still", "it": "Silenzioso"}, "answer": "SILENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Loud noise in a storm", "tr": "Gök gürültüsü", "es": "Trueno", "pt": "Trovão", "fr": "Tonnerre", "de": "Donner", "it": "Tuono"}, "answer": "THUNDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "Farm animal with a beard", "tr": "Keçi", "es": "Cabra", "pt": "Cabra", "fr": "Chèvre", "de": "Ziege", "it": "Capra"}, "picture": "🐐", "answer": "GOAT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Small animal covered in spikes", "tr": "Kirpi", "es": "Erizo", "pt": "Ouriço", "fr": "Hérisson", "de": "Igel", "it": "Riccio"}, "picture": "🦔", "answer": "HEDGEHOG", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w05", "clues": {"en": "Earth and Mars are two of them", "tr": "Gezegen", "es": "Planeta", "pt": "Planeta", "fr": "Planète", "de": "Planet", "it": "Pianeta"}, "answer": "PLANET", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Middle of your leg", "tr": "Diz", "es": "Rodilla", "pt": "Joelho", "fr": "Genou", "de": "Knie", "it": "Ginocchio"}, "answer": "KNEE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w07", "clues": {"en": "Time when the sun comes up", "tr": "Şafak", "es": "Amanecer", "pt": "Amanhecer", "fr": "Aube", "de": "Morgengrauen", "it": "Alba"}, "picture": "🌅", "answer": "DAWN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w08", "clues": {"en": "Arrive at a place", "tr": "Ulaşmak", "es": "Alcanzar", "pt": "Alcançar", "fr": "Atteindre", "de": "Erreichen", "it": "Raggiungere"}, "answer": "REACH", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
-    {"id": "w09", "clues": {"en": "Happening very quickly", "tr": "Ani", "es": "Repentino", "pt": "Repentino", "fr": "Soudain", "de": "Plötzlich", "it": "Improvviso"}, "answer": "SUDDEN", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+    {"id": "w01", "clues": {"en": "Lunch on the grass", "tr": "Piknik", "es": "Comida en el campo", "pt": "Refeição no parque", "fr": "Repas sur l'herbe", "de": "Essen im Grünen", "it": "Pranzo sul prato"}, "picture": "🧺", "answer": "PICNIC", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "One of two equal parts", "tr": "Yarım", "es": "Mitad", "pt": "Metade", "fr": "Moitié", "de": "Die Hälfte", "it": "Metà"}, "answer": "HALF", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Very short time", "tr": "An", "es": "Instante", "pt": "Instante", "fr": "Instant", "de": "Augenblick", "it": "Attimo"}, "answer": "MOMENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Vegetable you make chips from", "tr": "Patates", "es": "Patata", "pt": "Batata", "fr": "Pomme de terre", "de": "Kartoffel", "it": "Patata"}, "answer": "POTATO", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Very quick", "tr": "Hızlı", "es": "Veloz", "pt": "Rápido", "fr": "Vite", "de": "Schnell", "it": "Veloce"}, "answer": "FAST", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w06", "clues": {"en": "Hot black drink", "tr": "Kahve", "es": "Bebida negra y caliente", "pt": "Bebida preta e quente", "fr": "Boisson noire et chaude", "de": "Kaffee", "it": "Bevanda nera e calda"}, "picture": "☕", "answer": "COFFEE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Before all others", "tr": "Birinci", "es": "Primero", "pt": "Primeiro", "fr": "Premier", "de": "Erster", "it": "Primo"}, "picture": "🥇", "answer": "FIRST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}}
   ]
 }

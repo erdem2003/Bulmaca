@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 3005,
+  "difficulty": 3,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Tell everyone officially", "tr": "Duyurmak", "es": "Anunciar", "pt": "Anunciar", "fr": "Annoncer", "de": "Ankündigen", "it": "Annunciare"}, "answer": "ANNOUNCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Without end", "tr": "Sonsuz", "es": "Infinito", "pt": "Infinito", "fr": "Infini", "de": "Unendlich", "it": "Infinito"}, "picture": "♾️", "answer": "INFINITE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Home of bees", "tr": "Kovan", "es": "Colmena", "pt": "Colmeia", "fr": "Ruche", "de": "Bienenstock", "it": "Alveare"}, "answer": "HIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Present", "tr": "Hediye", "es": "Regalo", "pt": "Presente", "fr": "Cadeau", "de": "Geschenk", "it": "Regalo"}, "picture": "🎁", "answer": "GIFT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Say no politely", "tr": "Reddetmek", "es": "Rechazar", "pt": "Recusar", "fr": "Décliner", "de": "Ablehnen", "it": "Declinare"}, "answer": "DECLINE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Always tells the truth", "tr": "Dürüst", "es": "Sincero, no miente", "pt": "Não mente", "fr": "Ne ment pas", "de": "Ehrlich", "it": "Non dice bugie"}, "answer": "HONEST", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Raised floor in a theatre", "tr": "Sahne", "es": "Escenario", "pt": "Palco", "fr": "Scène", "de": "Bühne", "it": "Palco"}, "answer": "STAGE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w08", "clues": {"en": "Send back light, like a mirror", "tr": "Yansıtmak", "es": "Reflejar", "pt": "Refletir", "fr": "Refléter", "de": "Spiegeln", "it": "Rispecchiare"}, "answer": "REFLECT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
+  ]
+}

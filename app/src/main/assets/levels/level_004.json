@@ -1,16 +1,15 @@
 {
   "schemaVersion": 2,
   "id": 4,
-  "difficulty": 2,
-  "rows": 7,
+  "difficulty": 1,
+  "rows": 6,
   "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "You write on it", "tr": "Kâğıt", "es": "Papel", "pt": "Papel", "fr": "Feuille pour écrire", "de": "Schreibt man darauf", "it": "Carta"}, "answer": "PAPER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "A lot of people together", "tr": "Kalabalık", "es": "Multitud", "pt": "Multidão", "fr": "Foule", "de": "Menschenmenge", "it": "Folla"}, "answer": "CROWD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "The biggest sea animal", "tr": "Balina", "es": "Ballena", "pt": "Baleia", "fr": "Baleine", "de": "Wal", "it": "Balena"}, "picture": "🐋", "answer": "WHALE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
-    {"id": "w04", "clues": {"en": "Not wide", "tr": "Dar (yol)", "es": "Estrecho", "pt": "Estreito", "fr": "Étroit", "de": "Schmal", "it": "Stretto"}, "answer": "NARROW", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "You need to sleep", "tr": "Yorgun", "es": "Cansado", "pt": "Cansado", "fr": "Fatigué", "de": "Müde", "it": "Stanco"}, "answer": "TIRED", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w06", "clues": {"en": "A hen lays it", "tr": "Yumurta", "es": "Huevo", "pt": "Ovo", "fr": "Œuf", "de": "Ei", "it": "Uovo"}, "picture": "🥚", "answer": "EGG", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w07", "clues": {"en": "You need to eat", "tr": "Aç (yemek)", "es": "Con hambre", "pt": "Com fome", "fr": "Affamé", "de": "Will etwas essen", "it": "Affamato"}, "answer": "HUNGRY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
+    {"id": "w01", "clues": {"en": "How much it costs", "tr": "Fiyat", "es": "Precio", "pt": "Preço", "fr": "Ce que ça coûte", "de": "Preis", "it": "Prezzo"}, "answer": "PRICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "White shape in scary stories", "tr": "Hayalet", "es": "Fantasma", "pt": "Fantasma", "fr": "Fantôme", "de": "Gespenst", "it": "Fantasma"}, "picture": "👻", "answer": "GHOST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Drink made from fruit", "tr": "Meyve suyu", "es": "Zumo", "pt": "Suco", "fr": "Jus", "de": "Saft", "it": "Succo"}, "picture": "🧃", "answer": "JUICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "Not left", "tr": "Sağ", "es": "Derecha", "pt": "Direita", "fr": "Droite", "de": "Rechts", "it": "Destra"}, "answer": "RIGHT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "What happened today, on TV", "tr": "Haberler", "es": "Noticias", "pt": "Notícias", "fr": "Actualités", "de": "Nachrichten", "it": "Notizie"}, "picture": "📰", "answer": "NEWS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "A clock shows it", "tr": "Zaman", "es": "Tiempo", "pt": "Tempo", "fr": "Temps", "de": "Zeit", "it": "Tempo"}, "answer": "TIME", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}}
   ]
 }

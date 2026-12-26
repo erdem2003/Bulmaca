@@ -3,6 +3,10 @@
     python tools/make_levels.py            # writes app/src/main/assets/levels/level_001..010.json
     python tools/make_levels.py --report   # only prints the difficulty of the existing files
     python tools/make_levels.py --levels 11-20   # only these; words of all other files stay taken
+    python tools/make_levels.py --levels 1001-5010   # first cities of the A2..C2 tours
+
+Levels 1-100 are the A1 tour, made only from the words graded A1 in tools/a1_words.txt. The other tours start at 1001 (A2), 2001 (B1), 3001 (B2), 4001 (C1)
+and 5001 (C2), see Tour.kt. They may repeat words of the A1 tour, but not of each other.
 
 Published levels must not change once players have them, so new worlds are made with --levels.
 
@@ -10,129 +14,75 @@ Each row of PLAN fixes the grid size, the number of words and how many come from
 The generator tries many random layouts per level and keeps the one with the most crossings and
 the fewest empty cells. The same seed always gives the same files.
 """
-import argparse, json, math, random, sys
+import argparse, json, math, random, re, sys, unicodedata
 from multiprocessing import Pool
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEVELS = ROOT / 'app/src/main/assets/levels'
 LANGS = 'en tr es pt fr de it'.split()
-WEIGHT = {'A1': 1.0, 'A2': 2.0, 'B1': 3.2, 'B2': 4.4, 'C1': 5.6}
-TRIES = 3000  # layouts per level
+WEIGHT = {'A1': 1.0, 'A2': 2.0, 'B1': 3.2, 'B2': 4.4, 'C1': 5.6, 'C2': 6.8}
+TRIES = 2400  # layouts per level
 SEED = 20261215
 
 # level: rows, columns, {CEFR: words}, longest answer, difficulty label 1-5
-PLAN = {
-    1:  (5, 6, {'A1': 6}, 4, 1),
-    2:  (6, 6, {'A1': 4, 'A2': 3}, 5, 1),
-    3:  (6, 7, {'A1': 2, 'A2': 5, 'B1': 1}, 5, 1),
-    4:  (7, 7, {'A1': 1, 'A2': 5, 'B1': 3}, 6, 2),
-    5:  (6, 7, {'A1': 3, 'A2': 4, 'B1': 1}, 5, 1),    # breather
-    6:  (8, 7, {'A1': 1, 'A2': 5, 'B1': 5}, 6, 2),
-    7:  (8, 8, {'A2': 5, 'B1': 7}, 7, 2),
-    8:  (7, 8, {'A1': 1, 'A2': 5, 'B1': 4}, 6, 2),    # breather before the finale
-    9:  (9, 8, {'A2': 5, 'B1': 8}, 7, 3),
-    10: (10, 8, {'A2': 4, 'B1': 10}, 8, 3),           # end of the world
-    # World 2, autumn forest: B1 base, B2 words come in.
-    11: (8, 7, {'A2': 3, 'B1': 6}, 7, 2),              # new world starts gently
-    12: (8, 8, {'A2': 3, 'B1': 7}, 7, 2),
-    13: (9, 8, {'A2': 2, 'B1': 7, 'B2': 1}, 8, 3),
-    14: (9, 8, {'A2': 2, 'B1': 7, 'B2': 2}, 8, 3),
-    15: (7, 8, {'A2': 3, 'B1': 5, 'B2': 1}, 7, 2),     # breather
-    16: (9, 8, {'A2': 2, 'B1': 7, 'B2': 3}, 8, 3),
-    17: (10, 8, {'A2': 1, 'B1': 7, 'B2': 4}, 8, 3),
-    18: (9, 8, {'A2': 2, 'B1': 6, 'B2': 2}, 8, 3),     # breather before the finale
-    19: (10, 8, {'A2': 1, 'B1': 7, 'B2': 5}, 8, 4),
-    20: (11, 8, {'A2': 1, 'B1': 7, 'B2': 6}, 8, 4),    # end of the world
-    # World 3, tropical island. One A1 word per level helps the long words cross.
-    21: (8, 8, {'A1': 1, 'A2': 3, 'B1': 5}, 7, 2),     # new world starts gently
-    22: (9, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 2}, 8, 3),
-    23: (9, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),
-    24: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),
-    25: (8, 8, {'A1': 1, 'A2': 3, 'B1': 4, 'B2': 2}, 7, 2),    # breather
-    26: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 4}, 8, 3),
-    27: (10, 8, {'A2': 2, 'B1': 5, 'B2': 5}, 8, 4),
-    28: (9, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),    # breather before the finale
-    29: (11, 8, {'A2': 2, 'B1': 5, 'B2': 6}, 8, 4),
-    30: (11, 8, {'A2': 2, 'B1': 5, 'B2': 7}, 8, 4),            # end of the world
-    # World 4, candy land: bigger boards, more B2.
-    31: (9, 8, {'A1': 1, 'A2': 3, 'B1': 5, 'B2': 2}, 8, 3),
-    32: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),
-    33: (10, 8, {'A2': 2, 'B1': 5, 'B2': 4}, 8, 3),
-    34: (11, 8, {'A2': 2, 'B1': 5, 'B2': 5}, 8, 4),
-    35: (9, 8, {'A1': 1, 'A2': 3, 'B1': 5, 'B2': 2}, 8, 3),    # breather
-    36: (11, 8, {'A2': 2, 'B1': 5, 'B2': 6}, 8, 4),
-    37: (11, 8, {'A2': 1, 'B1': 5, 'B2': 7}, 8, 4),
-    38: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 4}, 8, 3),   # breather before the finale
-    39: (12, 8, {'A2': 1, 'B1': 6, 'B2': 7}, 8, 4),
-    40: (12, 8, {'A2': 1, 'B1': 6, 'B2': 8}, 8, 5),            # end of the world
-    # World 5, desert: the largest boards so far.
-    41: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),
-    42: (10, 8, {'A2': 2, 'B1': 5, 'B2': 4}, 8, 4),
-    43: (11, 8, {'A2': 2, 'B1': 5, 'B2': 5}, 8, 4),
-    44: (11, 8, {'A2': 1, 'B1': 5, 'B2': 6}, 8, 4),
-    45: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),   # breather
-    46: (12, 8, {'A2': 1, 'B1': 6, 'B2': 7}, 8, 4),
-    47: (12, 8, {'A2': 1, 'B1': 6, 'B2': 8}, 8, 5),
-    48: (11, 8, {'A2': 2, 'B1': 5, 'B2': 5}, 8, 4),            # breather before the finale
-    49: (12, 8, {'A2': 1, 'B1': 6, 'B2': 8}, 8, 5),
-    50: (12, 8, {'A2': 1, 'B1': 6, 'B2': 9}, 8, 5),            # end of the world
-    # World 6, volcano.
-    51: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),   # new world starts gently
-    52: (10, 8, {'A2': 1, 'B1': 5, 'B2': 4}, 8, 4),
-    53: (11, 8, {'A2': 1, 'B1': 5, 'B2': 4}, 8, 4),
-    54: (11, 8, {'A2': 1, 'B1': 5, 'B2': 4}, 8, 4),
-    55: (10, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),   # breather
-    56: (12, 8, {'A2': 1, 'B1': 5, 'B2': 4}, 8, 4),
-    57: (12, 8, {'A2': 1, 'B1': 5, 'B2': 4}, 8, 4),
-    58: (11, 8, {'A1': 1, 'A2': 2, 'B1': 5, 'B2': 3}, 8, 3),   # breather
-    59: (12, 8, {'A2': 1, 'B1': 5, 'B2': 5}, 8, 4),
-    60: (12, 8, {'A2': 1, 'B1': 5, 'B2': 5}, 8, 4),   # end of the world
-    # World 7, ice land.
-    61: (10, 8, {'A1': 1, 'A2': 2, 'B1': 4, 'B2': 4}, 8, 3),   # new world starts gently
-    62: (10, 8, {'A2': 1, 'B1': 4, 'B2': 5, 'C1': 1}, 8, 4),
-    63: (11, 8, {'A2': 1, 'B1': 4, 'B2': 5, 'C1': 1}, 8, 4),
-    64: (11, 8, {'A2': 1, 'B1': 4, 'B2': 5, 'C1': 1}, 8, 4),
-    65: (10, 8, {'A1': 1, 'A2': 2, 'B1': 4, 'B2': 4}, 8, 3),   # breather
-    66: (12, 8, {'A2': 1, 'B1': 4, 'B2': 5, 'C1': 1}, 8, 4),
-    67: (12, 8, {'A2': 1, 'B1': 4, 'B2': 5, 'C1': 1}, 8, 4),
-    68: (11, 8, {'A1': 1, 'A2': 2, 'B1': 4, 'B2': 4}, 8, 3),   # breather
-    69: (12, 8, {'A2': 1, 'B1': 4, 'B2': 6, 'C1': 1}, 8, 4),
-    70: (12, 8, {'A2': 1, 'B1': 4, 'B2': 6, 'C1': 1}, 8, 4),   # end of the world
-    # World 8, crystal cave.
-    71: (10, 8, {'A2': 2, 'B1': 4, 'B2': 4, 'C1': 1}, 8, 3),   # new world starts gently
-    72: (10, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    73: (11, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    74: (11, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    75: (10, 8, {'A2': 2, 'B1': 4, 'B2': 4, 'C1': 1}, 8, 3),   # breather
-    76: (12, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    77: (12, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    78: (11, 8, {'A2': 2, 'B1': 4, 'B2': 4, 'C1': 1}, 8, 3),   # breather
-    79: (12, 8, {'A2': 1, 'B1': 3, 'B2': 6, 'C1': 2}, 8, 5),
-    80: (12, 8, {'A2': 1, 'B1': 3, 'B2': 6, 'C1': 3}, 8, 5),   # end of the world
-    # World 9, under the sea.
-    81: (10, 8, {'A2': 2, 'B1': 3, 'B2': 5, 'C1': 1}, 8, 3),   # new world starts gently
-    82: (10, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    83: (11, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    84: (11, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    85: (10, 8, {'A2': 2, 'B1': 3, 'B2': 5, 'C1': 1}, 8, 3),   # breather
-    86: (12, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    87: (12, 8, {'A2': 1, 'B1': 3, 'B2': 5, 'C1': 2}, 8, 4),
-    88: (11, 8, {'A2': 2, 'B1': 3, 'B2': 5, 'C1': 1}, 8, 3),   # breather
-    89: (12, 8, {'A2': 1, 'B1': 3, 'B2': 6, 'C1': 2}, 8, 5),
-    90: (12, 8, {'A2': 1, 'B1': 3, 'B2': 6, 'C1': 3}, 8, 5),   # end of the world
-    # World 10, sky kingdom.
-    91: (10, 8, {'A1': 1, 'A2': 2, 'B1': 2, 'B2': 5, 'C1': 1}, 8, 3),   # new world starts gently
-    92: (10, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 5, 'C1': 3}, 8, 4),
-    93: (11, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 5, 'C1': 3}, 8, 4),
-    94: (11, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 5, 'C1': 3}, 8, 4),
-    95: (10, 8, {'A1': 1, 'A2': 2, 'B1': 2, 'B2': 5, 'C1': 1}, 8, 3),   # breather
-    96: (12, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 5, 'C1': 3}, 8, 4),
-    97: (12, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 5, 'C1': 3}, 8, 4),
-    98: (11, 8, {'A1': 1, 'A2': 2, 'B1': 2, 'B2': 5, 'C1': 1}, 8, 3),   # breather
-    99: (12, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 6, 'C1': 3}, 8, 5),
-    100: (12, 8, {'A1': 1, 'A2': 1, 'B1': 2, 'B2': 6, 'C1': 4}, 8, 5),   # end of the world
+PLAN = {}
+
+# A1 tour, levels 1-100: only words of tools/a1_words.txt. Words per board for the ten levels of a
+# city; the fifth and eighth are breathers. Boards and words grow slowly from city to city.
+A1_COUNTS = [
+    ([5, 5, 6, 6, 6, 7, 7, 7, 8, 8], range(1, 2), 5, 1),
+    ([6, 7, 7, 8, 7, 8, 8, 8, 9, 9], range(2, 4), 6, 1),
+    ([7, 8, 8, 9, 8, 9, 9, 8, 10, 10], range(4, 7), 7, 2),
+    ([8, 8, 9, 9, 8, 9, 10, 9, 10, 11], range(7, 11), 8, 2),
+]
+A1_SIZE = {5: (5, 6), 6: (6, 7), 7: (7, 7), 8: (8, 7), 9: (8, 8), 10: (9, 8), 11: (10, 8)}
+for counts, cities, longest, label in A1_COUNTS:
+    for city in cities:
+        for number, count in enumerate(counts, 1):
+            PLAN[(city - 1) * 10 + number] = (*A1_SIZE[count], {'A1': count}, longest, label)
+
+# An A1 word may come back, but only after this many other cities.
+A1_REST = 5
+# Below this many unused words the ones that have rested are allowed again.
+A1_FRESH = 170
+
+# First city of each later tour. Easier words help the words of the tour's own level cross.
+TOUR_SHAPE = [(8, 7, 8), (8, 8, 8), (8, 8, 9), (9, 8, 9), (8, 8, 8), (9, 8, 9), (9, 8, 10), (8, 8, 9), (10, 8, 10), (10, 8, 11)]
+TOUR_MIX = {  # helper words per board; the rest is the tour's own level
+    'A2': (1000, {'A1': 3}, 7, 1),
+    'B1': (2000, {'A2': 3}, 8, 2),
+    'B2': (3000, {'B1': 3}, 8, 3),
+    'C1': (4000, {'B1': 1, 'B2': 4}, 8, 4),
+    'C2': (5000, {'B2': 2, 'C1': 2}, 8, 5),
 }
+for own, (base, helpers, longest, label) in TOUR_MIX.items():
+    for number, (rows, cols, count) in enumerate(TOUR_SHAPE, 1):
+        PLAN[base + number] = (rows, cols, {**helpers, own: count - sum(helpers.values())}, longest, label)
+
+
+def a1_pool(level, bank, cities_of):
+    """Words for a level of the A1 tour. The first city takes short words that have a picture."""
+    city = (level - 1) // 10
+    words = {w for w, v in bank.items() if v[0] == 'A1' and not gives_away(w, v[1])}
+    if city == 0:
+        words = {w for w in words if bank[w][2] and len(w) <= 5}
+    fresh = {w for w in words if not cities_of.get(w)}
+    if len(fresh) < A1_FRESH and city:
+        fresh |= {w for w in words if all(abs(city - c) > A1_REST for c in cities_of.get(w, ()))}
+    return [(w, 'A1') for w in sorted(fresh)]
+
+
+def in_later_tour(level):
+    return level > 1000
+
+
+def gives_away(answer, clues):
+    """True when a clue in some language contains the answer itself (German "Magnet" for MAGNET)."""
+    def words(text):
+        plain = unicodedata.normalize('NFD', text.upper())
+        return re.split('[^A-Z]+', ''.join(c for c in plain if not unicodedata.combining(c)))
+    return any(answer in words(text) for text in clues.values())
 
 
 def load_bank():
@@ -322,18 +272,26 @@ def main():
     bank = load_bank()
     if not report_only:
         LEVELS.mkdir(parents=True, exist_ok=True)
-        used = set()
+        used = set()  # answers taken in the later tours
+        cities_of = {}  # A1 tour: answer -> cities that ask it
         for path in LEVELS.glob('level_*.json'):
             data = json.loads(path.read_text(encoding='utf-8'))
             if data['id'] not in wanted:
-                used |= {w['answer'] for w in data['words']}
+                for w in data['words']:
+                    if in_later_tour(data['id']):
+                        used.add(w['answer'])
+                    else:
+                        cities_of.setdefault(w['answer'], []).append((data['id'] - 1) // 10)
         # World by world, so adding a world never changes the ones before it.
         # Inside a world the hardest level goes first and gets first pick of the longer words.
         order = sorted(wanted, key=lambda n: ((n - 1) // 10, -n))
         with Pool() as workers:
             for level in order:
                 rows, cols, quota, longest, label = PLAN[level]
-                pool = [(w, v[0]) for w, v in bank.items() if w not in used]
+                if in_later_tour(level):
+                    pool = [(w, v[0]) for w, v in bank.items() if w not in used and not gives_away(w, v[1])]
+                else:
+                    pool = a1_pool(level, bank, cities_of)
                 quota = dict(quota)
                 while True:
                     jobs = ((SEED + level * 100_000 + i, rows, cols, quota, longest, pool) for i in range(TRIES))
@@ -347,7 +305,11 @@ def main():
                     if sum(quota.values()) < 4:
                         sys.exit(f'No layout for level {level}')
                 words = max(found, key=lambda x: x[0])[1]
-                used |= {w[0] for w in words}
+                for w in words:
+                    if in_later_tour(level):
+                        used.add(w[0])
+                    else:
+                        cities_of.setdefault(w[0], []).append((level - 1) // 10)
                 text = dump(to_json(level, rows, cols, label, words, bank))
                 (LEVELS / f'level_{level:03}.json').write_text(text, encoding='utf-8', newline='\n')
     for path in sorted(LEVELS.glob('level_*.json')):

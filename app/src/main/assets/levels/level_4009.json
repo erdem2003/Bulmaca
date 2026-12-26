@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 4009,
+  "difficulty": 4,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Look hard without blinking", "tr": "Dik dik bakmak", "es": "Mirar fijamente", "pt": "Encarar", "fr": "Fixer", "de": "Anstarren", "it": "Fissare"}, "answer": "STARE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Light and delicate, like air", "tr": "Hayalimsi", "es": "Etéreo", "pt": "Etéreo", "fr": "Éthéré", "de": "Ätherisch", "it": "Etereo"}, "answer": "ETHEREAL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Like a king or a queen", "tr": "Haşmetli", "es": "Regio", "pt": "Régio", "fr": "Majestueux", "de": "Majestätisch", "it": "Regale"}, "answer": "REGAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Hold and take somewhere", "tr": "Taşımak", "es": "Llevar", "pt": "Carregar", "fr": "Porter", "de": "Tragen", "it": "Portare"}, "answer": "CARRY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Not ill, in good shape", "tr": "Sağlıklı", "es": "Sano", "pt": "Saudável", "fr": "Sain", "de": "Gesund", "it": "Sano"}, "answer": "HEALTHY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "Stay in one place in the air", "tr": "Havada asılı kalmak", "es": "Flotar", "pt": "Pairar", "fr": "Voltiger", "de": "Schweben", "it": "Librarsi"}, "answer": "HOVER", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w07", "clues": {"en": "Ship broken on the rocks", "tr": "Enkaz", "es": "Naufragio", "pt": "Naufrágio", "fr": "Épave", "de": "Wrack", "it": "Relitto"}, "answer": "WRECK", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w08", "clues": {"en": "Press hard to get the juice out", "tr": "Sıkmak", "es": "Exprimir", "pt": "Espremer", "fr": "Presser", "de": "Auspressen", "it": "Spremere"}, "answer": "SQUEEZE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w09", "clues": {"en": "Sudden strong wind", "tr": "Ani rüzgar", "es": "Ráfaga", "pt": "Rajada", "fr": "Rafale", "de": "Böe", "it": "Raffica"}, "answer": "GUST", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w10", "clues": {"en": "Beautiful wide view", "tr": "Geniş manzara", "es": "Panorama", "pt": "Panorama", "fr": "Panorama", "de": "Ausblick", "it": "Panorama"}, "answer": "VISTA", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

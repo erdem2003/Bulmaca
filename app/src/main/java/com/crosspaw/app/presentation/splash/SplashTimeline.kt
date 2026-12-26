@@ -14,16 +14,16 @@ data class Beat(val startMs: Float, val durationMs: Float) {
     fun progress(timeMs: Float): Float = ((timeMs - startMs) / durationMs).coerceIn(0f, 1f)
 }
 
-/** Position and pose of the cat relative to its resting place, in design units. */
-data class CatPose(val offsetY: Float, val scaleX: Float, val scaleY: Float)
+/** Position and pose of the globe relative to its resting place, in design units. */
+data class JumpPose(val offsetY: Float, val scaleX: Float, val scaleY: Float)
 
 /** Pose of one tile of the closing transition. [roundness] is 1 for a circle, 0 for a square. */
 data class WipePose(val scale: Float, val rotation: Float, val roundness: Float)
 
 /**
- * When everything in the opening scene happens (approved design: "Mavi açılış sahnesi", cat 1).
- * The board builds itself, letters turn over, the cat jumps in, the bar fills, then tiles cover
- * the screen and shrink away to uncover home.
+ * When everything in the opening scene happens (approved design: "Kurulan dünya").
+ * The board builds itself, letters turn over, the globe jumps in and is put together into the
+ * app icon, the bar fills, then tiles cover the screen and shrink away to uncover home.
  */
 object SplashTimeline {
     val Overshoot: Easing = CubicBezierEasing(0.3f, 1.5f, 0.5f, 1f)
@@ -32,7 +32,7 @@ object SplashTimeline {
     val Burst: Easing = CubicBezierEasing(0.1f, 0.7f, 0.3f, 1f)
     val Fill: Easing = CubicBezierEasing(0.5f, 0.1f, 0.4f, 1f)
     val EaseOut: Easing = CubicBezierEasing(0f, 0f, 0.58f, 1f)
-    val EaseInOut: Easing = CubicBezierEasing(0.42f, 0f, 0.58f, 1f)
+    val Fly: Easing = CubicBezierEasing(0.4f, 0.1f, 0.3f, 1f)
     private val Ease: Easing = CubicBezierEasing(0.25f, 0.1f, 0.25f, 1f)
     private val Jump: Easing = CubicBezierEasing(0.25f, 0.9f, 0.35f, 1f)
 
@@ -44,11 +44,11 @@ object SplashTimeline {
 
     val Shade = Beat(1_150f, 500f)
     val Rays = Beat(1_250f, 600f)
-    val Cat = Beat(1_200f, 850f)
+    val Globe = Beat(1_200f, 850f)
+    val Flight = Beat(2_300f, 950f)
     val Confetti = Beat(1_400f, 800f)
     val BarAppear = Beat(1_500f, 300f)
     val BarFill = Beat(1_700f, 1_600f)
-    val Shine = Beat(2_150f, 800f)
 
     private const val WIPE_START_MS = 3_400f
     private const val WIPE_SPREAD_MS = 450f
@@ -65,14 +65,20 @@ object SplashTimeline {
     const val END_MS = WIPE_START_MS + WIPE_SPREAD_MS + WIPE_TILE_MS
 
     /** A moment that shows the finished picture, used when the device has animations turned off. */
-    const val STILL_MS = 3_000f
+    const val STILL_MS = 3_300f
 
     fun boardTile(row: Int, column: Int): Beat =
         Beat(BUILD_START_MS + max(row + column, 0) * BUILD_STEP_MS, BUILD_MS)
 
     fun letter(delayMs: Int): Beat = Beat(LETTERS_START_MS + delayMs, LETTER_MS)
 
-    /** [distance] runs from 0 at the cat to 1 at the farthest tile. */
+    /** The arrow, G, O and empty tiles turn onto the globe one after another. */
+    fun globeTile(index: Int): Beat = Beat(1_500f + index * 110f, LETTER_MS)
+
+    /** The landmarks pop out of the globe one after another. */
+    fun landmark(index: Int): Beat = Beat(1_950f + index * 100f, 500f)
+
+    /** [distance] runs from 0 at the globe to 1 at the farthest tile. */
     fun wipeTile(distance: Float): Beat =
         Beat(WIPE_START_MS + distance.coerceIn(0f, 1f) * WIPE_SPREAD_MS, WIPE_TILE_MS)
 
@@ -88,20 +94,20 @@ object SplashTimeline {
         }
     }
 
-    private val catKeys = listOf(
-        0f to CatPose(1_500f, 0.8f, 1.1f),
-        0.55f to CatPose(-70f, 0.97f, 1.05f),
-        0.74f to CatPose(16f, 1.03f, 0.96f),
-        0.88f to CatPose(-8f, 1f, 1f),
-        1f to CatPose(0f, 1f, 1f),
+    private val jumpKeys = listOf(
+        0f to JumpPose(1_500f, 0.8f, 1.1f),
+        0.55f to JumpPose(-70f, 0.97f, 1.05f),
+        0.74f to JumpPose(16f, 1.03f, 0.96f),
+        0.88f to JumpPose(-8f, 1f, 1f),
+        1f to JumpPose(0f, 1f, 1f),
     )
 
-    fun catPose(progress: Float): CatPose {
-        val next = catKeys.indexOfFirst { it.first >= progress }.coerceAtLeast(1)
-        val (fromAt, from) = catKeys[next - 1]
-        val (toAt, to) = catKeys[next]
+    fun jumpPose(progress: Float): JumpPose {
+        val next = jumpKeys.indexOfFirst { it.first >= progress }.coerceAtLeast(1)
+        val (fromAt, from) = jumpKeys[next - 1]
+        val (toAt, to) = jumpKeys[next]
         val p = Jump.transform((progress - fromAt) / (toAt - fromAt))
-        return CatPose(
+        return JumpPose(
             offsetY = mix(from.offsetY, to.offsetY, p),
             scaleX = mix(from.scaleX, to.scaleX, p),
             scaleY = mix(from.scaleY, to.scaleY, p),
@@ -114,7 +120,7 @@ object SplashTimeline {
     fun mix(from: Float, to: Float, p: Float): Float = from + (to - from) * p
 }
 
-/** Grid of transition tiles that covers a screen of any shape; the wave starts at the cat. */
+/** Grid of transition tiles that covers a screen of any shape; the wave starts at the globe. */
 class WipeGrid(val columns: Int, val rows: Int) {
     private val centerColumn = (columns - 1) / 2f
     private val centerRow = rows * 0.6f

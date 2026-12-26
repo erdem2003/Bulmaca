@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 2010,
+  "difficulty": 2,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "You pay with it", "tr": "Para", "es": "Dinero", "pt": "Dinheiro", "fr": "Argent", "de": "Geld", "it": "Soldi"}, "picture": "💵", "answer": "MONEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You carry fruit in it", "tr": "Sepet", "es": "Cesta", "pt": "Cesta", "fr": "Panier", "de": "Korb", "it": "Cestino"}, "answer": "BASKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "When farmers pick crops", "tr": "Hasat", "es": "Cosecha", "pt": "Colheita", "fr": "Récolte", "de": "Ernte", "it": "Raccolto"}, "answer": "HARVEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Red sea animal with big claws", "tr": "Istakoz", "es": "Langosta", "pt": "Lagosta", "fr": "Homard", "de": "Hummer", "it": "Aragosta"}, "answer": "LOBSTER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "Not forget", "tr": "Hatırlamak", "es": "Recordar", "pt": "Lembrar", "fr": "Se souvenir", "de": "Erinnern", "it": "Ricordare"}, "answer": "REMEMBER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "A new thought", "tr": "Fikir", "es": "Ocurrencia", "pt": "Pensamento novo", "fr": "Pensée nouvelle", "de": "Einfall", "it": "Pensiero nuovo"}, "answer": "IDEA", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w07", "clues": {"en": "Get money for work", "tr": "Kazanmak", "es": "Ganar", "pt": "Ganhar", "fr": "Gagner", "de": "Verdienen", "it": "Guadagnare"}, "answer": "EARN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w08", "clues": {"en": "Pink farm animal", "tr": "Domuz", "es": "Cerdo", "pt": "Porco", "fr": "Cochon", "de": "Schwein", "it": "Maiale"}, "picture": "🐷", "answer": "PIG", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w09", "clues": {"en": "Toy that flies on a string", "tr": "Uçurtma", "es": "Cometa", "pt": "Pipa", "fr": "Cerf-volant", "de": "Drachen", "it": "Aquilone"}, "answer": "KITE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w10", "clues": {"en": "Baked dish with fruit inside", "tr": "Turta", "es": "Tarta", "pt": "Torta", "fr": "Tarte", "de": "Obstkuchen", "it": "Crostata"}, "picture": "🥧", "answer": "PIE", "direction": "DOWN", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}},
+    {"id": "w11", "clues": {"en": "Make something clear", "tr": "Açıklamak", "es": "Explicar", "pt": "Explicar", "fr": "Expliquer", "de": "Erklären", "it": "Spiegare"}, "answer": "EXPLAIN", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}}
+  ]
+}

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 19,
-  "difficulty": 4,
-  "rows": 10,
+  "difficulty": 1,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "It grows in the forest after rain", "tr": "Mantar", "es": "Seta", "pt": "Cogumelo", "fr": "Champignon", "de": "Pilz", "it": "Fungo"}, "picture": "🍄", "answer": "MUSHROOM", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Short, thick finger", "tr": "Başparmak", "es": "Pulgar", "pt": "Polegar", "fr": "Pouce", "de": "Daumen", "it": "Pollice"}, "answer": "THUMB", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w03", "clues": {"en": "Wanting to know more", "tr": "Meraklı", "es": "Curioso", "pt": "Curioso", "fr": "Curieux", "de": "Neugierig", "it": "Curioso"}, "answer": "CURIOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Throw in many directions", "tr": "Saçmak", "es": "Esparcir", "pt": "Espalhar", "fr": "Éparpiller", "de": "Verstreuen", "it": "Spargere"}, "answer": "SCATTER", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w05", "clues": {"en": "Shake with cold or fear", "tr": "Titremek", "es": "Temblar", "pt": "Tremer", "fr": "Trembler", "de": "Zittern", "it": "Tremare"}, "answer": "TREMBLE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 7}, "startPosition": {"row": 3, "column": 7}},
-    {"id": "w06", "clues": {"en": "Very fast", "tr": "Çevik", "es": "Veloz", "pt": "Veloz", "fr": "Rapide", "de": "Flink", "it": "Veloce"}, "answer": "SWIFT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w07", "clues": {"en": "Pirates look for it", "tr": "Hazine", "es": "Tesoro", "pt": "Tesouro", "fr": "Trésor", "de": "Schatz", "it": "Tesoro"}, "picture": "💰", "answer": "TREASURE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "Tall shoes for rain and snow", "tr": "Çizme", "es": "Botas", "pt": "Botas", "fr": "Bottes", "de": "Stiefel", "it": "Stivali"}, "picture": "👢", "answer": "BOOTS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Light, soft wind", "tr": "Esinti", "es": "Brisa", "pt": "Brisa", "fr": "Brise", "de": "Brise", "it": "Brezza"}, "answer": "BREEZE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 9, "column": 2}}
+    {"id": "w01", "clues": {"en": "Day after Thursday", "tr": "Cuma", "es": "Viernes", "pt": "Sexta-feira", "fr": "Vendredi", "de": "Freitag", "it": "Venerdì"}, "answer": "FRIDAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Not false", "tr": "Doğru, gerçek", "es": "Verdadero", "pt": "Verdadeiro", "fr": "Vrai", "de": "Wahr", "it": "Vero"}, "answer": "TRUE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "It rings in a tower", "tr": "Çan", "es": "Campana", "pt": "Sino", "fr": "Cloche", "de": "Glocke", "it": "Campana"}, "picture": "🔔", "answer": "BELL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Not remember", "tr": "Unutmak", "es": "Olvidar", "pt": "Esquecer", "fr": "Oublier", "de": "Vergessen", "it": "Dimenticare"}, "answer": "FORGET", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "People pray there on Sunday", "tr": "Kilise", "es": "Iglesia", "pt": "Igreja", "fr": "Église", "de": "Kirche", "it": "Chiesa"}, "picture": "⛪", "answer": "CHURCH", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "With no other people", "tr": "Yalnız, tek başına", "es": "Solo", "pt": "Sozinho", "fr": "Seul", "de": "Allein", "it": "Da solo"}, "answer": "ALONE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w07", "clues": {"en": "Perfect", "tr": "Tam istenen gibi", "es": "Perfecto", "pt": "Perfeito", "fr": "Parfait", "de": "Perfekt", "it": "Perfetto"}, "answer": "IDEAL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w08", "clues": {"en": "Person who works on a ship", "tr": "Denizci", "es": "Marinero", "pt": "Marinheiro", "fr": "Marin", "de": "Seemann", "it": "Marinaio"}, "answer": "SAILOR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w09", "clues": {"en": "Help students learn", "tr": "Öğretmek", "es": "Enseñar", "pt": "Ensinar", "fr": "Enseigner", "de": "Unterrichten", "it": "Insegnare"}, "answer": "TEACH", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}}
   ]
 }

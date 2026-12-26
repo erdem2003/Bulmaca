@@ -1,18 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 6,
-  "difficulty": 2,
-  "rows": 8,
+  "difficulty": 1,
+  "rows": 7,
   "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Not afraid of danger", "tr": "Cesur", "es": "Valiente", "pt": "Corajoso", "fr": "Courageux", "de": "Mutig", "it": "Coraggioso"}, "answer": "BRAVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Not right", "tr": "Sağın zıttı", "es": "Izquierda", "pt": "Esquerda", "fr": "Gauche", "de": "Links", "it": "Sinistra"}, "answer": "LEFT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "Slow animal with a shell", "tr": "Kaplumbağa", "es": "Tortuga", "pt": "Tartaruga", "fr": "Tortue", "de": "Schildkröte", "it": "Tartaruga"}, "answer": "TURTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "It makes honey", "tr": "Arı", "es": "Abeja", "pt": "Abelha", "fr": "Abeille", "de": "Biene", "it": "Ape"}, "picture": "🐝", "answer": "BEE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "The planet we live on", "tr": "Dünya (gezegen)", "es": "Planeta Tierra", "pt": "Planeta Terra", "fr": "Planète Terre", "de": "Unser Planet", "it": "Pianeta Terra"}, "picture": "🌍", "answer": "EARTH", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "It beats in your chest", "tr": "Kalp", "es": "Corazón", "pt": "Coração", "fr": "Cœur", "de": "Herz", "it": "Cuore"}, "picture": "❤️", "answer": "HEART", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
-    {"id": "w07", "clues": {"en": "Big salty water", "tr": "Deniz", "es": "Mar", "pt": "Mar", "fr": "Mer", "de": "Meer", "it": "Mare"}, "answer": "SEA", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w08", "clues": {"en": "Get away from danger", "tr": "Kaçmak", "es": "Huir", "pt": "Fugir", "fr": "S'enfuir", "de": "Fliehen", "it": "Fuggire"}, "answer": "ESCAPE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w09", "clues": {"en": "White, put on food", "tr": "Tuz", "es": "Sal", "pt": "Sal", "fr": "Sel", "de": "Salz", "it": "Sale"}, "answer": "SALT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}}
+    {"id": "w01", "clues": {"en": "It shows the time", "tr": "Duvar saati", "es": "Reloj de pared", "pt": "Relógio de parede", "fr": "Horloge", "de": "Wanduhr", "it": "Orologio"}, "picture": "🕰️", "answer": "CLOCK", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Mother, aunt or grandma", "tr": "Kadın", "es": "Mujer", "pt": "Mulher", "fr": "Femme", "de": "Frau", "it": "Donna"}, "answer": "WOMAN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Young boy or girl", "tr": "Çocuk", "es": "Niño", "pt": "Criança", "fr": "Enfant", "de": "Kind", "it": "Bambino"}, "picture": "🧒", "answer": "CHILD", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "You buy things there", "tr": "Mağaza", "es": "Tienda", "pt": "Loja", "fr": "Magasin", "de": "Laden", "it": "Negozio"}, "answer": "STORE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w05", "clues": {"en": "It flies in the sky", "tr": "Uçak", "es": "Avión", "pt": "Avião", "fr": "Avion", "de": "Flugzeug", "it": "Aereo"}, "answer": "PLANE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "You hear with it", "tr": "Kulak", "es": "Oreja", "pt": "Orelha", "fr": "Oreille", "de": "Ohr", "it": "Orecchio"}, "picture": "👂", "answer": "EAR", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w07", "clues": {"en": "Number after two", "tr": "Üç", "es": "Tres", "pt": "Três", "fr": "Trois", "de": "Drei", "it": "Tre"}, "answer": "THREE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}}
   ]
 }

@@ -26,18 +26,18 @@ class SplashTimelineTest {
     }
 
     @Test
-    fun `cat starts below the screen and lands exactly in place`() {
-        assertEquals(1_500f, SplashTimeline.catPose(0f).offsetY, 0.01f)
-        assertEquals(CatPose(0f, 1f, 1f), SplashTimeline.catPose(1f))
+    fun `globe starts below the screen and lands exactly in place`() {
+        assertEquals(1_500f, SplashTimeline.jumpPose(0f).offsetY, 0.01f)
+        assertEquals(JumpPose(0f, 1f, 1f), SplashTimeline.jumpPose(1f))
     }
 
     @Test
     fun `picture is complete before the transition starts and in the still version`() {
         val start = SplashTimeline.wipeTile(0f).startMs
         val lastLetter = SplashTimeline.letter(780).endMs
-        for (end in listOf(lastLetter, SplashTimeline.Cat.endMs, SplashTimeline.BarFill.endMs, SplashTimeline.Shine.endMs)) {
+        for (end in listOf(lastLetter, SplashTimeline.Globe.endMs, SplashTimeline.globeTile(3).endMs, SplashTimeline.landmark(4).endMs, SplashTimeline.Flight.endMs, SplashTimeline.BarFill.endMs)) {
             assertTrue(end <= start)
         }
-        assertTrue(SplashTimeline.Shine.endMs <= SplashTimeline.STILL_MS)
+        assertTrue(SplashTimeline.Flight.endMs <= SplashTimeline.STILL_MS)
     }
 }

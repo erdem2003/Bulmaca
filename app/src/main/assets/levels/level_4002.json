@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 4002,
+  "difficulty": 4,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Precious stone for jewelry", "tr": "Değerli taş", "es": "Gema", "pt": "Gema", "fr": "Gemme", "de": "Edelstein", "it": "Gemma"}, "answer": "GEMSTONE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Make someone agree", "tr": "İkna etmek", "es": "Convencer", "pt": "Convencer", "fr": "Persuader", "de": "Überreden", "it": "Persuadere"}, "answer": "PERSUADE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Place where trains stop", "tr": "İstasyon", "es": "Estación", "pt": "Estação", "fr": "Gare", "de": "Bahnhof", "it": "Stazione"}, "answer": "STATION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Very large cave", "tr": "Büyük mağara", "es": "Caverna", "pt": "Gruta", "fr": "Caverne", "de": "Grotte", "it": "Caverna"}, "answer": "CAVERN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Violent storm", "tr": "Kasırga", "es": "Tempestad", "pt": "Tormenta", "fr": "Tourmente", "de": "Unwetter", "it": "Burrasca"}, "answer": "TEMPEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Old and hard, said of bread", "tr": "Bayat", "es": "Duro", "pt": "Amanhecido", "fr": "Rassis", "de": "Altbacken", "it": "Raffermo"}, "answer": "STALE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Movement", "tr": "Hareket", "es": "Movimiento", "pt": "Movimento", "fr": "Mouvement", "de": "Bewegung", "it": "Movimento"}, "answer": "MOTION", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Clean and in order", "tr": "Düzenli", "es": "Ordenado", "pt": "Arrumado", "fr": "Soigné", "de": "Ordentlich", "it": "Ordinato"}, "answer": "NEAT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 2008,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Big orange autumn vegetable", "tr": "Balkabağı", "es": "Calabaza", "pt": "Abóbora", "fr": "Citrouille", "de": "Kürbis", "it": "Zucca"}, "answer": "PUMPKIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Sweet food for a birthday", "tr": "Pasta", "es": "Pastel", "pt": "Bolo", "fr": "Gâteau", "de": "Torte", "it": "Torta"}, "picture": "🎂", "answer": "CAKE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w03", "clues": {"en": "Doctor for your teeth", "tr": "Diş hekimi", "es": "Dentista", "pt": "Dentista", "fr": "Dentiste", "de": "Zahnarzt", "it": "Dentista"}, "answer": "DENTIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "Bags for a trip", "tr": "Bagaj", "es": "Equipaje", "pt": "Bagagem", "fr": "Bagages", "de": "Gepäck", "it": "Bagagli"}, "picture": "🧳", "answer": "LUGGAGE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Soft edge of your mouth", "tr": "Dudak", "es": "Labio", "pt": "Lábio", "fr": "Lèvre", "de": "Lippe", "it": "Labbro"}, "answer": "LIP", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Place to sit in a car", "tr": "Koltuk", "es": "Asiento", "pt": "Assento", "fr": "Siège", "de": "Sitz", "it": "Sedile"}, "answer": "SEAT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w07", "clues": {"en": "Clean the floor with a broom", "tr": "Süpürmek", "es": "Barrer", "pt": "Varrer", "fr": "Balayer", "de": "Fegen", "it": "Spazzare"}, "answer": "SWEEP", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w08", "clues": {"en": "Drink made from fruit", "tr": "Meyve suyu", "es": "Zumo", "pt": "Suco", "fr": "Jus", "de": "Saft", "it": "Succo"}, "picture": "🧃", "answer": "JUICE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w09", "clues": {"en": "Where the sun rises", "tr": "Doğu", "es": "Este", "pt": "Leste", "fr": "Là où se lève le soleil", "de": "Osten", "it": "Est"}, "answer": "EAST", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 6, "column": 4}}
+  ]
+}

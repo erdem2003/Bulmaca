@@ -1,21 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 37,
-  "difficulty": 4,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Animal that swings in trees", "tr": "Maymun", "es": "Mono", "pt": "Macaco", "fr": "Singe", "de": "Affe", "it": "Scimmia"}, "picture": "🐒", "answer": "MONKEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Orange-brown metal", "tr": "Bakır", "es": "Cobre", "pt": "Cobre", "fr": "Cuivre", "de": "Kupfer", "it": "Rame"}, "answer": "COPPER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Use money to buy things", "tr": "Harcamak", "es": "Gastar", "pt": "Gastar", "fr": "Dépenser", "de": "Ausgeben", "it": "Spendere"}, "answer": "SPEND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Tiny piece of bread", "tr": "Kırıntı", "es": "Miga", "pt": "Migalha", "fr": "Miette", "de": "Krümel", "it": "Briciola"}, "answer": "CRUMB", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w05", "clues": {"en": "Time when the day gets dark", "tr": "Alacakaranlık", "es": "Anochecer", "pt": "Anoitecer", "fr": "Crépuscule", "de": "Abenddämmerung", "it": "Crepuscolo"}, "answer": "DUSK", "direction": "DOWN", "cluePosition": {"row": 2, "column": 7}, "startPosition": {"row": 3, "column": 7}},
-    {"id": "w06", "clues": {"en": "Big group of cows", "tr": "Sürü", "es": "Manada", "pt": "Manada", "fr": "Troupeau", "de": "Herde", "it": "Mandria"}, "answer": "HERD", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w07", "clues": {"en": "Person with no fixed home", "tr": "Göçebe", "es": "Nómada", "pt": "Nômade", "fr": "Nomade", "de": "Nomade", "it": "Nomade"}, "answer": "NOMAD", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w08", "clues": {"en": "Thick white part of milk", "tr": "Krema", "es": "Nata", "pt": "Creme", "fr": "Crème", "de": "Sahne", "it": "Panna"}, "answer": "CREAM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}},
-    {"id": "w09", "clues": {"en": "Point scored in football", "tr": "Gol", "es": "Gol", "pt": "Gol", "fr": "But", "de": "Tor", "it": "Gol"}, "answer": "GOAL", "direction": "DOWN", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w10", "clues": {"en": "You write on a board with it", "tr": "Tebeşir", "es": "Tiza", "pt": "Giz", "fr": "Craie", "de": "Kreide", "it": "Gesso"}, "answer": "CHALK", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
-    {"id": "w11", "clues": {"en": "Always tells the truth", "tr": "Dürüst", "es": "Sincero, no miente", "pt": "Não mente", "fr": "Ne ment pas", "de": "Ehrlich", "it": "Non dice bugie"}, "answer": "HONEST", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w12", "clues": {"en": "Often drops things", "tr": "Sakar", "es": "Torpe", "pt": "Desajeitado", "fr": "Maladroit", "de": "Ungeschickt", "it": "Goffo"}, "answer": "CLUMSY", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+    {"id": "w01", "clues": {"en": "Something is wrong", "tr": "Sorun", "es": "Algo va mal", "pt": "Algo deu errado", "fr": "Souci", "de": "Schwierigkeit", "it": "Guaio"}, "answer": "PROBLEM", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Stay until something happens", "tr": "Beklemek", "es": "Aguardar", "pt": "Aguardar", "fr": "Attendre", "de": "Warten", "it": "Aspettare"}, "answer": "WAIT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Have fun with a ball or toys", "tr": "Oynamak", "es": "Jugar", "pt": "Brincar", "fr": "Jouer", "de": "Spielen", "it": "Giocare"}, "answer": "PLAY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Between the start and the end", "tr": "Orta", "es": "Medio", "pt": "Meio", "fr": "Milieu", "de": "Mitte", "it": "Mezzo"}, "answer": "MIDDLE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w05", "clues": {"en": "Day after Monday", "tr": "Salı", "es": "Martes", "pt": "Terça-feira", "fr": "Mardi", "de": "Dienstag", "it": "Martedì"}, "answer": "TUESDAY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w06", "clues": {"en": "Not in the house", "tr": "Dışarıda", "es": "Afuera", "pt": "Lá fora", "fr": "Dehors", "de": "Draußen", "it": "Fuori"}, "answer": "OUTSIDE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Frozen water", "tr": "Buz", "es": "Hielo", "pt": "Gelo", "fr": "Glace", "de": "Eis", "it": "Ghiaccio"}, "answer": "ICE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "You write and draw with it", "tr": "Kurşun kalem", "es": "Lápiz", "pt": "Lápis", "fr": "Crayon", "de": "Bleistift", "it": "Matita"}, "picture": "✏️", "answer": "PENCIL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Father", "tr": "Baba", "es": "Papá", "pt": "Papai", "fr": "Papa", "de": "Papa", "it": "Papà"}, "answer": "DAD", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}}
   ]
 }

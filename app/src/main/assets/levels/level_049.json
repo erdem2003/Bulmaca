@@ -1,22 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 49,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Take quickly", "tr": "Kapmak", "es": "Arrebatar", "pt": "Arrebatar", "fr": "Arracher", "de": "Schnappen", "it": "Strappare"}, "answer": "SNATCH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Joint between foot and leg", "tr": "Ayak bileği", "es": "Tobillo", "pt": "Tornozelo", "fr": "Cheville", "de": "Knöchel", "it": "Caviglia"}, "answer": "ANKLE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Time when you learn something", "tr": "Ders", "es": "Lección", "pt": "Lição", "fr": "Leçon", "de": "Unterricht", "it": "Lezione"}, "answer": "LESSON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Hard white part inside your body", "tr": "Kemik", "es": "Hueso", "pt": "Osso", "fr": "Os", "de": "Knochen", "it": "Osso"}, "picture": "🦴", "answer": "BONE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "Go down under water", "tr": "Batmak", "es": "Hundirse", "pt": "Afundar", "fr": "Couler", "de": "Sinken", "it": "Affondare"}, "answer": "SINK", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 2, "column": 4}},
-    {"id": "w06", "clues": {"en": "Throw lightly", "tr": "Atmak", "es": "Lanzar", "pt": "Lançar", "fr": "Lancer", "de": "Werfen", "it": "Lanciare"}, "answer": "TOSS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w07", "clues": {"en": "Get smaller", "tr": "Küçülmek", "es": "Encoger", "pt": "Encolher", "fr": "Rétrécir", "de": "Schrumpfen", "it": "Restringersi"}, "answer": "SHRINK", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "Thick string for climbing", "tr": "Halat", "es": "Cuerda", "pt": "Corda", "fr": "Corde", "de": "Seil", "it": "Corda"}, "answer": "ROPE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w09", "clues": {"en": "Person who writes books", "tr": "Yazar", "es": "Autor", "pt": "Autor", "fr": "Auteur", "de": "Autor", "it": "Autore"}, "answer": "AUTHOR", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w10", "clues": {"en": "Old and hard, said of bread", "tr": "Bayat", "es": "Duro", "pt": "Amanhecido", "fr": "Rassis", "de": "Altbacken", "it": "Raffermo"}, "answer": "STALE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 7, "column": 4}},
-    {"id": "w11", "clues": {"en": "You wear it around your waist", "tr": "Kemer", "es": "Cinturón", "pt": "Cinto", "fr": "Ceinture", "de": "Gürtel", "it": "Cintura"}, "answer": "BELT", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 8, "column": 1}},
-    {"id": "w12", "clues": {"en": "Breathe out when sad or tired", "tr": "İç çekmek", "es": "Suspirar", "pt": "Suspirar", "fr": "Soupirer", "de": "Seufzen", "it": "Sospirare"}, "answer": "SIGH", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}},
-    {"id": "w13", "clues": {"en": "Person who brings food in a restaurant", "tr": "Garson", "es": "Camarero", "pt": "Garçom", "fr": "Serveur", "de": "Kellner", "it": "Cameriere"}, "answer": "WAITER", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+    {"id": "w01", "clues": {"en": "Not after", "tr": "Önce", "es": "Antes", "pt": "Antes", "fr": "Avant", "de": "Vor", "it": "Prima"}, "answer": "BEFORE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You sleep in this room", "tr": "Yatak odası", "es": "Dormitorio", "pt": "Quarto de dormir", "fr": "Chambre", "de": "Schlafzimmer", "it": "Camera da letto"}, "answer": "BEDROOM", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Mother of your mother", "tr": "Büyükanne", "es": "Abuela", "pt": "Vovó", "fr": "Mamie", "de": "Oma", "it": "Nonna"}, "picture": "👵", "answer": "GRANDMA", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "No school or work", "tr": "Tatil", "es": "Vacaciones", "pt": "Férias, feriado", "fr": "Jour de congé", "de": "Ferien, Urlaub", "it": "Vacanza"}, "answer": "HOLIDAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Yellow vegetable on a cob", "tr": "Mısır", "es": "Maíz", "pt": "Milho", "fr": "Maïs", "de": "Mais", "it": "Mais"}, "picture": "🌽", "answer": "CORN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Paying attention to avoid danger", "tr": "Dikkatli", "es": "Cuidadoso", "pt": "Cuidadoso", "fr": "Prudent", "de": "Vorsichtig", "it": "Attento"}, "answer": "CAREFUL", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w07", "clues": {"en": "How old you are", "tr": "Yaş", "es": "Edad", "pt": "Idade", "fr": "Ton nombre d'années", "de": "Alter", "it": "Età"}, "answer": "AGE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w08", "clues": {"en": "Pet that barks", "tr": "Köpek", "es": "Perro", "pt": "Cachorro", "fr": "Chien", "de": "Hund", "it": "Cane"}, "picture": "🐶", "answer": "DOG", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w09", "clues": {"en": "Polite word for a woman", "tr": "Hanımefendi", "es": "Señora", "pt": "Senhora", "fr": "Dame", "de": "Dame", "it": "Signora"}, "answer": "LADY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
+    {"id": "w10", "clues": {"en": "Point scored in football", "tr": "Gol", "es": "Gol", "pt": "Gol", "fr": "But", "de": "Tor", "it": "Gol"}, "answer": "GOAL", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 3}, "startPosition": {"row": 8, "column": 4}}
   ]
 }

@@ -1,21 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 99,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Very strong love for something", "tr": "Tutku", "es": "Pasión", "pt": "Paixão", "fr": "Passion", "de": "Leidenschaft", "it": "Passione"}, "answer": "PASSION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Long flag", "tr": "Sancak", "es": "Estandarte", "pt": "Estandarte", "fr": "Bannière", "de": "Banner", "it": "Stendardo"}, "answer": "BANNER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Say firmly that you want it", "tr": "Üstelemek", "es": "Insistir", "pt": "Insistir", "fr": "Insister", "de": "Bestehen", "it": "Insistere"}, "answer": "INSIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Shining brightly", "tr": "Işıl ışıl", "es": "Radiante", "pt": "Radiante", "fr": "Radieux", "de": "Strahlend", "it": "Radioso"}, "answer": "RADIANT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "Thin metal string", "tr": "Tel", "es": "Cable", "pt": "Fio", "fr": "Fil", "de": "Draht", "it": "Filo"}, "answer": "WIRE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w06", "clues": {"en": "What you breathe", "tr": "Hava", "es": "Aire", "pt": "Ar", "fr": "Air", "de": "Luft", "it": "Aria"}, "answer": "AIR", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
-    {"id": "w07", "clues": {"en": "It is at the end of your leg", "tr": "Ayak", "es": "Pie", "pt": "Pé", "fr": "Pied", "de": "Fuß", "it": "Piede"}, "picture": "🦶", "answer": "FOOT", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "Cloth on a boat that catches the wind", "tr": "Yelken", "es": "Vela", "pt": "Vela", "fr": "Voile", "de": "Segel", "it": "Vela"}, "picture": "⛵", "answer": "SAIL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w09", "clues": {"en": "Sudden strong wind", "tr": "Ani rüzgar", "es": "Ráfaga", "pt": "Rajada", "fr": "Rafale", "de": "Böe", "it": "Raffica"}, "answer": "GUST", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
-    {"id": "w10", "clues": {"en": "Soft shine", "tr": "Parıltı", "es": "Destello", "pt": "Brilho", "fr": "Lueur", "de": "Schimmer", "it": "Bagliore"}, "answer": "GLEAM", "direction": "DOWN", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}},
-    {"id": "w11", "clues": {"en": "Discussion with two sides", "tr": "Münazara", "es": "Debate", "pt": "Debate", "fr": "Débat", "de": "Debatte", "it": "Dibattito"}, "answer": "DEBATE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}},
-    {"id": "w12", "clues": {"en": "Strong feeling", "tr": "Duygu", "es": "Sentimiento", "pt": "Sentimento", "fr": "Émotion", "de": "Gefühl", "it": "Emozione"}, "answer": "EMOTION", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+    {"id": "w01", "clues": {"en": "Number, 16", "tr": "On altı", "es": "Dieciséis", "pt": "Dezesseis", "fr": "Seize", "de": "Sechzehn", "it": "Sedici"}, "answer": "SIXTEEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Sixty seconds", "tr": "Dakika", "es": "Sesenta segundos", "pt": "Sessenta segundos", "fr": "Soixante secondes", "de": "Sechzig Sekunden", "it": "Sessanta secondi"}, "answer": "MINUTE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Red and blue together", "tr": "Mor", "es": "Morado", "pt": "Roxo", "fr": "Violet", "de": "Lila", "it": "Viola"}, "picture": "🟣", "answer": "PURPLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Person who works in a school", "tr": "Öğretmen", "es": "Maestro", "pt": "Professor", "fr": "Enseignant", "de": "Lehrer", "it": "Insegnante"}, "answer": "TEACHER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Two wheels, you pedal it", "tr": "Bisiklet", "es": "Bici", "pt": "Bicicleta", "fr": "Vélo", "de": "Fahrrad", "it": "Bici"}, "picture": "🚲", "answer": "BIKE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Say a question", "tr": "Sormak", "es": "Preguntar", "pt": "Perguntar", "fr": "Poser une question", "de": "Fragen", "it": "Chiedere"}, "answer": "ASK", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w07", "clues": {"en": "Not ill, in good shape", "tr": "Sağlıklı", "es": "Sano", "pt": "Saudável", "fr": "Sain", "de": "Gesund", "it": "Sano"}, "answer": "HEALTHY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w08", "clues": {"en": "Question word for a reason", "tr": "Neden?", "es": "¿Por qué?", "pt": "Por quê?", "fr": "Pourquoi ?", "de": "Warum?", "it": "Perché?"}, "answer": "WHY", "direction": "DOWN", "cluePosition": {"row": 5, "column": 7}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w09", "clues": {"en": "Get bigger", "tr": "Büyümek", "es": "Crecer", "pt": "Crescer", "fr": "Grandir", "de": "Wachsen", "it": "Crescere"}, "picture": "🌱", "answer": "GROW", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w10", "clues": {"en": "Day after Monday", "tr": "Salı", "es": "Martes", "pt": "Terça-feira", "fr": "Mardi", "de": "Dienstag", "it": "Martedì"}, "answer": "TUESDAY", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}}
   ]
 }

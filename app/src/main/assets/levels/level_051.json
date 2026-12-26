@@ -1,20 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 51,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Happy and bright", "tr": "Neşeli", "es": "Alegre", "pt": "Alegre", "fr": "Joyeux", "de": "Fröhlich", "it": "Allegro"}, "answer": "CHEERFUL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Strong feeling of excitement", "tr": "Heyecan", "es": "Emoción", "pt": "Emoção", "fr": "Frisson", "de": "Nervenkitzel", "it": "Brivido"}, "answer": "THRILL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Not small", "tr": "Küçüğün zıttı", "es": "Grande", "pt": "Grande", "fr": "Grand", "de": "Groß", "it": "Grande"}, "answer": "BIG", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Funny person with a red nose", "tr": "Palyaço", "es": "Payaso", "pt": "Palhaço", "fr": "Clown", "de": "Clown", "it": "Pagliaccio"}, "picture": "🤡", "answer": "CLOWN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w05", "clues": {"en": "Hit a ball with your foot", "tr": "Tekmelemek", "es": "Patear", "pt": "Chutar", "fr": "Taper", "de": "Treten", "it": "Calciare"}, "answer": "KICK", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
-    {"id": "w06", "clues": {"en": "Big tree with acorns", "tr": "Meşe", "es": "Roble", "pt": "Carvalho", "fr": "Chêne", "de": "Eiche", "it": "Quercia"}, "answer": "OAK", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
-    {"id": "w07", "clues": {"en": "Long orange vegetable", "tr": "Havuç", "es": "Zanahoria", "pt": "Cenoura", "fr": "Carotte", "de": "Karotte", "it": "Carota"}, "picture": "🥕", "answer": "CARROT", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w08", "clues": {"en": "With no hills", "tr": "Düz", "es": "Plano", "pt": "Plano", "fr": "Plat", "de": "Flach", "it": "Piatto"}, "answer": "FLAT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w09", "clues": {"en": "Wonderful and grand", "tr": "Görkemli", "es": "Glorioso", "pt": "Glorioso", "fr": "Glorieux", "de": "Glorreich", "it": "Glorioso"}, "answer": "GLORIOUS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w10", "clues": {"en": "With a lot to do", "tr": "Meşgul", "es": "Ocupado", "pt": "Ocupado", "fr": "Occupé", "de": "Beschäftigt", "it": "Occupato"}, "answer": "BUSY", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 6, "column": 6}},
-    {"id": "w11", "clues": {"en": "Building where things are made", "tr": "Fabrika", "es": "Fábrica", "pt": "Fábrica", "fr": "Usine", "de": "Fabrik", "it": "Fabbrica"}, "picture": "🏭", "answer": "FACTORY", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+    {"id": "w01", "clues": {"en": "Take and give back later", "tr": "Ödünç almak", "es": "Pedir prestado", "pt": "Pegar emprestado", "fr": "Emprunter", "de": "Ausleihen", "it": "Prendere in prestito"}, "answer": "BORROW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Small vegetable from a pod", "tr": "Fasulye", "es": "Frijol", "pt": "Feijão", "fr": "Haricot", "de": "Bohne", "it": "Fagiolo"}, "answer": "BEAN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Make something go to pieces", "tr": "Kırmak", "es": "Romper", "pt": "Quebrar", "fr": "Casser", "de": "Zerbrechen", "it": "Rompere"}, "answer": "BREAK", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Not right", "tr": "Sağın zıttı", "es": "Izquierda", "pt": "Esquerda", "fr": "Gauche", "de": "Links", "it": "Sinistra"}, "answer": "LEFT", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w05", "clues": {"en": "Not the back", "tr": "Ön taraf", "es": "Parte delantera", "pt": "Parte da frente", "fr": "L'avant", "de": "Vorderseite", "it": "Davanti"}, "answer": "FRONT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Speak with somebody", "tr": "Sohbet etmek", "es": "Conversar", "pt": "Conversar", "fr": "Discuter", "de": "Reden", "it": "Chiacchierare"}, "picture": "💬", "answer": "TALK", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w07", "clues": {"en": "With no hills", "tr": "Düz", "es": "Plano", "pt": "Plano", "fr": "Plat", "de": "Flach", "it": "Piatto"}, "answer": "FLAT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}}
   ]
 }

@@ -10,6 +10,7 @@ import com.crosspaw.app.data.local.ProgressCodec
 import com.crosspaw.app.domain.model.MapProgress
 import com.crosspaw.app.domain.model.SavedBoard
 import com.crosspaw.app.domain.model.SavedGame
+import com.crosspaw.app.domain.model.Tour
 import com.crosspaw.app.domain.repository.ProgressRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.catch
@@ -23,14 +24,19 @@ class DataStoreProgressRepository(private val store: DataStore<Preferences>) : P
         .catch { if (it is IOException) emit(emptyPreferences()) else throw it }
         .map { prefs ->
             SavedGame(
-                progress = ProgressCodec.decodeStars(prefs[STARS]),
+                tours = Tour.entries.associateWith { ProgressCodec.decodeStars(prefs[starsOf(it)], it.levelCount) },
+                selected = Tour.entries.firstOrNull { it.name == prefs[SELECTED] } ?: Tour.A1,
                 hints = (prefs[HINTS] ?: SavedGame.STARTING_HINTS).coerceAtLeast(0),
                 board = ProgressCodec.decodeBoard(prefs[BOARD]),
             )
         }
 
-    override suspend fun saveProgress(progress: MapProgress) {
-        store.edit { it[STARS] = ProgressCodec.encodeStars(progress) }
+    override suspend fun saveSelected(tour: Tour) {
+        store.edit { it[SELECTED] = tour.name }
+    }
+
+    override suspend fun saveProgress(tour: Tour, progress: MapProgress) {
+        store.edit { it[starsOf(tour)] = ProgressCodec.encodeStars(progress) }
     }
 
     override suspend fun saveHints(hints: Int) {
@@ -42,7 +48,12 @@ class DataStoreProgressRepository(private val store: DataStore<Preferences>) : P
     }
 
     private companion object {
-        val STARS = stringPreferencesKey("level_stars")
+        val SELECTED = stringPreferencesKey("selected_tour")
+
+        /** The first tour keeps the key from before there were tours, so no progress is lost. */
+        fun starsOf(tour: Tour) =
+            stringPreferencesKey(if (tour == Tour.A1) "level_stars" else "level_stars_${tour.name}")
+
         val HINTS = intPreferencesKey("hint_balance")
         val BOARD = stringPreferencesKey("unfinished_board")
     }

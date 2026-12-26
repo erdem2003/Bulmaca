@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 92,
-  "difficulty": 4,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Tell everyone officially", "tr": "Duyurmak", "es": "Anunciar", "pt": "Anunciar", "fr": "Annoncer", "de": "Ankündigen", "it": "Annunciare"}, "answer": "ANNOUNCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Very cross", "tr": "Kızgın", "es": "Enfadado", "pt": "Bravo", "fr": "Fâché", "de": "Wütend", "it": "Arrabbiato"}, "picture": "😠", "answer": "ANGRY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Narrow crack in a rock", "tr": "Yarık", "es": "Hendidura", "pt": "Fenda", "fr": "Crevasse", "de": "Spalte", "it": "Fessura"}, "answer": "CREVICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Not fast", "tr": "Yavaş", "es": "Lento", "pt": "Lento", "fr": "Lent", "de": "Langsam", "it": "Lento"}, "answer": "SLOW", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
-    {"id": "w05", "clues": {"en": "Small group close together", "tr": "Küme", "es": "Grupo", "pt": "Aglomerado", "fr": "Grappe", "de": "Haufen", "it": "Grappolo"}, "answer": "CLUSTER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w06", "clues": {"en": "Giving off light", "tr": "Işıklı", "es": "Luminoso", "pt": "Luminoso", "fr": "Lumineux", "de": "Leuchtend", "it": "Luminoso"}, "answer": "LUMINOUS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w07", "clues": {"en": "Metal pin you turn into wood", "tr": "Vida", "es": "Tornillo", "pt": "Parafuso", "fr": "Vis", "de": "Schraube", "it": "Vite"}, "picture": "🔩", "answer": "SCREW", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Material from trees", "tr": "Tahta", "es": "Madera", "pt": "Madeira", "fr": "Bois", "de": "Holz", "it": "Legno"}, "answer": "WOOD", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w09", "clues": {"en": "Walk around with no plan", "tr": "Dolaşmak", "es": "Deambular", "pt": "Vaguear", "fr": "Flâner", "de": "Umherwandern", "it": "Vagabondare"}, "answer": "WANDER", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}}
+    {"id": "w01", "clues": {"en": "Month after March", "tr": "Nisan", "es": "Mes después de marzo", "pt": "Mês depois de março", "fr": "Mois après mars", "de": "Monat nach März", "it": "Mese dopo marzo"}, "answer": "APRIL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Photo or drawing", "tr": "Resim", "es": "Imagen", "pt": "Imagem", "fr": "Image", "de": "Bild", "it": "Immagine"}, "picture": "🖼️", "answer": "PICTURE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Married woman", "tr": "Karı, eş", "es": "Esposa", "pt": "Esposa", "fr": "Épouse", "de": "Ehefrau", "it": "Moglie"}, "answer": "WIFE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "What you do at night", "tr": "Uyumak", "es": "Dormir", "pt": "Dormir", "fr": "Dormir", "de": "Schlafen", "it": "Dormire"}, "answer": "SLEEP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "You study nature in this lesson", "tr": "Fen, bilim", "es": "Ciencia", "pt": "Ciência", "fr": "Matière : physique, chimie", "de": "Wissenschaft", "it": "Scienza"}, "picture": "🔬", "answer": "SCIENCE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "You smell with it", "tr": "Burun", "es": "Nariz", "pt": "Nariz", "fr": "Nez", "de": "Nase", "it": "Naso"}, "picture": "👃", "answer": "NOSE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w07", "clues": {"en": "Month after July", "tr": "Ağustos", "es": "Agosto", "pt": "Agosto", "fr": "Août", "de": "Monat nach Juli", "it": "Agosto"}, "answer": "AUGUST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Lunch or dinner", "tr": "Öğün", "es": "Comida o cena", "pt": "Refeição", "fr": "Repas", "de": "Mahlzeit", "it": "Pasto"}, "answer": "MEAL", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

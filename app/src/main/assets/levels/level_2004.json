@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 2004,
+  "difficulty": 2,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Go up a tree or a wall", "tr": "Tırmanmak", "es": "Escalar", "pt": "Escalar", "fr": "Grimper", "de": "Klettern", "it": "Arrampicarsi"}, "answer": "CLIMB", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Usual weather of a place", "tr": "İklim", "es": "Clima", "pt": "Clima", "fr": "Climat", "de": "Klima", "it": "Clima"}, "answer": "CLIMATE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Food from animals", "tr": "Et", "es": "Carne", "pt": "Carne", "fr": "Viande", "de": "Fleisch", "it": "Carne"}, "answer": "MEAT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Person who makes the rules in a match", "tr": "Hakem", "es": "Árbitro", "pt": "Árbitro", "fr": "Arbitre", "de": "Schiedsrichter", "it": "Arbitro"}, "answer": "REFEREE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Strong feeling when you are cross", "tr": "Öfke", "es": "Ira", "pt": "Raiva", "fr": "Colère", "de": "Wut", "it": "Rabbia"}, "answer": "ANGER", "direction": "DOWN", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 4, "column": 2}},
+    {"id": "w06", "clues": {"en": "Very, very small", "tr": "Minik", "es": "Diminuto", "pt": "Minúsculo", "fr": "Minuscule", "de": "Winzig", "it": "Minuscolo"}, "answer": "TINY", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w07", "clues": {"en": "It gives power to a toy", "tr": "Pil", "es": "Pila", "pt": "Pilha", "fr": "Pile", "de": "Batterie", "it": "Batteria"}, "picture": "🔋", "answer": "BATTERY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w08", "clues": {"en": "Person who designs machines", "tr": "Mühendis", "es": "Ingeniero", "pt": "Engenheiro", "fr": "Ingénieur", "de": "Ingenieur", "it": "Ingegnere"}, "answer": "ENGINEER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "With no light", "tr": "Karanlık", "es": "Oscuro", "pt": "Escuro", "fr": "Sombre", "de": "Dunkel", "it": "Buio"}, "answer": "DARK", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

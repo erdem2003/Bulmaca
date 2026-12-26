@@ -7,6 +7,7 @@ import com.crosspaw.app.domain.engine.GameEngine
 import com.crosspaw.app.domain.engine.PuzzleGridBuilder
 import com.crosspaw.app.domain.model.Direction
 import com.crosspaw.app.domain.model.Position
+import com.crosspaw.app.domain.model.Tour
 import com.crosspaw.app.domain.validator.LevelValidator
 import com.crosspaw.app.domain.validator.ValidationResult
 import org.junit.Assert.assertEquals
@@ -19,13 +20,13 @@ import java.text.Normalizer
 class BundledLevelsTest {
 
     private val files = File("src/main/assets/levels").listFiles { f -> f.name.matches(Regex("level_\\d+\\.json")) }
-        .orEmpty().sortedBy { it.name }
+        .orEmpty().sortedBy { it.nameWithoutExtension.substringAfter('_').toInt() }
     private val levels = files.map { LevelJson.decode(it.readText(Charsets.UTF_8)) }
 
     @Test
-    fun `ids follow the file names and have no gaps`() {
+    fun `ids follow the file names and match the tours`() {
         assertTrue("No levels found", files.isNotEmpty())
-        assertEquals(List(files.size) { it + 1 }, levels.map { it.id })
+        assertEquals(Tour.entries.flatMap { t -> List(t.levelCount) { t.levelId(it + 1) } }, levels.map { it.id })
         assertEquals(levels.map { "level_%03d.json".format(it.id) }, files.map { it.name })
     }
 

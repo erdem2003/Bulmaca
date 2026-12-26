@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 5006,
+  "difficulty": 5,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Stop being angry with someone", "tr": "Affetmek", "es": "Perdonar", "pt": "Perdoar", "fr": "Pardonner", "de": "Vergeben", "it": "Perdonare"}, "answer": "FORGIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Water that shoots up in a park", "tr": "Çeşme", "es": "Fuente", "pt": "Fonte", "fr": "Fontaine", "de": "Brunnen", "it": "Fontana"}, "picture": "⛲", "answer": "FOUNTAIN", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Deep understanding", "tr": "Kavrayış", "es": "Perspicacia", "pt": "Percepção", "fr": "Perspicacité", "de": "Einsicht", "it": "Intuizione"}, "answer": "INSIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Tired from too much of something", "tr": "Bıkkın", "es": "Hastiado", "pt": "Enfastiado", "fr": "Blasé", "de": "Abgestumpft", "it": "Disincantato"}, "answer": "JADED", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Without skill", "tr": "Beceriksiz", "es": "Torpe", "pt": "Desajeitado", "fr": "Maladroit", "de": "Unfähig", "it": "Incapace"}, "answer": "INEPT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Clever trickery", "tr": "Kurnazlık", "es": "Astucia", "pt": "Astúcia", "fr": "Ruse", "de": "Arglist", "it": "Astuzia"}, "answer": "GUILE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Great energy for a cause", "tr": "Şevk", "es": "Fervor", "pt": "Fervor", "fr": "Ardeur", "de": "Eifer", "it": "Fervore"}, "answer": "ZEAL", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w08", "clues": {"en": "Go somewhere risky", "tr": "Göze almak", "es": "Aventurarse", "pt": "Aventurar-se", "fr": "S'aventurer", "de": "Wagen", "it": "Avventurarsi"}, "answer": "VENTURE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w09", "clues": {"en": "Friendly and easy to talk to", "tr": "Cana yakın", "es": "Simpático", "pt": "Simpático", "fr": "Avenant", "de": "Umgänglich", "it": "Cordiale"}, "answer": "AFFABLE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

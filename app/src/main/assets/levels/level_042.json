@@ -1,19 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 42,
-  "difficulty": 4,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Drop tiny bits on top", "tr": "Serpmek", "es": "Espolvorear", "pt": "Polvilhar", "fr": "Saupoudrer", "de": "Streuen", "it": "Cospargere"}, "answer": "SPRINKLE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w02", "clues": {"en": "Study of the past", "tr": "Tarih", "es": "Historia", "pt": "História", "fr": "Histoire", "de": "Geschichte", "it": "Storia"}, "answer": "HISTORY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "It covers your body", "tr": "Deri", "es": "Piel", "pt": "Pele", "fr": "Peau", "de": "Haut", "it": "Pelle"}, "answer": "SKIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Big jump", "tr": "Sıçrama", "es": "Salto", "pt": "Salto", "fr": "Bond", "de": "Sprung", "it": "Balzo"}, "answer": "LEAP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Old and bad, said of food", "tr": "Çürük", "es": "Podrido", "pt": "Podre", "fr": "Pourri", "de": "Faul", "it": "Marcio"}, "answer": "ROTTEN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "You write and draw with it", "tr": "Kurşun kalem", "es": "Lápiz", "pt": "Lápis", "fr": "Crayon", "de": "Bleistift", "it": "Matita"}, "picture": "✏️", "answer": "PENCIL", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 4, "column": 6}},
-    {"id": "w07", "clues": {"en": "Turned into ice", "tr": "Donmuş", "es": "Congelado", "pt": "Congelado", "fr": "Gelé", "de": "Gefroren", "it": "Congelato"}, "answer": "FROZEN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w08", "clues": {"en": "Wild animal like a big dog", "tr": "Kurt", "es": "Lobo", "pt": "Lobo", "fr": "Loup", "de": "Wolf", "it": "Lupo"}, "picture": "🐺", "answer": "WOLF", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w09", "clues": {"en": "Small cubes with dots", "tr": "Zar", "es": "Dados", "pt": "Dados", "fr": "Dés", "de": "Würfel", "it": "Dadi"}, "picture": "🎲", "answer": "DICE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}},
-    {"id": "w10", "clues": {"en": "Old bone turned into stone", "tr": "Fosil", "es": "Fósil", "pt": "Fóssil", "fr": "Fossile", "de": "Fossil", "it": "Fossile"}, "answer": "FOSSIL", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}}
+    {"id": "w01", "clues": {"en": "Known by many people", "tr": "Ünlü", "es": "Famoso", "pt": "Famoso", "fr": "Célèbre", "de": "Berühmt", "it": "Famoso"}, "answer": "FAMOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You wear it on your foot", "tr": "Ayakkabı", "es": "Zapato", "pt": "Sapato", "fr": "Chaussure", "de": "Schuh", "it": "Scarpa"}, "picture": "👟", "answer": "SHOE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Some people together", "tr": "Topluluk", "es": "Varias personas", "pt": "Várias pessoas", "fr": "Plusieurs personnes", "de": "Mehrere Leute zusammen", "it": "Più persone insieme"}, "answer": "GROUP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Your dad", "tr": "Baba", "es": "Padre", "pt": "Pai", "fr": "Père", "de": "Vater", "it": "Padre"}, "answer": "FATHER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Happy face", "tr": "Gülümseme", "es": "Sonrisa", "pt": "Sorriso", "fr": "Sourire", "de": "Lächeln", "it": "Sorriso"}, "picture": "🙂", "answer": "SMILE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "You put it on bread", "tr": "Tereyağı", "es": "Mantequilla", "pt": "Manteiga", "fr": "Beurre", "de": "Aufs Brot, aus Milch", "it": "Burro"}, "picture": "🧈", "answer": "BUTTER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Highest part", "tr": "En üst", "es": "Lo más alto", "pt": "Parte mais alta", "fr": "Le plus haut", "de": "Oberster Teil", "it": "Cima"}, "answer": "TOP", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Use money to buy things", "tr": "Harcamak", "es": "Gastar", "pt": "Gastar", "fr": "Dépenser", "de": "Ausgeben", "it": "Spendere"}, "answer": "SPEND", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

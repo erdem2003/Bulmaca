@@ -1,20 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 41,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Very easy to see", "tr": "Apaçık", "es": "Obvio", "pt": "Óbvio", "fr": "Évident", "de": "Offensichtlich", "it": "Ovvio"}, "answer": "OBVIOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Take in water like a sponge", "tr": "Emmek", "es": "Absorber", "pt": "Absorver", "fr": "Absorber", "de": "Aufsaugen", "it": "Assorbire"}, "answer": "ABSORB", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Always true to a friend", "tr": "Sadık", "es": "Leal", "pt": "Leal", "fr": "Loyal", "de": "Treu", "it": "Leale"}, "answer": "LOYAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Hair on a man's chin", "tr": "Sakal", "es": "Barba", "pt": "Barba", "fr": "Barbe", "de": "Bart", "it": "Barba"}, "picture": "🧔", "answer": "BEARD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "You stick it on a letter", "tr": "Pul", "es": "Sello", "pt": "Selo", "fr": "Timbre", "de": "Briefmarke", "it": "Francobollo"}, "answer": "STAMP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w06", "clues": {"en": "Heat water until it bubbles", "tr": "Kaynatmak", "es": "Hervir", "pt": "Ferver", "fr": "Bouillir", "de": "Kochen", "it": "Bollire"}, "answer": "BOIL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
-    {"id": "w07", "clues": {"en": "Bell that wakes you up", "tr": "Alarm", "es": "Alarma", "pt": "Alarme", "fr": "Alarme", "de": "Wecker", "it": "Sveglia"}, "picture": "⏰", "answer": "ALARM", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w08", "clues": {"en": "A little hot", "tr": "Ilık", "es": "Templado", "pt": "Morno", "fr": "Tiède", "de": "Warm", "it": "Tiepido"}, "answer": "WARM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w09", "clues": {"en": "Move in water", "tr": "Yüzmek", "es": "Nadar", "pt": "Nadar", "fr": "Nager", "de": "Im Wasser bewegen", "it": "Nuotare"}, "answer": "SWIM", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 6, "column": 6}},
-    {"id": "w10", "clues": {"en": "It is white and cold", "tr": "Kar", "es": "Nieve", "pt": "Neve", "fr": "Neige", "de": "Schnee", "it": "Neve"}, "picture": "❄️", "answer": "SNOW", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w11", "clues": {"en": "Strong white plant for cooking", "tr": "Sarımsak", "es": "Ajo", "pt": "Alho", "fr": "Ail", "de": "Knoblauch", "it": "Aglio"}, "answer": "GARLIC", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 8, "column": 2}}
+    {"id": "w01", "clues": {"en": "Where two streets meet", "tr": "Köşe", "es": "Esquina", "pt": "Esquina", "fr": "Coin", "de": "Ecke", "it": "Angolo"}, "answer": "CORNER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Gather things as a hobby", "tr": "Biriktirmek", "es": "Coleccionar", "pt": "Colecionar", "fr": "Collectionner", "de": "Sammeln", "it": "Collezionare"}, "answer": "COLLECT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Red, blue or green", "tr": "Renk", "es": "Rojo o azul, por ejemplo", "pt": "Vermelho ou azul", "fr": "Couleur", "de": "Farbe", "it": "Rosso o blu, per esempio"}, "answer": "COLOR", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Month after June", "tr": "Temmuz", "es": "Julio", "pt": "Julho", "fr": "Juillet", "de": "Monat nach Juni", "it": "Luglio"}, "answer": "JULY", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w05", "clues": {"en": "Tom or Anna", "tr": "Ad, isim", "es": "Nombre", "pt": "Nome", "fr": "Nom", "de": "So heißt du", "it": "Nome"}, "answer": "NAME", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w06", "clues": {"en": "Apples and bananas", "tr": "Meyve", "es": "Manzana o pera", "pt": "Maçã ou pera", "fr": "Pomme ou poire", "de": "Obst", "it": "Mela o pera"}, "answer": "FRUIT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w07", "clues": {"en": "Have tears in your eyes", "tr": "Ağlamak", "es": "Llorar", "pt": "Chorar", "fr": "Pleurer", "de": "Weinen", "it": "Piangere"}, "picture": "😢", "answer": "CRY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 5, "column": 4}}
   ]
 }

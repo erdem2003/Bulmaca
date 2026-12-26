@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 3010,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Very, very big", "tr": "Devasa", "es": "Enorme", "pt": "Enorme", "fr": "Énorme", "de": "Riesig", "it": "Enorme"}, "answer": "ENORMOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Give someone ideas", "tr": "İlham vermek", "es": "Inspirar", "pt": "Inspirar", "fr": "Inspirer", "de": "Inspirieren", "it": "Ispirare"}, "answer": "INSPIRE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Clothes that hide who you are", "tr": "Kılık", "es": "Disfraz", "pt": "Disfarce", "fr": "Déguisement", "de": "Verkleidung", "it": "Travestimento"}, "answer": "DISGUISE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "You boil water in it", "tr": "Çaydanlık", "es": "Hervidor", "pt": "Chaleira", "fr": "Bouilloire", "de": "Wasserkocher", "it": "Bollitore"}, "answer": "KETTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Long time with no rain", "tr": "Kuraklık", "es": "Sequía", "pt": "Seca", "fr": "Sécheresse", "de": "Dürre", "it": "Siccità"}, "answer": "DROUGHT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "The sea going up and down", "tr": "Gelgit", "es": "Marea", "pt": "Maré", "fr": "Marée", "de": "Gezeiten", "it": "Marea"}, "answer": "TIDE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w07", "clues": {"en": "Flower before it opens", "tr": "Tomurcuk", "es": "Brote", "pt": "Botão", "fr": "Bourgeon", "de": "Knospe", "it": "Bocciolo"}, "answer": "BUD", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Hair on a man's chin", "tr": "Sakal", "es": "Barba", "pt": "Barba", "fr": "Barbe", "de": "Bart", "it": "Barba"}, "picture": "🧔", "answer": "BEARD", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
+    {"id": "w09", "clues": {"en": "Grey powder left after a fire", "tr": "Kül", "es": "Ceniza", "pt": "Cinza", "fr": "Cendre", "de": "Asche", "it": "Cenere"}, "answer": "ASH", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 7, "column": 5}},
+    {"id": "w10", "clues": {"en": "Strange", "tr": "Tuhaf", "es": "Extraño", "pt": "Estranho", "fr": "Bizarre", "de": "Seltsam", "it": "Strano"}, "answer": "ODD", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 6, "column": 7}},
+    {"id": "w11", "clues": {"en": "Rich", "tr": "Varlıklı", "es": "Adinerado", "pt": "Abastado", "fr": "Aisé", "de": "Wohlhabend", "it": "Benestante"}, "answer": "WEALTHY", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

@@ -1,19 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 83,
-  "difficulty": 4,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Smooth shiny cloth made by worms", "tr": "İpek", "es": "Seda", "pt": "Seda", "fr": "Soie", "de": "Seide", "it": "Seta"}, "answer": "SILK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "People marching in a festival", "tr": "Geçit töreni", "es": "Desfile", "pt": "Desfile", "fr": "Défilé", "de": "Parade", "it": "Sfilata"}, "answer": "PARADE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "Field full of grass and flowers", "tr": "Çayır", "es": "Prado", "pt": "Prado", "fr": "Prairie", "de": "Wiese", "it": "Prato"}, "answer": "MEADOW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "Strong castle above a city", "tr": "Hisar", "es": "Ciudadela", "pt": "Cidadela", "fr": "Citadelle", "de": "Zitadelle", "it": "Cittadella"}, "answer": "CITADEL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Feeling uncomfortable", "tr": "Mahcup", "es": "Incómodo", "pt": "Constrangido", "fr": "Gêné", "de": "Peinlich", "it": "Imbarazzato"}, "answer": "AWKWARD", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Move quickly up and down", "tr": "Sallamak", "es": "Agitar", "pt": "Sacudir", "fr": "Secouer", "de": "Schütteln", "it": "Scuotere"}, "answer": "SHAKE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w07", "clues": {"en": "Strong feeling when you are cross", "tr": "Öfke", "es": "Ira", "pt": "Raiva", "fr": "Colère", "de": "Wut", "it": "Rabbia"}, "answer": "ANGER", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w08", "clues": {"en": "Board on a wall for books", "tr": "Raf", "es": "Estante", "pt": "Prateleira", "fr": "Étagère", "de": "Regal", "it": "Scaffale"}, "answer": "SHELF", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
-    {"id": "w09", "clues": {"en": "Yellow food made from milk", "tr": "Peynir", "es": "Queso", "pt": "Queijo", "fr": "Fromage", "de": "Käse", "it": "Formaggio"}, "picture": "🧀", "answer": "CHEESE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w10", "clues": {"en": "Very high", "tr": "Yüce", "es": "Elevado", "pt": "Elevado", "fr": "Élevé", "de": "Erhaben", "it": "Elevato"}, "answer": "LOFTY", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 3}, "startPosition": {"row": 10, "column": 3}}
+    {"id": "w01", "clues": {"en": "How much it costs", "tr": "Fiyat", "es": "Precio", "pt": "Preço", "fr": "Ce que ça coûte", "de": "Preis", "it": "Prezzo"}, "picture": "🏷️", "answer": "PRICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Short coat", "tr": "Ceket", "es": "Chaqueta", "pt": "Jaqueta", "fr": "Veste", "de": "Jacke", "it": "Giacca"}, "answer": "JACKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "It has black and white keys", "tr": "Siyah beyaz tuşlu çalgı", "es": "Teclas blancas y negras", "pt": "Teclas brancas e pretas", "fr": "Touches noires et blanches", "de": "Klavier", "it": "Tasti bianchi e neri"}, "picture": "🎹", "answer": "PIANO", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Paper you need to get on a train", "tr": "Bilet", "es": "Billete", "pt": "Bilhete", "fr": "Billet", "de": "Fahrkarte", "it": "Biglietto"}, "answer": "TICKET", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Big cat with stripes", "tr": "Kaplan", "es": "Tigre", "pt": "Tigre", "fr": "Tigre", "de": "Großkatze mit Streifen", "it": "Tigre"}, "answer": "TIGER", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Person who decides in court", "tr": "Hakim", "es": "Juez", "pt": "Juiz", "fr": "Juge", "de": "Richter", "it": "Giudice"}, "answer": "JUDGE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w07", "clues": {"en": "School exam", "tr": "Sınav", "es": "Examen", "pt": "Prova", "fr": "Contrôle à l'école", "de": "Prüfung", "it": "Esame"}, "answer": "TEST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Person who brings food in a restaurant", "tr": "Garson", "es": "Camarero", "pt": "Garçom", "fr": "Serveur", "de": "Kellner", "it": "Cameriere"}, "answer": "WAITER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w09", "clues": {"en": "You see with it", "tr": "Göz", "es": "Ojo", "pt": "Olho", "fr": "Œil", "de": "Auge", "it": "Occhio"}, "picture": "👁️", "answer": "EYE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 6, "column": 5}}
   ]
 }

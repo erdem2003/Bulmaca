@@ -2,10 +2,8 @@ package com.crosspaw.app.presentation.game.components
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -15,23 +13,24 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.graphics.drawscope.translate
-import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -39,132 +38,112 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.min
 import com.crosspaw.app.R
+import com.crosspaw.app.domain.engine.AnswerChecker
 import com.crosspaw.app.domain.model.ArrowType
 import com.crosspaw.app.domain.model.BoardState
 import com.crosspaw.app.domain.model.Position
 import com.crosspaw.app.domain.model.PuzzleCell
+import com.crosspaw.app.presentation.city.DesignUnits
+import kotlin.math.min
 
-/** Sizes of the board (approved option A, "temiz, klavyeli"). */
+/** Sizes of the board, as parts of one cell step (cell and gap) unless given in design units. */
 object BoardMetrics {
-    val MaxCell = 60.dp
-    val MinCell = 14.dp
-    val Gap = 2.dp
-    val Frame = 3.dp
-    val CellCorner = 3.dp
-    val ArrowSize = 10.dp
-    const val LETTER_SCALE = 0.56f
-    const val PICTURE_SCALE = 0.58f
-    const val SINGLE_CLUE_SCALE = 0.21f
-    const val DOUBLE_CLUE_SCALE = 0.185f
-    const val MIN_CLUE_SCALE = 0.13f
-}
-
-/** Colors of option A. */
-object GameColors {
-    val Background = Color.White
-    val Ink = Color(0xFF24324D)
-    val Accent = Color(0xFF2F80ED)
-    val Soft = Color(0xFFEEF3FA)
-    val Muted = Color(0xFF8A96AD)
-    val Grid = Color(0xFF7D95B8)
-    val Clue = Color(0xFFCFDFF4)
-    val ClueSelected = Color(0xFFBCD6F6)
-    val ClueHalf = Color(0x2E2F80ED)
-    val ClueInk = Color(0xFF1F2B44)
-    val Letter = Color.White
-    val LetterInk = Color(0xFF1C2C4C)
-    val LetterShade = Color(0x213C5A8C)
-    val Word = Color(0xFFE6F0FF)
-    val Active = Color(0xFFFFE066)
-    val ActiveRing = Color(0xFFD9A300)
-    val Wrong = Color(0xFFFFE3E6)
-    val WrongInk = Color(0xFFD62839)
-    val Revealed = Color(0xFF1F8A43)
-    val Empty = Color(0xFFE9EEF5)
-    val EmptyHatch = Color(0x29687EA5)
-    val Arrow = Color(0xFF5D6F8F)
+    const val MAX_STEP = 150
+    const val PANEL_PADDING = 20
+    const val PANEL_CORNER = 48
+    const val PANEL_EDGE = 3
+    const val GAP = 0.047f
+    const val CORNER = 0.17f
+    const val LIP = 0.06f
+    const val RING = 0.05f
+    const val ARROW = 0.33f
+    const val LETTER = 0.58f
+    const val PICTURE = 0.54f
+    const val CLUE = 0.235f
+    const val DOUBLE_CLUE = 0.2f
+    const val MIN_CLUE = 0.1f
 }
 
 /**
- * The puzzle grid. Cells grow to fill the space they are given, up to [BoardMetrics.MaxCell], so a
- * bigger level gets smaller cells. Arrows are drawn above the cells, on the edge of the clue cell.
+ * The puzzle grid on a frosted glass panel. Cells grow to fill the space they are given, up to
+ * [BoardMetrics.MAX_STEP], so a bigger level gets smaller cells. Arrows are drawn above the cells,
+ * on the edge between the clue and the first letter.
+ *
+ * @param glass draws the panel behind the cells.
  */
 @Composable
 fun PuzzleBoard(
     state: BoardState,
+    u: DesignUnits,
     onCell: (Position) -> Unit,
     onClue: (Position, Int) -> Unit,
+    glass: @Composable Modifier.() -> Modifier,
     modifier: Modifier = Modifier,
+    alignment: Alignment = Alignment.Center,
 ) {
     val puzzle = state.grid.puzzle
-    BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
-        val m = BoardMetrics
-        val byWidth = (maxWidth - m.Frame * 2 - m.Gap * (puzzle.columns - 1)) / puzzle.columns
-        val byHeight = (maxHeight - m.Frame * 2 - m.Gap * (puzzle.rows - 1)) / puzzle.rows
-        val cell = min(m.MaxCell, min(byWidth, byHeight)).coerceAtLeast(m.MinCell)
-        Box(
-            Modifier
-                .background(GameColors.Grid, RoundedCornerShape(6.dp))
-                .padding(m.Frame),
-        ) {
-            Column(verticalArrangement = Arrangement.spacedBy(m.Gap)) {
+    val solved = remember(state.grid, state.entries) {
+        puzzle.words.filter { AnswerChecker.isWordCorrect(state.grid, state.entries, it) }
+    }
+    val solvedIds = remember(solved) { solved.map { it.id }.toSet() }
+    val solvedCells = remember(solved) { solved.flatMap { it.cells }.toSet() }
+    BoxWithConstraints(modifier, contentAlignment = alignment) {
+        val padding = u(BoardMetrics.PANEL_PADDING)
+        val byWidth = (maxWidth - padding * 2) / puzzle.columns
+        val byHeight = (maxHeight - padding * 2) / puzzle.rows
+        val step = min(u(BoardMetrics.MAX_STEP), min(byWidth, byHeight))
+        Box(Modifier.glass().padding(padding)) {
+            Column {
                 state.grid.cells.forEach { row ->
-                    Row(horizontalArrangement = Arrangement.spacedBy(m.Gap)) {
-                        row.forEach { Cell(it, state, cell, onCell, onClue) }
+                    Row {
+                        row.forEach { cell ->
+                            Box(Modifier.size(step).padding(step * BoardMetrics.GAP / 2)) {
+                                when (cell) {
+                                    is PuzzleCell.Empty -> EmptyCell(step)
+                                    is PuzzleCell.Letter -> LetterCell(cell, state, step, cell.position in solvedCells) { onCell(cell.position) }
+                                    is PuzzleCell.Clue -> ClueCell(cell, state, step, solvedIds, onClue)
+                                }
+                            }
+                        }
                     }
                 }
             }
-            Arrows(state, cell, Modifier.matchParentSize())
+            Arrows(state, step, Modifier.matchParentSize())
         }
     }
 }
 
 @Composable
-private fun Cell(cell: PuzzleCell, state: BoardState, size: Dp, onCell: (Position) -> Unit, onClue: (Position, Int) -> Unit) {
-    when (cell) {
-        is PuzzleCell.Empty -> EmptyCell(size)
-        is PuzzleCell.Letter -> LetterCell(cell, state, size) { onCell(cell.position) }
-        is PuzzleCell.Clue -> ClueCell(cell, state, size, onClue)
-    }
+private fun EmptyCell(step: Dp) {
+    Box(Modifier.fillMaxSize().drawBehind { drawGlassTile(GameColors.Empty, GameColors.EmptyEdge, step.toPx()) })
 }
 
-private val CellShape = RoundedCornerShape(BoardMetrics.CellCorner)
+private class TileLook(val face: List<Color>, val lip: Color, val ink: Color)
+
+private val LetterLook = TileLook(GameColors.Letter, GameColors.LetterLip, GameColors.Ink)
+private val WordLook = TileLook(GameColors.Word, GameColors.WordLip, GameColors.Ink)
+private val SolvedLook = TileLook(GameColors.Solved, GameColors.SolvedLip, GameColors.Ink)
+private val WrongLook = TileLook(GameColors.Wrong, GameColors.WrongLip, GameColors.WrongInk)
+private val RevealedLook = TileLook(GameColors.Revealed, GameColors.RevealedLip, GameColors.RevealedInk)
 
 @Composable
-private fun EmptyCell(size: Dp) {
-    Box(
-        Modifier
-            .size(size)
-            .background(GameColors.Empty, CellShape)
-            .clipToBounds()
-            .drawBehind {
-                val step = 7.dp.toPx()
-                val w = 3.dp.toPx()
-                var x = -this.size.height
-                while (x < this.size.width) {
-                    drawLine(GameColors.EmptyHatch, Offset(x, this.size.height), Offset(x + this.size.height, 0f), w)
-                    x += step
-                }
-            },
-    )
-}
-
-@Composable
-private fun LetterCell(cell: PuzzleCell.Letter, state: BoardState, size: Dp, onClick: () -> Unit) {
+private fun LetterCell(cell: PuzzleCell.Letter, state: BoardState, step: Dp, isSolved: Boolean, onClick: () -> Unit) {
     val position = cell.position
     val isActive = position == state.selection.activePosition && !state.isCompleted
-    val isWrong = position in state.markedWrong
     val isRevealed = position in state.revealed
-    val fill = when {
-        isWrong -> GameColors.Wrong
-        isActive -> GameColors.Active
-        position in state.selectedWord.cells -> GameColors.Word
-        else -> GameColors.Letter
+    val look = when {
+        position in state.markedWrong -> WrongLook
+        isSolved -> SolvedLook
+        isRevealed -> RevealedLook
+        isActive -> LetterLook
+        position in state.selectedWord.cells -> WordLook
+        else -> LetterLook
     }
     val letter = state.entries[position]
     // Never names the solution: only what the player typed.
@@ -176,77 +155,93 @@ private fun LetterCell(cell: PuzzleCell.Letter, state: BoardState, size: Dp, onC
     Box(
         contentAlignment = Alignment.Center,
         modifier = Modifier
-            .size(size)
-            .background(fill, CellShape)
-            .then(if (isActive) Modifier.border(2.dp, GameColors.ActiveRing, CellShape) else Modifier)
+            .fillMaxSize()
             .drawBehind {
-                if (!isActive) drawRect(GameColors.LetterShade, Offset(0f, this.size.height - 2.dp.toPx()), Size(this.size.width, 2.dp.toPx()))
+                val s = step.toPx()
+                drawTile(look, s)
+                if (isActive) {
+                    val ring = s * BoardMetrics.RING
+                    drawRoundRect(
+                        GameColors.ActiveRing, Offset(ring / 2, ring / 2), Size(size.width - ring, size.height - ring),
+                        CornerRadius(s * BoardMetrics.CORNER - ring / 2), Stroke(ring),
+                    )
+                    if (letter == null) {
+                        val h = s * 0.055f
+                        drawRoundRect(GameColors.ActiveRing, Offset(size.width * 0.28f, size.height * 0.8f - h), Size(size.width * 0.44f, h), CornerRadius(h / 2))
+                    }
+                }
             }
             .clickable(remember { MutableInteractionSource() }, indication = null, role = Role.Button, onClick = onClick)
             .semantics { contentDescription = description },
     ) {
-        if (letter != null) {
-            BoardText(
-                text = letter.toString(),
-                size = size * BoardMetrics.LETTER_SCALE,
-                color = when {
-                    isWrong -> GameColors.WrongInk
-                    isRevealed -> GameColors.Revealed
-                    else -> GameColors.LetterInk
-                },
-            )
-        }
+        if (letter != null) BoardText(letter.toString(), step * BoardMetrics.LETTER, look.ink)
         if (isRevealed) {
-            Box(
-                Modifier
-                    .align(Alignment.TopEnd)
-                    .padding(size * 0.08f)
-                    .size(size * 0.11f)
-                    .background(GameColors.Revealed, CircleShape),
-            )
+            Box(Modifier.align(Alignment.TopEnd).padding(step * 0.03f)) { BoardText(HINT_MARK, step * 0.2f, Color.Unspecified, bold = false) }
         }
     }
 }
 
+private const val HINT_MARK = "\uD83D\uDCA1"
+
 @Composable
-private fun ClueCell(cell: PuzzleCell.Clue, state: BoardState, size: Dp, onClick: (Position, Int) -> Unit) {
+private fun ClueCell(cell: PuzzleCell.Clue, state: BoardState, step: Dp, solvedIds: Set<String>, onClick: (Position, Int) -> Unit) {
     val words = cell.wordIds.map(state.grid.wordsById::getValue)
     val double = words.size == 2
-    val locale = LocalConfiguration.current.locales[0]
+    val isSelected = state.selection.wordId in cell.wordIds && !state.isCompleted
+    val isDone = solvedIds.containsAll(cell.wordIds)
     Column(
-        Modifier
-            .size(size)
-            .background(if (state.selection.wordId in cell.wordIds) GameColors.ClueSelected else GameColors.Clue, CellShape),
+        Modifier.fillMaxSize().drawBehind {
+            val s = step.toPx()
+            when {
+                isSelected -> {
+                    drawGlassTile(GameColors.ClueSelected, GameColors.ClueRing, s, BoardMetrics.RING)
+                }
+                else -> drawGlassTile(if (isDone) GameColors.ClueDone else GameColors.Clue, GameColors.ClueEdge, s)
+            }
+        },
     ) {
         words.forEachIndexed { index, word ->
-            if (index == 1) Box(Modifier.fillMaxWidth().height(2.dp).background(GameColors.Grid))
-            val selectedHalf = double && state.selection.wordId == word.id
+            if (index == 1) Box(Modifier.fillMaxWidth().padding(horizontal = step * 0.06f).height(step * 0.02f).background(GameColors.ClueEdge))
+            // In a double cell the clue that is not selected steps back.
+            val faded = word.id in solvedIds || (double && isSelected && state.selection.wordId != word.id)
+            val startsRight = word.startPosition.column > word.cluePosition.column
             Box(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier
                     .weight(1f)
                     .fillMaxWidth()
-                    .then(if (selectedHalf) Modifier.background(GameColors.ClueHalf) else Modifier)
                     .clickable(remember { MutableInteractionSource() }, indication = null, role = Role.Button) {
                         onClick(cell.position, index)
                     }
                     .semantics { contentDescription = word.clue }
-                    .padding(horizontal = 2.dp, vertical = 1.dp),
+                    .alpha(if (faded) 0.75f else 1f)
+                    // Room for the arrow that sits on the edge.
+                    .padding(start = step * 0.05f, end = step * if (startsRight) 0.13f else 0.05f, bottom = step * if (startsRight || double) 0f else 0.06f),
             ) {
                 val picture = word.picture
                 if (picture != null) {
-                    BoardText(picture, size * BoardMetrics.PICTURE_SCALE * (if (double) 0.55f else 1f), Color.Unspecified, bold = false)
+                    BoardText(picture, step * BoardMetrics.PICTURE * (if (double) 0.6f else 1f), Color.Unspecified, bold = false)
                 } else {
-                    // Display only: the language's own capitals (Turkish "ı" stays dotless).
-                    ClueText(
-                        word.clue.uppercase(locale),
-                        size * if (double) BoardMetrics.DOUBLE_CLUE_SCALE else BoardMetrics.SINGLE_CLUE_SCALE,
-                        size,
-                    )
+                    ClueText(word.clue, step, step * if (double) BoardMetrics.DOUBLE_CLUE else BoardMetrics.CLUE)
                 }
             }
         }
     }
+}
+
+/** A raised tile: colored face with a darker lower lip. */
+private fun DrawScope.drawTile(look: TileLook, step: Float) {
+    val radius = CornerRadius(step * BoardMetrics.CORNER)
+    drawRoundRect(look.lip, cornerRadius = radius)
+    drawRoundRect(Brush.verticalGradient(look.face), size = Size(size.width, size.height - step * BoardMetrics.LIP), cornerRadius = radius)
+}
+
+/** A see-through tile with a fine edge. */
+private fun DrawScope.drawGlassTile(fill: Color, edge: Color, step: Float, edgeWidth: Float = 0.02f) {
+    val radius = step * BoardMetrics.CORNER
+    val w = step * edgeWidth
+    drawRoundRect(fill, cornerRadius = CornerRadius(radius))
+    drawRoundRect(edge, Offset(w / 2, w / 2), Size(size.width - w, size.height - w), CornerRadius(radius - w / 2), Stroke(w))
 }
 
 /** Text tied to the cell size, not to the system font scale, so it always fits the grid. */
@@ -264,60 +259,75 @@ private fun BoardText(text: String, size: Dp, color: Color, bold: Boolean = true
     BasicText(text, style = style, maxLines = 1, softWrap = false)
 }
 
-/** Shrinks to fit the clue cell; long clues wrap over up to three lines. */
+/** Shrinks until its longest word fits on one line, so words are never broken in the middle. */
 @Composable
-private fun ClueText(text: String, max: Dp, cell: Dp) {
+private fun ClueText(text: String, step: Dp, max: Dp) {
     val density = LocalDensity.current
-    val style = with(density) {
-        TextStyle(
-            color = GameColors.ClueInk,
-            fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center,
-            lineHeight = (max * 1.02f).toSp(),
+    val measurer = rememberTextMeasurer()
+    BoxWithConstraints(contentAlignment = Alignment.Center) {
+        val style = remember(text, max, constraints, density) {
+            val full = with(density) { max.toSp() }
+            val style = TextStyle(Color.White, full, FontWeight.Bold, textAlign = TextAlign.Center)
+            val longest = text.split(' ', '-').maxOf { measurer.measure(it, style, softWrap = false).size.width }
+            // One percent of slack for rounding.
+            val share = min(1f, constraints.maxWidth * 0.99f / longest.coerceAtLeast(1))
+            style.copy(fontSize = full * share)
+        }
+        val smallest = with(density) { (step * BoardMetrics.MIN_CLUE).toSp() }
+        BasicText(
+            text = text,
+            style = style.copy(lineHeight = 1.05.em),
+            autoSize = TextAutoSize.StepBased(minFontSize = if (smallest < style.fontSize) smallest else style.fontSize * 0.9f, maxFontSize = style.fontSize),
+            maxLines = 3,
         )
     }
-    val autoSize = with(density) {
-        TextAutoSize.StepBased(minFontSize = (cell * BoardMetrics.MIN_CLUE_SCALE).toSp(), maxFontSize = max.toSp())
-    }
-    BasicText(text, style = style, autoSize = autoSize, maxLines = 3)
 }
 
-/** Small arrows on the edge of each clue cell that faces the first letter (docs/GAMEPLAY.md §2). */
+/** Round arrows between each clue and its first letter (docs/GAMEPLAY.md §2). */
 @Composable
-private fun Arrows(state: BoardState, cell: Dp, modifier: Modifier) {
+private fun Arrows(state: BoardState, step: Dp, modifier: Modifier) {
     Canvas(modifier) {
-        val step = (cell + BoardMetrics.Gap).toPx()
-        val c = cell.toPx()
-        val frame = BoardMetrics.Frame.toPx()
-        val a = BoardMetrics.ArrowSize.toPx()
+        val s = step.toPx()
         for (word in state.grid.puzzle.words) {
             val clue = state.grid.cellAt(word.cluePosition) as? PuzzleCell.Clue ?: continue
             val arrow = word.arrowType ?: continue
-            val left = frame + word.cluePosition.column * step
-            val top = frame + word.cluePosition.row * step
+            val left = word.cluePosition.column * s
+            val top = word.cluePosition.row * s
             val half = when {
                 clue.wordIds.size == 1 -> 0.5f
                 clue.wordIds.indexOf(word.id) == 0 -> 0.25f
                 else -> 0.75f
             }
             val startsRight = word.startPosition.column > word.cluePosition.column
-            val origin = if (startsRight) Offset(left + c - a, top + c * half - a / 2) else Offset(left + c / 2 - a / 2, top + c - a)
-            translate(origin.x, origin.y) { drawArrow(arrow, a) }
+            drawArrow(arrow, if (startsRight) Offset(left + s, top + s * half) else Offset(left + s / 2, top + s), s * BoardMetrics.ARROW)
         }
     }
 }
 
-private fun DrawScope.drawArrow(arrow: ArrowType, size: Float) {
-    val u = size / 10
-    val points = when (arrow) {
-        ArrowType.RIGHT -> listOf(2f to 2f, 9f to 5f, 2f to 8f)
-        ArrowType.DOWN -> listOf(2f to 2f, 8f to 2f, 5f to 9f)
-        ArrowType.RIGHT_THEN_DOWN -> listOf(1f to 1f, 6f to 1f, 6f to 5f, 8.5f to 5f, 5f to 9.5f, 1.5f to 5f, 4f to 5f, 4f to 3f, 1f to 3f)
-        ArrowType.DOWN_THEN_RIGHT -> listOf(1f to 1f, 3f to 1f, 3f to 4f, 5f to 4f, 5f to 1.5f, 9.5f to 5f, 5f to 8.5f, 5f to 6f, 1f to 6f)
+/** Half the side of the square the arrow lines are given in. */
+private const val ARROW_HALF = 20f
+private val RightLines = listOf(listOf(4f to 20f, 30f to 20f), listOf(20f to 9f, 32f to 20f, 20f to 31f))
+private val RightThenDownLines = listOf(listOf(5f to 10f, 22f to 10f, 22f to 29f), listOf(12f to 20f, 22f to 31f, 32f to 20f))
+
+private fun DrawScope.drawArrow(arrow: ArrowType, center: Offset, diameter: Float) {
+    drawCircle(Color.White, diameter / 2, center)
+    drawCircle(GameColors.Arrow, diameter * 0.43f, center)
+    // The downward arrows are the rightward ones mirrored on the diagonal.
+    val (lines, mirrored) = when (arrow) {
+        ArrowType.RIGHT -> RightLines to false
+        ArrowType.DOWN -> RightLines to true
+        ArrowType.RIGHT_THEN_DOWN -> RightThenDownLines to false
+        ArrowType.DOWN_THEN_RIGHT -> RightThenDownLines to true
     }
+    val scale = diameter / 76f
     val path = Path().apply {
-        points.forEachIndexed { i, (x, y) -> if (i == 0) moveTo(x * u, y * u) else lineTo(x * u, y * u) }
-        close()
+        for (line in lines) {
+            line.forEachIndexed { i, (a, b) ->
+                val x = center.x + ((if (mirrored) b else a) - ARROW_HALF) * scale
+                val y = center.y + ((if (mirrored) a else b) - ARROW_HALF) * scale
+                if (i == 0) moveTo(x, y) else lineTo(x, y)
+            }
+        }
     }
-    drawPath(path, GameColors.Arrow)
+    drawPath(path, GameColors.Ink, style = Stroke(7 * scale, cap = StrokeCap.Round, join = StrokeJoin.Round))
 }

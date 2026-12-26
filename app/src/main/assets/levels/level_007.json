@@ -1,18 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 7,
-  "difficulty": 2,
-  "rows": 8,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "It goes through a needle", "tr": "İplik", "es": "Hilo", "pt": "Linha de costura", "fr": "Fil", "de": "Faden", "it": "Filo"}, "picture": "🧵", "answer": "THREAD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "It follows you in the sun", "tr": "Gölge", "es": "Sombra", "pt": "Sombra", "fr": "Ombre", "de": "Schatten", "it": "Ombra"}, "answer": "SHADOW", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Help in words", "tr": "Öğüt", "es": "Consejo", "pt": "Conselho", "fr": "Conseil", "de": "Ratschlag", "it": "Consiglio"}, "answer": "ADVICE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Not strong", "tr": "Zayıf (güçsüz)", "es": "Débil", "pt": "Fraco", "fr": "Faible", "de": "Schwach", "it": "Debole"}, "answer": "WEAK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w05", "clues": {"en": "You pay with it", "tr": "Para", "es": "Dinero", "pt": "Dinheiro", "fr": "Argent", "de": "Geld", "it": "Soldi"}, "picture": "💵", "answer": "MONEY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w06", "clues": {"en": "Where the sun rises", "tr": "Doğu", "es": "Este", "pt": "Leste", "fr": "Là où se lève le soleil", "de": "Osten", "it": "Est"}, "answer": "EAST", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 4, "column": 6}},
-    {"id": "w07", "clues": {"en": "It opens a lock", "tr": "Anahtar", "es": "Llave", "pt": "Chave", "fr": "Clé", "de": "Schlüssel", "it": "Chiave"}, "picture": "🔑", "answer": "KEY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 4, "column": 5}},
-    {"id": "w08", "clues": {"en": "Not shallow", "tr": "Derin", "es": "Profundo", "pt": "Fundo", "fr": "Profond", "de": "Tief", "it": "Profondo"}, "answer": "DEEP", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w09", "clues": {"en": "7 + 1", "tr": "7 + 1", "es": "7 + 1", "pt": "7 + 1", "fr": "7 + 1", "de": "7 + 1", "it": "7 + 1"}, "answer": "EIGHT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
+    {"id": "w01", "clues": {"en": "Big vehicle for carrying goods", "tr": "Kamyon", "es": "Camión", "pt": "Caminhão", "fr": "Camion", "de": "Lastwagen", "it": "Camion"}, "answer": "TRUCK", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Long flat stick for drawing lines", "tr": "Cetvel", "es": "Regla", "pt": "Régua", "fr": "Règle", "de": "Lineal", "it": "Righello"}, "answer": "RULER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Use your head", "tr": "Düşünmek", "es": "Pensar", "pt": "Pensar", "fr": "Penser", "de": "Denken", "it": "Pensare"}, "answer": "THINK", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Toy that flies on a string", "tr": "Uçurtma", "es": "Cometa", "pt": "Pipa", "fr": "Cerf-volant", "de": "Drachen", "it": "Aquilone"}, "picture": "🪁", "answer": "KITE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Use your nose", "tr": "Koklamak", "es": "Oler", "pt": "Cheirar", "fr": "Sentir avec le nez", "de": "Riechen", "it": "Annusare"}, "answer": "SMELL", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 2, "column": 6}},
+    {"id": "w06", "clues": {"en": "Go on a horse or bike", "tr": "Ata binmek", "es": "Montar", "pt": "Andar a cavalo", "fr": "Monter à cheval", "de": "Reiten", "it": "Cavalcare"}, "picture": "🏇", "answer": "RIDE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "Toy that looks like a person", "tr": "Oyuncak bebek", "es": "Muñeca", "pt": "Boneca", "fr": "Poupée", "de": "Puppe", "it": "Bambola"}, "picture": "🪆", "answer": "DOLL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 3}, "startPosition": {"row": 6, "column": 3}}
   ]
 }

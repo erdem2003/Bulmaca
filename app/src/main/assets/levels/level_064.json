@@ -1,20 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 64,
-  "difficulty": 4,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Not dangerous", "tr": "Zararsız", "es": "Inofensivo", "pt": "Inofensivo", "fr": "Inoffensif", "de": "Harmlos", "it": "Innocuo"}, "answer": "HARMLESS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Small paper with a name on it", "tr": "Etiket", "es": "Etiqueta", "pt": "Etiqueta", "fr": "Étiquette", "de": "Etikett", "it": "Etichetta"}, "picture": "🏷️", "answer": "LABEL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Feeling of being afraid", "tr": "Korku", "es": "Miedo", "pt": "Medo", "fr": "Peur", "de": "Angst", "it": "Paura"}, "answer": "FEAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Very noisy", "tr": "Gürültülü", "es": "Ruidoso", "pt": "Barulhento", "fr": "Bruyant", "de": "Laut", "it": "Rumoroso"}, "answer": "LOUD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Stay away from", "tr": "Kaçınmak", "es": "Evitar", "pt": "Evitar", "fr": "Éviter", "de": "Vermeiden", "it": "Evitare"}, "answer": "AVOID", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w06", "clues": {"en": "Sea girl with a fish tail", "tr": "Deniz kızı", "es": "Sirena", "pt": "Sereia", "fr": "Sirène", "de": "Meerjungfrau", "it": "Sirena"}, "picture": "🧜", "answer": "MERMAID", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w07", "clues": {"en": "Precious stone for jewelry", "tr": "Değerli taş", "es": "Gema", "pt": "Gema", "fr": "Gemme", "de": "Edelstein", "it": "Gemma"}, "answer": "GEMSTONE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "Not difficult", "tr": "Kolay", "es": "Fácil", "pt": "Fácil", "fr": "Facile", "de": "Leicht", "it": "Facile"}, "answer": "EASY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w09", "clues": {"en": "Go up", "tr": "Yükselmek", "es": "Ascender", "pt": "Subir", "fr": "Monter", "de": "Aufsteigen", "it": "Salire"}, "answer": "ASCEND", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w10", "clues": {"en": "Bottom part of your face", "tr": "Çene", "es": "Barbilla", "pt": "Queixo", "fr": "Menton", "de": "Kinn", "it": "Mento"}, "answer": "CHIN", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
-    {"id": "w11", "clues": {"en": "Clothes everyone in a group wears", "tr": "Üniforma", "es": "Uniforme", "pt": "Uniforme", "fr": "Uniforme", "de": "Uniform", "it": "Divisa"}, "answer": "UNIFORM", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 10, "column": 1}}
+    {"id": "w01", "clues": {"en": "Long animal with no legs", "tr": "Yılan", "es": "Serpiente", "pt": "Cobra", "fr": "Serpent", "de": "Schlange", "it": "Serpente"}, "answer": "SNAKE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Nice to people", "tr": "Nazik", "es": "Amable", "pt": "Gentil", "fr": "Gentil", "de": "Nett", "it": "Gentile"}, "answer": "KIND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "You wash your body in it", "tr": "Küvet, banyo", "es": "Bañera", "pt": "Banheira", "fr": "Bain", "de": "Badewanne", "it": "Vasca da bagno"}, "picture": "🛁", "answer": "BATH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "It has buttons", "tr": "Gömlek", "es": "Camisa", "pt": "Camisa", "fr": "Chemise", "de": "Hemd", "it": "Camicia"}, "answer": "SHIRT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Bread with cheese inside", "tr": "İki ekmek arası", "es": "Pan con algo dentro", "pt": "Pão com recheio", "fr": "Deux tranches de pain garnies", "de": "Belegtes Brot", "it": "Pane con dentro qualcosa"}, "picture": "🥪", "answer": "SANDWICH", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "It has four wheels", "tr": "Araba", "es": "Coche", "pt": "Carro", "fr": "Voiture", "de": "Auto", "it": "Macchina"}, "picture": "🚗", "answer": "CAR", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w07", "clues": {"en": "Shortest month", "tr": "Şubat", "es": "Febrero", "pt": "Fevereiro", "fr": "Février", "de": "Kürzester Monat", "it": "Febbraio"}, "answer": "FEBRUARY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Not small", "tr": "Küçüğün zıttı", "es": "Grande", "pt": "Grande", "fr": "Grand", "de": "Groß", "it": "Grande"}, "answer": "BIG", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Not alone", "tr": "Birlikte", "es": "Juntos", "pt": "Juntos", "fr": "Ensemble", "de": "Zusammen", "it": "Insieme"}, "answer": "TOGETHER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 4008,
+  "difficulty": 4,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Love and care for deeply", "tr": "Değer vermek", "es": "Apreciar", "pt": "Estimar", "fr": "Chérir", "de": "Schätzen", "it": "Avere caro"}, "answer": "CHERISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Front of your body", "tr": "Göğüs", "es": "Pecho", "pt": "Peito", "fr": "Poitrine", "de": "Brust", "it": "Petto"}, "answer": "CHEST", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Do what you tried to do", "tr": "Başarılı olmak", "es": "Tener éxito", "pt": "Ter sucesso", "fr": "Réussir", "de": "Gelingen", "it": "Riuscire"}, "answer": "SUCCEED", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Small glowing piece of coal", "tr": "Kor", "es": "Brasa", "pt": "Brasa", "fr": "Braise", "de": "Glut", "it": "Brace"}, "answer": "EMBER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Walk around with no plan", "tr": "Dolaşmak", "es": "Deambular", "pt": "Vaguear", "fr": "Flâner", "de": "Umherwandern", "it": "Vagabondare"}, "answer": "WANDER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w06", "clues": {"en": "Run after", "tr": "Kovalamak", "es": "Perseguir", "pt": "Perseguir", "fr": "Poursuivre", "de": "Jagen", "it": "Inseguire"}, "answer": "CHASE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Not shaking", "tr": "Sabit", "es": "Estable", "pt": "Estável", "fr": "Stable", "de": "Stetig", "it": "Stabile"}, "answer": "STEADY", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Decorate", "tr": "Süslemek", "es": "Adornar", "pt": "Adornar", "fr": "Orner", "de": "Schmücken", "it": "Adornare"}, "answer": "ADORN", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
+  ]
+}

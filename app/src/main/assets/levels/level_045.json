@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 45,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Color of the night", "tr": "Siyah", "es": "Negro", "pt": "Preto", "fr": "Noir", "de": "Schwarz", "it": "Nero"}, "answer": "BLACK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Red liquid in your body", "tr": "Kan", "es": "Sangre", "pt": "Sangue", "fr": "Sang", "de": "Blut", "it": "Sangue"}, "answer": "BLOOD", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Ice rock with a bright tail", "tr": "Kuyruklu yıldız", "es": "Cometa", "pt": "Cometa", "fr": "Comète", "de": "Komet", "it": "Cometa"}, "answer": "COMET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Jump into water head first", "tr": "Dalmak", "es": "Bucear", "pt": "Mergulhar", "fr": "Plonger", "de": "Tauchen", "it": "Tuffarsi"}, "answer": "DIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "Study of nature with experiments", "tr": "Bilim", "es": "Ciencia", "pt": "Ciência", "fr": "Science", "de": "Wissenschaft", "it": "Scienza"}, "answer": "SCIENCE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "It shows the time", "tr": "Duvar saati", "es": "Reloj de pared", "pt": "Relógio de parede", "fr": "Horloge", "de": "Wanduhr", "it": "Orologio"}, "picture": "🕰️", "answer": "CLOCK", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w07", "clues": {"en": "A king lives in it", "tr": "Kale (yapı)", "es": "Castillo", "pt": "Castelo", "fr": "Château", "de": "Burg", "it": "Castello"}, "picture": "🏰", "answer": "CASTLE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w08", "clues": {"en": "Pleasant smell", "tr": "Koku", "es": "Aroma", "pt": "Aroma", "fr": "Parfum", "de": "Duft", "it": "Profumo"}, "answer": "SCENT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
-    {"id": "w09", "clues": {"en": "Show with clowns and acrobats", "tr": "Sirk", "es": "Circo", "pt": "Circo", "fr": "Cirque", "de": "Zirkus", "it": "Circo"}, "picture": "🎪", "answer": "CIRCUS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 6, "column": 2}},
-    {"id": "w10", "clues": {"en": "A bird flies with it", "tr": "Kanat", "es": "Ala", "pt": "Asa", "fr": "Aile", "de": "Flügel", "it": "Ala"}, "answer": "WING", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w11", "clues": {"en": "Ready to eat, said of fruit", "tr": "Olgun", "es": "Maduro", "pt": "Maduro", "fr": "Mûr", "de": "Reif", "it": "Maturo"}, "answer": "RIPE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 3}, "startPosition": {"row": 9, "column": 4}}
+    {"id": "w01", "clues": {"en": "Clothes for your legs", "tr": "Pantolon", "es": "Pantalones", "pt": "Calças", "fr": "Pantalon", "de": "Hose", "it": "Pantaloni"}, "answer": "PANTS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Come to the end", "tr": "Bitirmek", "es": "Terminar", "pt": "Terminar", "fr": "Terminer", "de": "Beenden", "it": "Finire"}, "picture": "🏁", "answer": "FINISH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Go away from a place", "tr": "Ayrılmak", "es": "Salir", "pt": "Sair", "fr": "Partir", "de": "Verlassen", "it": "Partire"}, "answer": "LEAVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "A dog or a cat is one", "tr": "Hayvan", "es": "Perro o gato, por ejemplo", "pt": "Cão ou gato, por exemplo", "fr": "Chien ou chat, par exemple", "de": "Tier", "it": "Cane o gatto, per esempio"}, "answer": "ANIMAL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Short journey", "tr": "Gezi", "es": "Viaje corto", "pt": "Passeio", "fr": "Petit voyage", "de": "Ausflug", "it": "Gita"}, "answer": "TRIP", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Animal at home", "tr": "Evcil hayvan", "es": "Mascota", "pt": "Animal de estimação", "fr": "Animal de compagnie", "de": "Haustier", "it": "Animale domestico"}, "answer": "PET", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w07", "clues": {"en": "Wish for something good", "tr": "Umut etmek", "es": "Esperar", "pt": "Esperar", "fr": "Espérer", "de": "Hoffen", "it": "Sperare"}, "answer": "HOPE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "You carry water in it", "tr": "Kova", "es": "Cubo", "pt": "Balde", "fr": "Seau", "de": "Eimer", "it": "Secchio"}, "picture": "🪣", "answer": "BUCKET", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

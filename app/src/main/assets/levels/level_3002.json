@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 3002,
+  "difficulty": 3,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Long thin line of color", "tr": "Çizgi", "es": "Raya", "pt": "Listra", "fr": "Rayure", "de": "Streifen", "it": "Striscia"}, "answer": "STRIPE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Pink part in your mouth for tasting", "tr": "Dil", "es": "Lengua", "pt": "Língua", "fr": "Langue", "de": "Zunge", "it": "Lingua"}, "picture": "👅", "answer": "TONGUE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Force that pulls things down", "tr": "Yerçekimi", "es": "Gravedad", "pt": "Gravidade", "fr": "Gravité", "de": "Schwerkraft", "it": "Gravità"}, "answer": "GRAVITY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Soft thing for washing dishes", "tr": "Sünger", "es": "Esponja", "pt": "Esponja", "fr": "Éponge", "de": "Schwamm", "it": "Spugna"}, "picture": "🧽", "answer": "SPONGE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Going up very sharply", "tr": "Dik", "es": "Empinado", "pt": "Íngreme", "fr": "Raide", "de": "Steil", "it": "Ripido"}, "answer": "STEEP", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "Smelling nice", "tr": "Mis kokulu", "es": "Fragante", "pt": "Perfumado", "fr": "Parfumé", "de": "Duftend", "it": "Profumato"}, "answer": "FRAGRANT", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Wish to eat", "tr": "İştah", "es": "Apetito", "pt": "Apetite", "fr": "Appétit", "de": "Appetit", "it": "Appetito"}, "answer": "APPETITE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Nervous with new people", "tr": "Utangaç", "es": "Vergonzoso", "pt": "Envergonhado", "fr": "Réservé", "de": "Scheu", "it": "Riservato"}, "answer": "SHY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}}
+  ]
+}

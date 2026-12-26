@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 3006,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Real, not fake", "tr": "Gerçek", "es": "Genuino", "pt": "Genuíno", "fr": "Authentique", "de": "Echt", "it": "Autentico"}, "answer": "GENUINE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Tiny fish that looks like a horse", "tr": "Denizatı", "es": "Caballito de mar", "pt": "Cavalo-marinho", "fr": "Hippocampe", "de": "Seepferdchen", "it": "Cavalluccio marino"}, "answer": "SEAHORSE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Stop before acting, unsure", "tr": "Tereddüt etmek", "es": "Dudar", "pt": "Hesitar", "fr": "Hésiter", "de": "Zögern", "it": "Esitare"}, "answer": "HESITATE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Paper you get after paying", "tr": "Fiş", "es": "Recibo", "pt": "Recibo", "fr": "Reçu", "de": "Quittung", "it": "Scontrino"}, "answer": "RECEIPT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "You invite them home", "tr": "Misafir", "es": "Invitado", "pt": "Convidado", "fr": "Invité", "de": "Gast", "it": "Ospite"}, "answer": "GUEST", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Tied part of a rope", "tr": "Düğüm", "es": "Nudo", "pt": "Nó", "fr": "Nœud", "de": "Knoten", "it": "Nodo"}, "answer": "KNOT", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "A plant grows from it", "tr": "Tohum", "es": "Semilla", "pt": "Semente", "fr": "Graine", "de": "Samen", "it": "Seme"}, "answer": "SEED", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w08", "clues": {"en": "Watching carefully", "tr": "Uyanık", "es": "Alerta", "pt": "Alerta", "fr": "Vigilant", "de": "Wachsam", "it": "Vigile"}, "answer": "ALERT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "It shows the days and months", "tr": "Takvim", "es": "Calendario", "pt": "Calendário", "fr": "Calendrier", "de": "Kalender", "it": "Calendario"}, "picture": "📅", "answer": "CALENDAR", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
+  ]
+}

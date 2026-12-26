@@ -1,21 +1,19 @@
 {
   "schemaVersion": 2,
   "id": 39,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 9,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Opposite of north", "tr": "Güney", "es": "Sur", "pt": "Sul", "fr": "Sud", "de": "Süden", "it": "Sud"}, "answer": "SOUTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Line where the sky meets the earth", "tr": "Ufuk", "es": "Horizonte", "pt": "Horizonte", "fr": "Horizon", "de": "Horizont", "it": "Orizzonte"}, "answer": "HORIZON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Man who does magic", "tr": "Büyücü", "es": "Mago", "pt": "Mago", "fr": "Sorcier", "de": "Zauberer", "it": "Mago"}, "picture": "🧙", "answer": "WIZARD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Talk proudly about yourself", "tr": "Övünmek", "es": "Presumir", "pt": "Gabar-se", "fr": "Se vanter", "de": "Prahlen", "it": "Vantarsi"}, "answer": "BOAST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "The sea going up and down", "tr": "Gelgit", "es": "Marea", "pt": "Maré", "fr": "Marée", "de": "Gezeiten", "it": "Marea"}, "answer": "TIDE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 1}, "startPosition": {"row": 4, "column": 1}},
-    {"id": "w06", "clues": {"en": "Need to drink", "tr": "Susuzluk", "es": "Sed", "pt": "Sede", "fr": "Soif", "de": "Durst", "it": "Sete"}, "answer": "THIRST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
-    {"id": "w07", "clues": {"en": "Not smooth", "tr": "Pürüzlü", "es": "Áspero", "pt": "Áspero", "fr": "Rugueux", "de": "Rau", "it": "Ruvido"}, "answer": "ROUGH", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w08", "clues": {"en": "Insect with a hard shiny back", "tr": "Böcek", "es": "Escarabajo", "pt": "Besouro", "fr": "Scarabée", "de": "Käfer", "it": "Scarabeo"}, "answer": "BEETLE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Shy and easily scared", "tr": "Ürkek", "es": "Tímido", "pt": "Tímido", "fr": "Timide", "de": "Schüchtern", "it": "Timido"}, "answer": "TIMID", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w10", "clues": {"en": "Far away from towns", "tr": "Uzak", "es": "Remoto", "pt": "Remoto", "fr": "Isolé", "de": "Abgelegen", "it": "Remoto"}, "answer": "REMOTE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 6, "column": 5}},
-    {"id": "w11", "clues": {"en": "Flat with no bumps", "tr": "Pürüzsüz", "es": "Liso", "pt": "Liso", "fr": "Lisse", "de": "Glatt", "it": "Liscio"}, "answer": "SMOOTH", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}},
-    {"id": "w12", "clues": {"en": "Kept out of sight", "tr": "Gizli", "es": "Oculto", "pt": "Escondido", "fr": "Caché", "de": "Versteckt", "it": "Nascosto"}, "answer": "HIDDEN", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+    {"id": "w01", "clues": {"en": "Hat for sunny days", "tr": "Şapka, kasket", "es": "Gorra", "pt": "Boné", "fr": "Casquette", "de": "Schirmmütze", "it": "Berretto"}, "picture": "🧢", "answer": "CAP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "It costs no money", "tr": "Bedava", "es": "Gratis", "pt": "Grátis", "fr": "Gratuit", "de": "Kostenlos", "it": "Gratis"}, "picture": "🆓", "answer": "FREE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Competition", "tr": "Yarışma", "es": "Concurso", "pt": "Concurso", "fr": "Concours", "de": "Wettbewerb", "it": "Concorso"}, "answer": "CONTEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w04", "clues": {"en": "Right, no mistakes", "tr": "Doğru", "es": "Sin errores", "pt": "Sem erros", "fr": "Juste, sans erreur", "de": "Richtig", "it": "Giusto"}, "answer": "CORRECT", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Use a chair", "tr": "Oturmak", "es": "Sentarse", "pt": "Sentar-se", "fr": "S'asseoir", "de": "Auf dem Stuhl ruhen", "it": "Sedersi"}, "answer": "SIT", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 3, "column": 4}},
+    {"id": "w06", "clues": {"en": "You get it on your birthday", "tr": "Hediye", "es": "Regalo", "pt": "Presentinho", "fr": "Cadeau", "de": "Geschenk", "it": "Regalo"}, "picture": "🎁", "answer": "PRESENT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "You eat it", "tr": "Yiyecek", "es": "Comida", "pt": "Comida", "fr": "Nourriture", "de": "Essen", "it": "Cibo"}, "answer": "FOOD", "direction": "DOWN", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Eyes, nose and mouth", "tr": "Yüz", "es": "Cara", "pt": "Rosto", "fr": "Visage", "de": "Gesicht", "it": "Viso"}, "answer": "FACE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "Number, 15", "tr": "On beş", "es": "Quince", "pt": "Quinze", "fr": "Quinze", "de": "Fünfzehn", "it": "Quindici"}, "answer": "FIFTEEN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w10", "clues": {"en": "Music show", "tr": "Konser", "es": "Concierto", "pt": "Show de música", "fr": "Spectacle de musique", "de": "Konzert", "it": "Concerto"}, "answer": "CONCERT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

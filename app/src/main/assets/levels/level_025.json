@@ -1,18 +1,16 @@
 {
   "schemaVersion": 2,
   "id": 25,
-  "difficulty": 2,
-  "rows": 8,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 7,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Hard brown fruit from a palm", "tr": "Hindistancevizi", "es": "Coco", "pt": "Coco", "fr": "Noix de coco", "de": "Kokosnuss", "it": "Cocco"}, "picture": "🥥", "answer": "COCONUT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Night light in the sky", "tr": "Ay (gökyüzü)", "es": "Luna", "pt": "Lua", "fr": "Lune", "de": "Mond", "it": "Luna"}, "picture": "🌙", "answer": "MOON", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Soldier on a horse long ago", "tr": "Şövalye", "es": "Caballero", "pt": "Cavaleiro", "fr": "Chevalier", "de": "Ritter", "it": "Cavaliere"}, "answer": "KNIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Press hard to get the juice out", "tr": "Sıkmak", "es": "Exprimir", "pt": "Espremer", "fr": "Presser", "de": "Auspressen", "it": "Spremere"}, "answer": "SQUEEZE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 6}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w05", "clues": {"en": "Music with words", "tr": "Şarkı", "es": "Canción", "pt": "Canção", "fr": "Chanson", "de": "Lied", "it": "Canzone"}, "answer": "SONG", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Place to buy fruit and vegetables", "tr": "Pazar", "es": "Mercado", "pt": "Mercado", "fr": "Marché", "de": "Markt", "it": "Mercato"}, "answer": "MARKET", "direction": "DOWN", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
-    {"id": "w07", "clues": {"en": "Tiny dry dirt in the air", "tr": "Toz", "es": "Polvo", "pt": "Poeira", "fr": "Poussière", "de": "Staub", "it": "Polvere"}, "answer": "DUST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "You can ride it", "tr": "At (hayvan)", "es": "Caballo", "pt": "Cavalo", "fr": "Cheval", "de": "Pferd", "it": "Cavallo"}, "picture": "🐴", "answer": "HORSE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w09", "clues": {"en": "Stone figure of a person", "tr": "Heykel", "es": "Estatua", "pt": "Estátua", "fr": "Statue", "de": "Statue", "it": "Statua"}, "answer": "STATUE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
+    {"id": "w01", "clues": {"en": "Get a ball in the air", "tr": "Yakalamak", "es": "Atrapar", "pt": "Pegar", "fr": "Attraper", "de": "Fangen", "it": "Prendere al volo"}, "answer": "CATCH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "Not true", "tr": "Yanlış", "es": "No es verdad", "pt": "Não é verdade", "fr": "Faux", "de": "Falsch", "it": "Non vero"}, "answer": "FALSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Person who grows food", "tr": "Çiftçi", "es": "Granjero", "pt": "Fazendeiro", "fr": "Fermier", "de": "Bauer", "it": "Contadino"}, "answer": "FARMER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Long yellow fruit", "tr": "Muz", "es": "Plátano", "pt": "Fruta amarela comprida", "fr": "Fruit jaune et long", "de": "Lange gelbe Frucht", "it": "Frutto giallo e lungo"}, "picture": "🍌", "answer": "BANANA", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Yellow food made from milk", "tr": "Peynir", "es": "Queso", "pt": "Queijo", "fr": "Fromage", "de": "Käse", "it": "Formaggio"}, "picture": "🧀", "answer": "CHEESE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 1}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w06", "clues": {"en": "You see with it", "tr": "Göz", "es": "Ojo", "pt": "Olho", "fr": "Œil", "de": "Auge", "it": "Occhio"}, "picture": "👁️", "answer": "EYE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "Not early", "tr": "Geç", "es": "Tarde", "pt": "Atrasado", "fr": "En retard", "de": "Spät", "it": "In ritardo"}, "answer": "LATE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}}
   ]
 }

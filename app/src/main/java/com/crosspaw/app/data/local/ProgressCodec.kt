@@ -12,13 +12,13 @@ object ProgressCodec {
 
     fun encodeStars(progress: MapProgress): String = progress.stars.joinToString(",")
 
-    fun decodeStars(text: String?): MapProgress {
+    fun decodeStars(text: String?, levelCount: Int = MapProgress.LEVEL_COUNT): MapProgress {
         // Levels are solved in order, so reading stops at the first value that is not a star count.
         val stars = text.orEmpty().split(",").map { it.trim().toIntOrNull() }
             .takeWhile { it != null && it in 1..MapProgress.MAX_STARS }
             .map { it!! }
-            .take(MapProgress.LEVEL_COUNT)
-        return MapProgress(stars)
+            .take(levelCount)
+        return MapProgress(stars, levelCount)
     }
 
     /** `level|row,col,X;row,col,Y|row,col;...|hints` */

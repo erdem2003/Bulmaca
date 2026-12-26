@@ -1,5 +1,6 @@
 package com.crosspaw.app.presentation.splash
 
+import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
@@ -14,7 +15,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.MotionDurationScale
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.RoundRect
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -100,7 +100,7 @@ private class BoardLetter(val row: Int, val column: Int, val char: Char, delayMs
     val beat = SplashTimeline.letter(delayMs)
 }
 
-/** CROSS and PAW in gold, then CAT and STAR, which cross them. */
+/** CROSS and PAW in gold, then CAR and STAR, which cross them. */
 private val BoardLetters = listOf(
     BoardLetter(2, 1, 'C', 0, SplashConfig.Gold),
     BoardLetter(2, 2, 'R', 90, SplashConfig.Gold),
@@ -108,7 +108,7 @@ private val BoardLetters = listOf(
     BoardLetter(2, 4, 'S', 270, SplashConfig.Gold),
     BoardLetter(2, 5, 'S', 360, SplashConfig.Gold),
     BoardLetter(3, 1, 'A', 450, SplashConfig.White),
-    BoardLetter(4, 1, 'T', 560, SplashConfig.White),
+    BoardLetter(4, 1, 'R', 560, SplashConfig.White),
     BoardLetter(3, 4, 'T', 550, SplashConfig.White),
     BoardLetter(4, 3, 'P', 620, SplashConfig.Gold),
     BoardLetter(4, 4, 'A', 700, SplashConfig.Gold),
@@ -123,22 +123,53 @@ private class Sticker(val left: Float, val top: Float, val width: Float, val rot
     val beat = Beat(startMs, 500f)
 }
 
-private val PuzzlePiece = Sticker(40f, 850f, 180f, -12f, 1_750f)
 private val Stars = listOf(
+    Sticker(60f, 900f, 110f, -12f, 1_750f),
     Sticker(890f, 850f, 130f, 8f, 1_850f),
     Sticker(60f, 1_190f, 84f, -10f, 2_000f),
     Sticker(960f, 1_130f, 70f, 0f, 2_100f),
 )
 
-private val CatBounds = Rect(Offset(20f, 985f), Size(1_040f, 1_030f))
-private val SignShine = Rect(Offset(144.8f, 1_700.9f), Size(790.4f, 267.8f))
+/** Side of the square the app icon is drawn in; the layers below keep their places in it. */
+private const val ICON_SIZE = 1_024f
+private const val ICON_TOP = 985f
+private const val ICON_SCALE = SplashConfig.DESIGN_WIDTH / ICON_SIZE
+
+/** A cut-out layer of the icon. It grows or turns around [pivot]. */
+private class Layer(@param:DrawableRes val picture: Int, val left: Float, val top: Float, val pivot: Offset)
+
+private val Landmarks = listOf(
+    Layer(R.drawable.splash_torii, 62f, 317f, Offset(256f, 471f)),
+    Layer(R.drawable.splash_big_ben, 159f, 196f, Offset(317f, 389f)),
+    Layer(R.drawable.splash_eiffel, 317f, 99f, Offset(440f, 338f)),
+    Layer(R.drawable.splash_liberty, 489f, 102f, Offset(553f, 338f)),
+    Layer(R.drawable.splash_taj_mahal, 557f, 220f, Offset(635f, 389f)),
+)
+private val Globe = Layer(R.drawable.splash_globe, 179f, 304f, Offset(471f, 594f))
+private val GlobeTiles = listOf(
+    Layer(R.drawable.splash_tile_arrow, 207f, 412f, Offset(312f, 553f)),
+    Layer(R.drawable.splash_tile_g, 382f, 420f, Offset(502f, 573f)),
+    Layer(R.drawable.splash_tile_o, 575f, 455f, Offset(671f, 604f)),
+    Layer(R.drawable.splash_tile_empty, 358f, 671f, Offset(466f, 768f)),
+)
+
+/** The plane circles this point and draws its golden route behind it. */
+private val OrbitCenter = Offset(481f, 600f)
+private val Route = Layer(R.drawable.splash_route, 171f, 502f, OrbitCenter)
+private val Plane = Layer(R.drawable.splash_plane, 754f, 370f, OrbitCenter)
+private const val ORBIT_DEGREES = 185f
+
+/** Clockwise from twelve o'clock: where the route begins and where the plane stops. */
+private const val ROUTE_FROM = 285f
+private const val ROUTE_TO = 60f
+
 private val BarBounds = Rect(Offset(190f, 2_150f), Size(700f, 66f))
 private val RayCenter = Offset(540f, 1_500f)
 private const val RAY_COUNT = 20
 private const val RAY_RADIUS = 1_200f
 private const val CONFETTI_COUNT = 14
 
-private class SplashArt(val cat: ImageBitmap, val piece: ImageBitmap, val star: ImageBitmap, val letters: ImageBitmap)
+private class SplashArt(val layers: Map<Layer, ImageBitmap>, val star: ImageBitmap, val letters: ImageBitmap)
 
 /**
  * The opening scene, drawn over home. It starts once [homeReady], so nothing interrupts it.
@@ -186,8 +217,7 @@ fun SplashScreen(
     }
 
     val art = SplashArt(
-        cat = ImageBitmap.imageResource(R.drawable.splash_cat),
-        piece = ImageBitmap.imageResource(R.drawable.splash_puzzle_piece),
+        layers = (Landmarks + Globe + GlobeTiles + Route + Plane).associateWith { ImageBitmap.imageResource(it.picture) },
         star = ImageBitmap.imageResource(R.drawable.splash_star),
         letters = ImageBitmap.imageResource(R.drawable.splash_letters),
     )
@@ -244,8 +274,7 @@ private fun DrawScope.scene(time: Float, screen: Rect, art: SplashArt, rays: Pat
         )
     }
     confetti(time)
-    cat(time, art.cat)
-    sticker(time, PuzzlePiece, art.piece)
+    translate(0f, ICON_TOP) { scale(ICON_SCALE, Offset.Zero) { world(time, art.layers) } }
     Stars.forEach { sticker(time, it, art.star) }
     loadingBar(time)
 }
@@ -291,27 +320,31 @@ private fun DrawScope.tile(colors: TileColors, alpha: Float = 1f) {
     drawRoundRect(colors.face, Offset(-half, -half), Size(SplashConfig.TILE, SplashConfig.TILE - SplashConfig.TILE_EDGE), corner, alpha = alpha)
 }
 
-private fun DrawScope.letter(time: Float, letter: BoardLetter, sheet: ImageBitmap) {
-    if (time <= letter.beat.startMs) return
-    val progress = letter.beat.progress(time)
+private class TurnPose(val width: Float, val height: Float)
+
+/** A tile that turns over sideways and settles; null while its edge or back faces the viewer. */
+private fun turnPose(beat: Beat, time: Float): TurnPose? {
+    if (time <= beat.startMs) return null
+    val progress = beat.progress(time)
     val turnShare = 0.6f
-    val scale: Float
-    val turn: Float
-    if (progress < turnShare) {
-        val p = SplashTimeline.Turn.transform(progress / turnShare)
-        scale = SplashTimeline.mix(1.1f, 1.16f, p)
-        turn = cos(Math.toRadians(92.0 * (1 - p))).toFloat()
-    } else {
-        scale = SplashTimeline.mix(1.16f, 1f, SplashTimeline.Turn.transform((progress - turnShare) / (1 - turnShare)))
-        turn = 1f
+    if (progress >= turnShare) {
+        val size = SplashTimeline.mix(1.16f, 1f, SplashTimeline.Turn.transform((progress - turnShare) / (1 - turnShare)))
+        return TurnPose(size, size)
     }
-    if (turn <= 0f) return
+    val p = SplashTimeline.Turn.transform(progress / turnShare)
+    val size = SplashTimeline.mix(1.1f, 1.16f, p)
+    val turn = cos(Math.toRadians(92.0 * (1 - p))).toFloat()
+    return if (turn > 0f) TurnPose(size * turn, size) else null
+}
+
+private fun DrawScope.letter(time: Float, letter: BoardLetter, sheet: ImageBitmap) {
+    val pose = turnPose(letter.beat, time) ?: return
     val center = tileCenter(letter.row, letter.column)
     val cell = sheet.height
     val half = (SplashConfig.TILE / 2).roundToInt()
     withTransform({
         translate(center.x, center.y)
-        scale(scale * turn, scale, Offset.Zero)
+        scale(pose.width, pose.height, Offset.Zero)
     }) {
         tile(letter.colors)
         drawImage(
@@ -350,43 +383,49 @@ private fun DrawScope.confetti(time: Float) {
     }
 }
 
-private fun DrawScope.cat(time: Float, image: ImageBitmap) {
-    if (time <= SplashTimeline.Cat.startMs) return
-    val pose = SplashTimeline.catPose(SplashTimeline.Cat.progress(time))
-    withTransform({
-        translate(0f, pose.offsetY)
-        scale(pose.scaleX, pose.scaleY, Offset(CatBounds.center.x, CatBounds.top + CatBounds.height * 0.9f))
-    }) {
-        image(image, CatBounds)
-        signShine(time)
-    }
-}
-
-/** A band of light that crosses the sign once. */
-private fun DrawScope.signShine(time: Float) {
-    val progress = SplashTimeline.Shine.progress(time)
-    if (progress <= 0f || progress >= 1f) return
-    val width = SignShine.width * 0.2f
-    val x = SplashTimeline.mix(SignShine.left - width * 2, SignShine.right + width * 2, SplashTimeline.EaseInOut.transform(progress))
-    val slant = SignShine.height * 0.36f
-    val sign = Path().apply { addRoundRect(RoundRect(SignShine, CornerRadius(SignShine.height / 2))) }
-    val glare = Color.White.copy(alpha = 0.8f)
-    val clear = Color.White.copy(alpha = 0f)
-    clipPath(sign) {
-        withTransform({ transform(slantMatrix(-slant / SignShine.height, SignShine.center.y)) }) {
-            drawRect(
-                brush = Brush.horizontalGradient(0f to clear, 0.35f to glare, 0.65f to glare, 1f to clear, startX = x, endX = x + width),
-                topLeft = Offset(x, SignShine.top),
-                size = Size(width, SignShine.height),
-            )
+/** Puts the app icon together, layer by layer, in the icon's own coordinates. */
+private fun DrawScope.world(time: Float, art: Map<Layer, ImageBitmap>) {
+    Landmarks.forEachIndexed { i, landmark ->
+        val beat = SplashTimeline.landmark(i)
+        if (time > beat.startMs) {
+            val grow = max(SplashTimeline.Pop.transform(beat.progress(time)), 0f)
+            scale(grow, landmark.pivot) { layer(landmark, art) }
         }
     }
+    if (time > SplashTimeline.Globe.startMs) {
+        val pose = SplashTimeline.jumpPose(SplashTimeline.Globe.progress(time))
+        withTransform({
+            translate(0f, pose.offsetY / ICON_SCALE)
+            scale(pose.scaleX, pose.scaleY, Globe.pivot)
+        }) { layer(Globe, art) }
+    }
+    GlobeTiles.forEachIndexed { i, tile ->
+        val pose = turnPose(SplashTimeline.globeTile(i), time)
+        if (pose != null) scale(pose.width, pose.height, tile.pivot) { layer(tile, art) }
+    }
+    flight(time, art)
 }
 
-/** Horizontal slant that leaves the line y = [centerY] in place. */
-private fun slantMatrix(slant: Float, centerY: Float) = androidx.compose.ui.graphics.Matrix().apply {
-    this[1, 0] = slant
-    this[3, 0] = -slant * centerY
+private fun DrawScope.flight(time: Float, art: Map<Layer, ImageBitmap>) {
+    if (time <= SplashTimeline.Flight.startMs) return
+    val progress = SplashTimeline.Flight.progress(time)
+    val p = SplashTimeline.Fly.transform(progress)
+    val behind = SplashTimeline.mix(ROUTE_FROM, ROUTE_TO, p)
+    val flown = Path().apply {
+        moveTo(OrbitCenter.x, OrbitCenter.y)
+        arcTo(Rect(OrbitCenter, ICON_SIZE), behind - 90f, 360f - behind, forceMoveTo = false)
+        close()
+    }
+    clipPath(flown) { layer(Route, art, alpha = (progress / 0.05f).coerceAtMost(1f)) }
+    withTransform({
+        rotate(ORBIT_DEGREES * (1 - p), OrbitCenter)
+        val size = SplashTimeline.mix(0.7f, 1f, p)
+        scale(size, size, OrbitCenter)
+    }) { layer(Plane, art, alpha = (progress / 0.08f).coerceAtMost(1f)) }
+}
+
+private fun DrawScope.layer(layer: Layer, art: Map<Layer, ImageBitmap>, alpha: Float = 1f) {
+    drawImage(art.getValue(layer), Offset(layer.left, layer.top), alpha = alpha)
 }
 
 private fun DrawScope.sticker(time: Float, sticker: Sticker, image: ImageBitmap) {

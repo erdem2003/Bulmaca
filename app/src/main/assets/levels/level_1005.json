@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 1005,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "It flies in the sky", "tr": "Uçak", "es": "Avión", "pt": "Avião", "fr": "Avion", "de": "Flugzeug", "it": "Aereo"}, "picture": "✈️", "answer": "PLANE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Not young", "tr": "Yaşlı", "es": "Viejo", "pt": "Velho", "fr": "Vieux", "de": "Alt", "it": "Vecchio"}, "answer": "OLD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "You call people with it", "tr": "Telefon", "es": "Teléfono", "pt": "Telefone", "fr": "Téléphone", "de": "Telefon", "it": "Telefono"}, "picture": "📱", "answer": "PHONE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Place with flowers next to a house", "tr": "Bahçe", "es": "Jardín", "pt": "Jardim", "fr": "Jardin", "de": "Garten", "it": "Giardino"}, "answer": "GARDEN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "Tall plant", "tr": "Ağaç", "es": "Árbol", "pt": "Árvore", "fr": "Arbre", "de": "Baum", "it": "Albero"}, "picture": "🌳", "answer": "TREE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 4, "column": 6}},
+    {"id": "w06", "clues": {"en": "Rain, sun or snow today", "tr": "Hava durumu", "es": "Tiempo", "pt": "Tempo", "fr": "Météo", "de": "Wetter", "it": "Meteo"}, "answer": "WEATHER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Hot drink from leaves", "tr": "Çay (içecek)", "es": "Té", "pt": "Chá", "fr": "Thé", "de": "Tee", "it": "Tè"}, "answer": "TEA", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Person who works in a school", "tr": "Öğretmen", "es": "Maestro", "pt": "Professor", "fr": "Enseignant", "de": "Lehrer", "it": "Insegnante"}, "answer": "TEACHER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}

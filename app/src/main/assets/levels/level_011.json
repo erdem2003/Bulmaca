@@ -1,16 +1,15 @@
 {
   "schemaVersion": 2,
   "id": 11,
-  "difficulty": 2,
-  "rows": 8,
+  "difficulty": 1,
+  "rows": 6,
   "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "When farmers pick crops", "tr": "Hasat", "es": "Cosecha", "pt": "Colheita", "fr": "Récolte", "de": "Ernte", "it": "Raccolto"}, "answer": "HARVEST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "It pulls metal to it", "tr": "Mıknatıs", "es": "Imán", "pt": "Ímã", "fr": "Aimant", "de": "Magnet", "it": "Calamita"}, "picture": "🧲", "answer": "MAGNET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "Round part of a car", "tr": "Tekerlek", "es": "Rueda", "pt": "Roda", "fr": "Roue", "de": "Rad", "it": "Ruota"}, "answer": "WHEEL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "Sport is good for it", "tr": "Sağlık", "es": "Salud", "pt": "Saúde", "fr": "Santé", "de": "Gesundheit", "it": "Salute"}, "answer": "HEALTH", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Jewelry on a finger", "tr": "Yüzük", "es": "Anillo", "pt": "Anel", "fr": "Bague", "de": "Schmuck am Finger", "it": "Anello"}, "picture": "💍", "answer": "RING", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "You post it", "tr": "Mektup", "es": "Carta", "pt": "Carta", "fr": "Courrier", "de": "Brief", "it": "Lettera"}, "picture": "✉️", "answer": "LETTER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w07", "clues": {"en": "Road that goes under a mountain", "tr": "Tünel", "es": "Túnel", "pt": "Túnel", "fr": "Tunnel", "de": "Tunnel", "it": "Galleria"}, "answer": "TUNNEL", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
+    {"id": "w01", "clues": {"en": "You send it on birthdays", "tr": "Kart", "es": "Tarjeta", "pt": "Cartão", "fr": "Carte", "de": "Karte", "it": "Biglietto"}, "answer": "CARD", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Use your ears for music", "tr": "Dinlemek", "es": "Escuchar", "pt": "Escutar", "fr": "Écouter", "de": "Zuhören", "it": "Ascoltare"}, "picture": "🎧", "answer": "LISTEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Get to know new things", "tr": "Öğrenmek", "es": "Aprender", "pt": "Aprender", "fr": "Apprendre", "de": "Lernen", "it": "Imparare"}, "answer": "LEARN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Get to a place", "tr": "Varmak", "es": "Llegar", "pt": "Chegar", "fr": "Arriver", "de": "Ankommen", "it": "Arrivare"}, "answer": "ARRIVE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Person who helps sick people", "tr": "Doktor", "es": "Médico", "pt": "Médico", "fr": "Médecin", "de": "Arzt", "it": "Medico"}, "answer": "DOCTOR", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Not interesting", "tr": "Sıkıcı", "es": "Aburrido", "pt": "Chato", "fr": "Ennuyeux", "de": "Langweilig", "it": "Noioso"}, "answer": "BORING", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}}
   ]
 }

@@ -1,21 +1,20 @@
 {
   "schemaVersion": 2,
   "id": 80,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 10,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Sign with a meaning", "tr": "Sembol", "es": "Símbolo", "pt": "Símbolo", "fr": "Symbole", "de": "Symbol", "it": "Simbolo"}, "answer": "SYMBOL", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w02", "clues": {"en": "Small glowing piece of coal", "tr": "Kor", "es": "Brasa", "pt": "Brasa", "fr": "Braise", "de": "Glut", "it": "Brace"}, "answer": "EMBER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w03", "clues": {"en": "Height above the sea", "tr": "Rakım", "es": "Altitud", "pt": "Altitude", "fr": "Altitude", "de": "Höhe", "it": "Altitudine"}, "answer": "ALTITUDE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Vegetable you make chips from", "tr": "Patates", "es": "Patata", "pt": "Batata", "fr": "Pomme de terre", "de": "Kartoffel", "it": "Patata"}, "picture": "🥔", "answer": "POTATO", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w05", "clues": {"en": "Doctor for your teeth", "tr": "Diş hekimi", "es": "Dentista", "pt": "Dentista", "fr": "Dentiste", "de": "Zahnarzt", "it": "Dentista"}, "answer": "DENTIST", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "Believe someone is honest", "tr": "Güvenmek", "es": "Confiar", "pt": "Confiar", "fr": "Faire confiance", "de": "Vertrauen", "it": "Fidarsi"}, "answer": "TRUST", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w07", "clues": {"en": "Just made or just picked", "tr": "Taze", "es": "Fresco", "pt": "Fresco", "fr": "Frais", "de": "Frisch", "it": "Fresco"}, "answer": "FRESH", "direction": "DOWN", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w08", "clues": {"en": "Brass instrument you blow", "tr": "Trompet", "es": "Trompeta", "pt": "Trompete", "fr": "Trompette", "de": "Trompete", "it": "Tromba"}, "picture": "🎺", "answer": "TRUMPET", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Join into one", "tr": "Birleştirmek", "es": "Fusionar", "pt": "Fundir", "fr": "Fusionner", "de": "Verschmelzen", "it": "Fondere"}, "answer": "MERGE", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w10", "clues": {"en": "Quality of a person", "tr": "Özellik", "es": "Rasgo", "pt": "Traço", "fr": "Trait", "de": "Merkmal", "it": "Tratto"}, "answer": "TRAIT", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 7, "column": 6}},
-    {"id": "w11", "clues": {"en": "Rest and feel calm", "tr": "Dinlenmek", "es": "Relajarse", "pt": "Relaxar", "fr": "Se détendre", "de": "Entspannen", "it": "Rilassarsi"}, "answer": "RELAX", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 2}, "startPosition": {"row": 9, "column": 3}},
-    {"id": "w12", "clues": {"en": "Lots of money", "tr": "Zenginlik", "es": "Riqueza", "pt": "Riqueza", "fr": "Richesse", "de": "Reichtum", "it": "Ricchezza"}, "answer": "WEALTH", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 1}, "startPosition": {"row": 11, "column": 2}}
+    {"id": "w01", "clues": {"en": "Top of your arm", "tr": "Omuz", "es": "Hombro", "pt": "Ombro", "fr": "Épaule", "de": "Schulter", "it": "Spalla"}, "answer": "SHOULDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Son of a king", "tr": "Prens", "es": "Hijo del rey", "pt": "Filho do rei", "fr": "Fils du roi", "de": "Königssohn", "it": "Figlio del re"}, "answer": "PRINCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Seven days", "tr": "Hafta", "es": "Semana", "pt": "Semana", "fr": "Semaine", "de": "Woche", "it": "Settimana"}, "answer": "WEEK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "It shines at night", "tr": "Yıldız", "es": "Estrella", "pt": "Estrela", "fr": "Étoile", "de": "Stern", "it": "Stella"}, "picture": "⭐", "answer": "STAR", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Mother, aunt or grandma", "tr": "Kadın", "es": "Mujer", "pt": "Mulher", "fr": "Femme", "de": "Frau", "it": "Donna"}, "picture": "👩", "answer": "WOMAN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "A new thought", "tr": "Fikir", "es": "Ocurrencia", "pt": "Pensamento novo", "fr": "Pensée nouvelle", "de": "Einfall", "it": "Pensiero nuovo"}, "answer": "IDEA", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 2, "column": 4}},
+    {"id": "w07", "clues": {"en": "Learns quickly", "tr": "Zeki", "es": "Listo, inteligente", "pt": "Esperto", "fr": "Malin", "de": "Schlau", "it": "Furbo"}, "answer": "CLEVER", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Colorful part of a plant", "tr": "Çiçek", "es": "Flor", "pt": "Flor", "fr": "Fleur", "de": "Blume", "it": "Fiore"}, "picture": "🌸", "answer": "FLOWER", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w09", "clues": {"en": "Sport is good for it", "tr": "Sağlık", "es": "Salud", "pt": "Saúde", "fr": "Santé", "de": "Gesundheit", "it": "Salute"}, "answer": "HEALTH", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w10", "clues": {"en": "Very warm", "tr": "Sıcak", "es": "Caliente", "pt": "Quente", "fr": "Chaud", "de": "Heiß", "it": "Caldo"}, "answer": "HOT", "direction": "DOWN", "cluePosition": {"row": 6, "column": 5}, "startPosition": {"row": 7, "column": 5}},
+    {"id": "w11", "clues": {"en": "A girl in your family", "tr": "Kız kardeş", "es": "Hermana", "pt": "Irmã", "fr": "Sœur", "de": "Schwester", "it": "Sorella"}, "answer": "SISTER", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}}
   ]
 }

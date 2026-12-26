@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "id": 3009,
+  "difficulty": 3,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Take in water like a sponge", "tr": "Emmek", "es": "Absorber", "pt": "Absorver", "fr": "Absorber", "de": "Aufsaugen", "it": "Assorbire"}, "answer": "ABSORB", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Make a hole in the ground", "tr": "Kazmak", "es": "Cavar", "pt": "Cavar", "fr": "Creuser", "de": "Graben", "it": "Scavare"}, "answer": "DIG", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Group of families living together", "tr": "Kabile", "es": "Tribu", "pt": "Tribo", "fr": "Tribu", "de": "Stamm", "it": "Tribù"}, "answer": "TRIBE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Cannot stay still", "tr": "Huzursuz", "es": "Inquieto", "pt": "Inquieto", "fr": "Agité", "de": "Unruhig", "it": "Irrequieto"}, "answer": "RESTLESS", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
+    {"id": "w05", "clues": {"en": "Something good and cheap", "tr": "Kelepir", "es": "Ganga", "pt": "Pechincha", "fr": "Affaire", "de": "Schnäppchen", "it": "Affare"}, "answer": "BARGAIN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 2, "column": 1}},
+    {"id": "w06", "clues": {"en": "Think about", "tr": "Düşünmek", "es": "Considerar", "pt": "Considerar", "fr": "Considérer", "de": "Erwägen", "it": "Considerare"}, "answer": "CONSIDER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Not often seen", "tr": "Nadir", "es": "Poco común", "pt": "Pouco comum", "fr": "Pas fréquent", "de": "Selten", "it": "Non comune"}, "answer": "RARE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w08", "clues": {"en": "Not in danger", "tr": "Güvenli", "es": "Seguro", "pt": "Seguro", "fr": "En sécurité", "de": "Sicher", "it": "Sicuro"}, "answer": "SAFE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 5}, "startPosition": {"row": 6, "column": 5}},
+    {"id": "w09", "clues": {"en": "Act in a good way", "tr": "Uslu durmak", "es": "Portarse bien", "pt": "Comportar-se", "fr": "Se tenir bien", "de": "Sich benehmen", "it": "Comportarsi"}, "answer": "BEHAVE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}},
+    {"id": "w10", "clues": {"en": "Small group close together", "tr": "Küme", "es": "Grupo", "pt": "Aglomerado", "fr": "Grappe", "de": "Haufen", "it": "Grappolo"}, "answer": "CLUSTER", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+  ]
+}

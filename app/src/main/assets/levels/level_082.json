@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 82,
-  "difficulty": 4,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Clear crystal stone", "tr": "Kuvars", "es": "Cuarzo", "pt": "Quartzo", "fr": "Quartz", "de": "Quarz", "it": "Quarzo"}, "answer": "QUARTZ", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Do what you tried to do", "tr": "Başarılı olmak", "es": "Tener éxito", "pt": "Ter sucesso", "fr": "Réussir", "de": "Gelingen", "it": "Riuscire"}, "answer": "SUCCEED", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Rain, sun or snow today", "tr": "Hava durumu", "es": "Tiempo", "pt": "Tempo", "fr": "Météo", "de": "Wetter", "it": "Meteo"}, "answer": "WEATHER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Hard choice between two things", "tr": "İkilem", "es": "Dilema", "pt": "Dilema", "fr": "Dilemme", "de": "Dilemma", "it": "Dilemma"}, "answer": "DILEMMA", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w05", "clues": {"en": "Thing you aim at", "tr": "Hedef", "es": "Objetivo", "pt": "Alvo", "fr": "Cible", "de": "Ziel", "it": "Bersaglio"}, "picture": "🎯", "answer": "TARGET", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Does not like to work", "tr": "Tembel", "es": "Perezoso", "pt": "Preguiçoso", "fr": "Paresseux", "de": "Träge", "it": "Pigro"}, "answer": "LAZY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w07", "clues": {"en": "Time when you are young", "tr": "Gençlik", "es": "Juventud", "pt": "Juventude", "fr": "Jeunesse", "de": "Jugend", "it": "Gioventù"}, "answer": "YOUTH", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w08", "clues": {"en": "Speak very loudly", "tr": "Bağırmak", "es": "Gritar", "pt": "Gritar", "fr": "Crier", "de": "Schreien", "it": "Gridare"}, "answer": "SHOUT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Metal rings joined together", "tr": "Zincir", "es": "Cadena", "pt": "Corrente", "fr": "Chaîne", "de": "Kette", "it": "Catena"}, "picture": "⛓️", "answer": "CHAIN", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 1}, "startPosition": {"row": 9, "column": 2}}
+    {"id": "w01", "clues": {"en": "Color of a lemon", "tr": "Sarı", "es": "Amarillo", "pt": "Amarelo", "fr": "Jaune", "de": "Gelb", "it": "Giallo"}, "picture": "🟡", "answer": "YELLOW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "At no time", "tr": "Asla", "es": "Nunca", "pt": "Nunca", "fr": "Jamais", "de": "Nie", "it": "Mai"}, "answer": "NEVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "It makes you laugh", "tr": "Komik", "es": "Gracioso", "pt": "Engraçado", "fr": "Drôle", "de": "Lustig", "it": "Divertente"}, "answer": "FUNNY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Number after ten", "tr": "On bir", "es": "Once", "pt": "Onze", "fr": "Onze", "de": "Elf", "it": "Undici"}, "answer": "ELEVEN", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 2, "column": 1}},
+    {"id": "w05", "clues": {"en": "In a short time", "tr": "Yakında", "es": "Pronto", "pt": "Em breve", "fr": "Bientôt", "de": "Bald", "it": "Tra poco"}, "answer": "SOON", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w06", "clues": {"en": "Number after three", "tr": "Dört", "es": "Cuatro", "pt": "Quatro", "fr": "Quatre", "de": "Vier", "it": "Quattro"}, "picture": "4️⃣", "answer": "FOUR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Not difficult", "tr": "Kolay", "es": "Fácil", "pt": "Fácil", "fr": "Facile", "de": "Leicht", "it": "Facile"}, "answer": "EASY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w08", "clues": {"en": "With lots of sunshine", "tr": "Güneşli", "es": "Soleado", "pt": "Ensolarado", "fr": "Ensoleillé", "de": "Sonnig", "it": "Soleggiato"}, "answer": "SUNNY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

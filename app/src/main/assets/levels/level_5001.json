@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "id": 5001,
+  "difficulty": 5,
+  "rows": 8,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Having no chance of success", "tr": "Beyhude", "es": "Inútil", "pt": "Inútil", "fr": "Vain, inutile", "de": "Zwecklos", "it": "Vano, inutile"}, "answer": "FUTILE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Giving off light", "tr": "Işıklı", "es": "Luminoso", "pt": "Luminoso", "fr": "Lumineux", "de": "Leuchtend", "it": "Luminoso"}, "answer": "LUMINOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Often drops things", "tr": "Sakar", "es": "Torpe", "pt": "Desajeitado", "fr": "Maladroit", "de": "Ungeschickt", "it": "Goffo"}, "answer": "CLUMSY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w04", "clues": {"en": "Careful not to waste money", "tr": "Tutumlu", "es": "Ahorrativo", "pt": "Econômico", "fr": "Économe", "de": "Sparsam", "it": "Parsimonioso"}, "answer": "FRUGAL", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Person who saw what happened", "tr": "Tanık", "es": "Testigo", "pt": "Testemunha", "fr": "Témoin", "de": "Zeuge", "it": "Testimone"}, "answer": "WITNESS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "Escape by being clever", "tr": "Ustaca kaçmak", "es": "Esquivar", "pt": "Esquivar-se", "fr": "Échapper à", "de": "Entwischen", "it": "Sfuggire"}, "answer": "ELUDE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}}
+  ]
+}

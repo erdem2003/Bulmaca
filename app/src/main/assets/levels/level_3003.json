@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 3003,
+  "difficulty": 3,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Wanting to know more", "tr": "Meraklı", "es": "Curioso", "pt": "Curioso", "fr": "Curieux", "de": "Neugierig", "it": "Curioso"}, "answer": "CURIOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Knowing a lot from life", "tr": "Bilge", "es": "Sabio", "pt": "Sábio", "fr": "Sage", "de": "Weise", "it": "Saggio"}, "answer": "WISE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w03", "clues": {"en": "Something nobody can explain", "tr": "Gizem", "es": "Misterio", "pt": "Mistério", "fr": "Mystère", "de": "Geheimnis", "it": "Mistero"}, "answer": "MYSTERY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
+    {"id": "w04", "clues": {"en": "Say that it is true", "tr": "Doğrulamak", "es": "Confirmar", "pt": "Confirmar", "fr": "Confirmer", "de": "Bestätigen", "it": "Confermare"}, "answer": "CONFIRM", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Moving forward", "tr": "İlerleme", "es": "Progreso", "pt": "Progresso", "fr": "Progrès", "de": "Fortschritt", "it": "Progresso"}, "answer": "PROGRESS", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Point scored in football", "tr": "Gol", "es": "Gol", "pt": "Gol", "fr": "But", "de": "Tor", "it": "Gol"}, "answer": "GOAL", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Opposite of push", "tr": "Çekmek", "es": "Tirar", "pt": "Puxar", "fr": "Tirer", "de": "Ziehen", "it": "Tirare"}, "answer": "PULL", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w08", "clues": {"en": "Love very much", "tr": "Bayılmak", "es": "Adorar", "pt": "Adorar", "fr": "Adorer", "de": "Vergöttern", "it": "Adorare"}, "answer": "ADORE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "Move slowly from side to side", "tr": "Sallanmak", "es": "Balancearse", "pt": "Balançar", "fr": "Se balancer", "de": "Schwanken", "it": "Ondeggiare"}, "answer": "SWAY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}}
+  ]
+}

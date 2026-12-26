@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 1003,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Clothing that hangs from the waist", "tr": "Etek", "es": "Falda", "pt": "Saia", "fr": "Jupe", "de": "Rock", "it": "Gonna"}, "answer": "SKIRT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Soft thing for your head in bed", "tr": "Yastık", "es": "Almohada", "pt": "Travesseiro", "fr": "Oreiller", "de": "Kissen", "it": "Cuscino"}, "answer": "PILLOW", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Road in a town", "tr": "Sokak", "es": "Calle", "pt": "Rua", "fr": "Rue", "de": "Straße", "it": "Via"}, "answer": "STREET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "The hottest season", "tr": "Yaz mevsimi", "es": "Verano", "pt": "Verão", "fr": "Été", "de": "Heiße Jahreszeit", "it": "Estate"}, "answer": "SUMMER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Forest animal with antlers", "tr": "Geyik", "es": "Ciervo", "pt": "Cervo", "fr": "Cerf", "de": "Hirsch", "it": "Cervo"}, "picture": "🦌", "answer": "DEER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w06", "clues": {"en": "Color of a tomato", "tr": "Kırmızı", "es": "Rojo", "pt": "Vermelho", "fr": "Rouge", "de": "Rot", "it": "Rosso"}, "answer": "RED", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 4}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w07", "clues": {"en": "What you do with food", "tr": "Yemek (fiil)", "es": "Comer", "pt": "Comer", "fr": "Manger", "de": "Essen (Verb)", "it": "Mangiare"}, "answer": "EAT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w08", "clues": {"en": "Clear drink", "tr": "Su", "es": "Agua", "pt": "Água", "fr": "Eau", "de": "Nass und klar, zum Trinken", "it": "Acqua"}, "answer": "WATER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "You eat with it", "tr": "Ağız", "es": "Boca", "pt": "Boca", "fr": "Bouche", "de": "Mund", "it": "Bocca"}, "picture": "👄", "answer": "MOUTH", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}}
+  ]
+}

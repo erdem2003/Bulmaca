@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 43,
-  "difficulty": 4,
-  "rows": 11,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Shapes that repeat", "tr": "Desen", "es": "Patrón", "pt": "Padrão", "fr": "Motif", "de": "Muster", "it": "Motivo"}, "answer": "PATTERN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Bring together", "tr": "Toplamak", "es": "Reunir", "pt": "Reunir", "fr": "Rassembler", "de": "Sammeln", "it": "Raccogliere"}, "answer": "GATHER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Sour yellow fruit", "tr": "Limon", "es": "Limón", "pt": "Limão", "fr": "Citron", "de": "Zitrone", "it": "Limone"}, "picture": "🍋", "answer": "LEMON", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Long story in a book", "tr": "Roman", "es": "Novela", "pt": "Romance", "fr": "Roman", "de": "Roman", "it": "Romanzo"}, "answer": "NOVEL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Sound you make when you speak", "tr": "Ses", "es": "Voz", "pt": "Voz", "fr": "Voix", "de": "Stimme", "it": "Voce"}, "answer": "VOICE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w06", "clues": {"en": "Game you have to solve", "tr": "Bulmaca", "es": "Rompecabezas", "pt": "Quebra-cabeça", "fr": "Casse-tête", "de": "Puzzle", "it": "Rompicapo"}, "picture": "🧩", "answer": "PUZZLE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 5}, "startPosition": {"row": 5, "column": 5}},
-    {"id": "w07", "clues": {"en": "Worried and nervous", "tr": "Endişeli", "es": "Ansioso", "pt": "Ansioso", "fr": "Anxieux", "de": "Ängstlich", "it": "Ansioso"}, "answer": "ANXIOUS", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Question with a clever answer", "tr": "Bilmece", "es": "Adivinanza", "pt": "Charada", "fr": "Devinette", "de": "Rätsel", "it": "Indovinello"}, "answer": "RIDDLE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w09", "clues": {"en": "Small medicine you swallow", "tr": "Hap", "es": "Pastilla", "pt": "Comprimido", "fr": "Pilule", "de": "Tablette", "it": "Pillola"}, "picture": "💊", "answer": "PILL", "direction": "DOWN", "cluePosition": {"row": 6, "column": 7}, "startPosition": {"row": 7, "column": 7}},
-    {"id": "w10", "clues": {"en": "The beach is covered with it", "tr": "Kum", "es": "Arena", "pt": "Areia", "fr": "Sable", "de": "Sand", "it": "Sabbia"}, "answer": "SAND", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w11", "clues": {"en": "Show something hidden", "tr": "Ortaya çıkarmak", "es": "Revelar", "pt": "Revelar", "fr": "Révéler", "de": "Enthüllen", "it": "Rivelare"}, "answer": "REVEAL", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 10, "column": 2}}
+    {"id": "w01", "clues": {"en": "You drink coffee there", "tr": "Kahve içilen yer", "es": "Bar para tomar algo", "pt": "Lugar para um lanche", "fr": "On y boit un verre", "de": "Dort trinkt man Kaffee", "it": "Locale per la colazione"}, "answer": "CAFE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "First month", "tr": "Ocak", "es": "Enero", "pt": "Janeiro", "fr": "Janvier", "de": "Erster Monat", "it": "Gennaio"}, "answer": "JANUARY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Water from clouds", "tr": "Yağmur", "es": "Lluvia", "pt": "Chuva", "fr": "Pluie", "de": "Regen", "it": "Pioggia"}, "picture": "🌧️", "answer": "RAIN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w04", "clues": {"en": "At the back of", "tr": "Arkasında", "es": "Detrás de", "pt": "Atrás de", "fr": "Derrière", "de": "Hinter", "it": "Dietro"}, "answer": "BEHIND", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "People live in it", "tr": "Ev (bina)", "es": "Casa", "pt": "Casa", "fr": "Maison", "de": "Haus", "it": "Casa"}, "picture": "🏠", "answer": "HOUSE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 2}, "startPosition": {"row": 3, "column": 2}},
+    {"id": "w06", "clues": {"en": "Move to music", "tr": "Dans", "es": "Baile", "pt": "Dança", "fr": "Danse", "de": "Tanz", "it": "Ballo"}, "picture": "💃", "answer": "DANCE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "Child of your uncle", "tr": "Kuzen", "es": "Primo", "pt": "Primo", "fr": "Enfant de ton oncle", "de": "Kind deines Onkels", "it": "Cugino"}, "answer": "COUSIN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "The opposite of war", "tr": "Barış", "es": "Paz", "pt": "Paz", "fr": "Paix", "de": "Frieden", "it": "Pace"}, "answer": "PEACE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
   ]
 }

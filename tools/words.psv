@@ -38,7 +38,7 @@ WATER|A1|Clear drink|Su|Agua|Água|Eau|Nass und klar, zum Trinken|Acqua|
 BREAD|A1|You make toast with it|Ekmek|Pan|Pão|Pain|Brot|Pane|🍞
 APPLE|A1|Red or green fruit|Elma|Manzana|Maçã|Pomme|Apfel|Mela|🍎
 COW|A1|Farm animal, gives milk|İnek|Vaca|Vaca|Vache|Kuh|Mucca|🐄
-DUCK|A1|Bird that says quack|Ördek|Pato|Pato|Canard|Ente|Anatra|🦆
+DUCK|A2|Bird that says quack|Ördek|Pato|Pato|Canard|Ente|Anatra|🦆
 YES|A1|Not no|Evet|Sí|Sim|Oui|Ja|Sì|
 DAY|A1|It has 24 hours|Gün|Día|Dia|Jour|Tag|Giorno|
 NIGHT|A1|When it is dark|Gece|Noche|Noite|Nuit|Nacht|Notte|
@@ -49,83 +49,83 @@ COLD|A1|Not hot|Soğuk|Frío|Frio|Froid|Kalt|Freddo|
 BIG|A1|Not small|Küçüğün zıttı|Grande|Grande|Grand|Groß|Grande|
 LEG|A1|You walk with it|Bacak|Pierna|Perna|Jambe|Bein|Gamba|🦵
 SEA|A1|Big salty water|Deniz|Mar|Mar|Mer|Meer|Mare|
-KEY|A2|It opens a lock|Anahtar|Llave|Chave|Clé|Schlüssel|Chiave|🔑
-RING|A2|Jewelry on a finger|Yüzük|Anillo|Anel|Bague|Schmuck am Finger|Anello|💍
+KEY|A1|It opens a lock|Anahtar|Llave|Chave|Clé|Schlüssel|Chiave|🔑
+RING|A1|Jewelry on a finger|Yüzük|Anillo|Anel|Bague|Schmuck am Finger|Anello|💍
 ROAD|A2|Cars drive on it|Yol|Carretera|Estrada|Route|Straße|Strada|
 SOAP|A2|You wash hands with it|Sabun|Jabón|Sabão|Savon|Seife|Sapone|🧼
 SALT|A2|White, put on food|Tuz|Sal|Sal|Sel|Salz|Sale|
-RICE|A2|Small white grains|Pirinç|Arroz|Arroz|Riz|Reis|Riso|🍚
-MEAT|A2|Food from animals|Et|Carne|Carne|Viande|Fleisch|Carne|
-SOUP|A2|You eat it with a spoon|Çorba|Sopa|Sopa|Potage|Suppe|Zuppa|🍲
-BEAR|A2|Big furry forest animal|Ayı|Oso|Urso|Ours|Großes Tier, liebt Honig|Orso|🐻
-LION|A2|King of the animals|Aslan|León|Leão|Roi des animaux|Löwe|Leone|🦁
-HORSE|A2|You can ride it|At (hayvan)|Caballo|Cavalo|Cheval|Pferd|Cavallo|🐴
-SHEEP|A2|It gives us wool|Koyun|Oveja|Ovelha|Mouton|Schaf|Pecora|🐑
+RICE|A1|Small white grains|Pirinç|Arroz|Arroz|Riz|Reis|Riso|🍚
+MEAT|A1|Food from animals|Et|Carne|Carne|Viande|Fleisch|Carne|
+SOUP|A1|You eat it with a spoon|Çorba|Sopa|Sopa|Potage|Suppe|Zuppa|🍲
+BEAR|A1|Big furry forest animal|Ayı|Oso|Urso|Ours|Großes Tier, liebt Honig|Orso|🐻
+LION|A1|King of the animals|Aslan|León|Leão|Roi des animaux|Löwe|Leone|🦁
+HORSE|A1|You can ride it|At (hayvan)|Caballo|Cavalo|Cheval|Pferd|Cavallo|🐴
+SHEEP|A1|It gives us wool|Koyun|Oveja|Ovelha|Mouton|Schaf|Pecora|🐑
 GOAT|A2|Farm animal with a beard|Keçi|Cabra|Cabra|Chèvre|Ziege|Capra|🐐
-BEE|A2|It makes honey|Arı|Abeja|Abelha|Abeille|Biene|Ape|🐝
+BEE|A1|It makes honey|Arı|Abeja|Abelha|Abeille|Biene|Ape|🐝
 ANT|A2|Tiny hard-working insect|Karınca|Hormiga|Formiga|Fourmi|Ameise|Formica|🐜
-TRAIN|A2|It runs on rails|Tren|Va por las vías|Trem|Il roule sur des rails|Zug|Treno|🚆
-PLANE|A2|It flies in the sky|Uçak|Avión|Avião|Avion|Flugzeug|Aereo|✈️
-SHIP|A2|A very big boat|Gemi|Barco grande|Navio|Navire|Schiff|Nave|🚢
-KNIFE|A2|It cuts food|Bıçak|Cuchillo|Faca|Couteau|Messer|Coltello|
+TRAIN|A1|It runs on rails|Tren|Va por las vías|Trem|Il roule sur des rails|Zug|Treno|🚆
+PLANE|A1|It flies in the sky|Uçak|Avión|Avião|Avion|Flugzeug|Aereo|✈️
+SHIP|A1|A very big boat|Gemi|Barco grande|Navio|Navire|Schiff|Nave|🚢
+KNIFE|A1|It cuts food|Bıçak|Cuchillo|Faca|Couteau|Messer|Coltello|
 SPOON|A2|You eat soup with it|Kaşık|Cuchara|Colher|Cuillère|Löffel|Cucchiaio|🥄
 PLATE|A2|You put food on it|Tabak|Plato|Prato|Assiette|Teller|Piatto|
-CLOCK|A2|It shows the time|Duvar saati|Reloj de pared|Relógio de parede|Horloge|Wanduhr|Orologio|🕰️
-CHAIR|A2|You sit on it|Sandalye|Silla|Cadeira|Chaise|Stuhl|Sedia|
-TOOTH|A2|You bite with it|Diş|Diente|Dente|Dent|Zahn|Dente|🦷
-HEART|A2|It beats in your chest|Kalp|Corazón|Coração|Cœur|Herz|Cuore|❤️
-SHIRT|A2|It has buttons|Gömlek|Camisa|Camisa|Chemise|Hemd|Camicia|👕
-DRESS|A2|Clothes for a girl|Elbise|Vestido|Vestido|Robe|Kleid|Vestito|👗
-COAT|A2|Worn in cold weather|Palto|Abrigo|Casaco|Manteau|Mantel|Cappotto|🧥
-WIND|A2|It moves the trees|Rüzgâr|Viento|Vento|Vent|Bewegte Luft|Vento|
-CLOUD|A2|White thing in the sky|Bulut|Nube|Nuvem|Nuage|Wolke|Nuvola|☁️
-RIVER|A2|Long moving water|Nehir|Río|Rio|Rivière|Fluss|Fiume|
+CLOCK|A1|It shows the time|Duvar saati|Reloj de pared|Relógio de parede|Horloge|Wanduhr|Orologio|🕰️
+CHAIR|A1|You sit on it|Sandalye|Silla|Cadeira|Chaise|Stuhl|Sedia|
+TOOTH|A1|You bite with it|Diş|Diente|Dente|Dent|Zahn|Dente|🦷
+HEART|A1|It beats in your chest|Kalp|Corazón|Coração|Cœur|Herz|Cuore|❤️
+SHIRT|A1|It has buttons|Gömlek|Camisa|Camisa|Chemise|Hemd|Camicia|👕
+DRESS|A1|Clothes for a girl|Elbise|Vestido|Vestido|Robe|Kleid|Vestito|👗
+COAT|A1|Worn in cold weather|Palto|Abrigo|Casaco|Manteau|Mantel|Cappotto|🧥
+WIND|A1|It moves the trees|Rüzgâr|Viento|Vento|Vent|Bewegte Luft|Vento|
+CLOUD|A1|White thing in the sky|Bulut|Nube|Nuvem|Nuage|Wolke|Nuvola|☁️
+RIVER|A1|Long moving water|Nehir|Río|Rio|Rivière|Fluss|Fiume|
 LAKE|A2|Water with land around|Göl|Lago|Lago|Lac|Binnengewässer|Lago|
-BEACH|A2|Sand next to the sea|Plaj|Playa|Praia|Plage|Strand|Spiaggia|🏖️
-GRASS|A2|Green plant on the ground|Çimen|Hierba|Grama|Herbe|Rasen|Erba|
-FARM|A2|Animals and fields|Çiftlik|Granja|Fazenda|Ferme|Bauernhof|Fattoria|
-SISTER|A2|A girl in your family|Kız kardeş|Hermana|Irmã|Sœur|Schwester|Sorella|
-UNCLE|A2|Your father's brother|Amca|Tío|Tio|Oncle|Onkel|Zio|
-AUNT|A2|Your mother's sister|Teyze|Tía|Tia|Tante|Tante|Zia|
-NURSE|A2|She helps the doctor|Hemşire|Enfermera|Enfermeira|Infirmière|Krankenschwester|Infermiera|
-TIRED|A2|You need to sleep|Yorgun|Cansado|Cansado|Fatigué|Müde|Stanco|
-HUNGRY|A2|You need to eat|Aç (yemek)|Con hambre|Com fome|Affamé|Will etwas essen|Affamato|
-THIRTY|A2|20 + 10|20 + 10|20 + 10|20 + 10|20 + 10|20 + 10|20 + 10|
-EIGHT|A2|7 + 1|7 + 1|7 + 1|7 + 1|7 + 1|7 + 1|7 + 1|
-SEVEN|A2|6 + 1|6 + 1|6 + 1|6 + 1|6 + 1|6 + 1|6 + 1|
-STONE|A2|A small rock|Taş|Piedra|Pedra|Pierre|Stein|Pietra|
-PAPER|A2|You write on it|Kâğıt|Papel|Papel|Feuille pour écrire|Schreibt man darauf|Carta|
-MONEY|A2|You pay with it|Para|Dinero|Dinheiro|Argent|Geld|Soldi|💵
-LETTER|A2|You post it|Mektup|Carta|Carta|Courrier|Brief|Lettera|✉️
-SUMMER|A2|The hottest season|Yaz mevsimi|Verano|Verão|Été|Heiße Jahreszeit|Estate|
-WINTER|A2|The coldest season|Kış|Invierno|Inverno|Hiver|Kalte Jahreszeit|Inverno|
-SPRING|A2|Season of flowers|İlkbahar|Primavera|Primavera|Printemps|Frühling|Primavera|
-TODAY|A2|This day|Bugün|Hoy|Hoje|Aujourd'hui|Heute|Oggi|
-OPEN|A2|Not closed|Açık (kapı)|Abierto|Aberto|Ouvert|Nicht geschlossen|Aperto|
-LEFT|A2|Not right|Sağın zıttı|Izquierda|Esquerda|Gauche|Links|Sinistra|
+BEACH|A1|Sand next to the sea|Plaj|Playa|Praia|Plage|Strand|Spiaggia|🏖️
+GRASS|A1|Green plant on the ground|Çimen|Hierba|Grama|Herbe|Rasen|Erba|
+FARM|A1|Animals and fields|Çiftlik|Granja|Fazenda|Ferme|Bauernhof|Fattoria|
+SISTER|A1|A girl in your family|Kız kardeş|Hermana|Irmã|Sœur|Schwester|Sorella|
+UNCLE|A1|Your father's brother|Amca|Tío|Tio|Oncle|Onkel|Zio|
+AUNT|A1|Your mother's sister|Teyze|Tía|Tia|Tante|Tante|Zia|
+NURSE|A1|She helps the doctor|Hemşire|Enfermera|Enfermeira|Infirmière|Krankenschwester|Infermiera|
+TIRED|A1|You need to sleep|Yorgun|Cansado|Cansado|Fatigué|Müde|Stanco|
+HUNGRY|A1|You need to eat|Aç (yemek)|Con hambre|Com fome|Affamé|Will etwas essen|Affamato|
+THIRTY|A1|20 + 10|20 + 10|20 + 10|20 + 10|20 + 10|20 + 10|20 + 10|
+EIGHT|A1|7 + 1|7 + 1|7 + 1|7 + 1|7 + 1|7 + 1|7 + 1|
+SEVEN|A1|6 + 1|6 + 1|6 + 1|6 + 1|6 + 1|6 + 1|6 + 1|
+STONE|A1|A small rock|Taş|Piedra|Pedra|Pierre|Stein|Pietra|
+PAPER|A1|You write on it|Kâğıt|Papel|Papel|Feuille pour écrire|Schreibt man darauf|Carta|
+MONEY|A1|You pay with it|Para|Dinero|Dinheiro|Argent|Geld|Soldi|💵
+LETTER|A1|You post it|Mektup|Carta|Carta|Courrier|Brief|Lettera|✉️
+SUMMER|A1|The hottest season|Yaz mevsimi|Verano|Verão|Été|Heiße Jahreszeit|Estate|
+WINTER|A1|The coldest season|Kış|Invierno|Inverno|Hiver|Kalte Jahreszeit|Inverno|
+SPRING|A1|Season of flowers|İlkbahar|Primavera|Primavera|Printemps|Frühling|Primavera|
+TODAY|A1|This day|Bugün|Hoy|Hoje|Aujourd'hui|Heute|Oggi|
+OPEN|A1|Not closed|Açık (kapı)|Abierto|Aberto|Ouvert|Nicht geschlossen|Aperto|
+LEFT|A1|Not right|Sağın zıttı|Izquierda|Esquerda|Gauche|Links|Sinistra|
 EAST|A2|Where the sun rises|Doğu|Este|Leste|Là où se lève le soleil|Osten|Est|
-RUN|A2|Move very fast|Koşmak|Correr|Correr|Courir|Rennen|Correre|
-EAT|A2|What you do with food|Yemek (fiil)|Comer|Comer|Manger|Essen (Verb)|Mangiare|
-SING|A2|Make music with your voice|Şarkı söylemek|Cantar|Cantar|Chanter|Singen|Cantare|
-SLEEP|A2|What you do at night|Uyumak|Dormir|Dormir|Dormir|Schlafen|Dormire|
-WRITE|A2|Use a pen|Yazmak|Escribir|Escrever|Écrire|Schreiben|Scrivere|
-SWIM|A2|Move in water|Yüzmek|Nadar|Nadar|Nager|Im Wasser bewegen|Nuotare|
+RUN|A1|Move very fast|Koşmak|Correr|Correr|Courir|Rennen|Correre|
+EAT|A1|What you do with food|Yemek (fiil)|Comer|Comer|Manger|Essen (Verb)|Mangiare|
+SING|A1|Make music with your voice|Şarkı söylemek|Cantar|Cantar|Chanter|Singen|Cantare|
+SLEEP|A1|What you do at night|Uyumak|Dormir|Dormir|Dormir|Schlafen|Dormire|
+WRITE|A1|Use a pen|Yazmak|Escribir|Escrever|Écrire|Schreiben|Scrivere|
+SWIM|A1|Move in water|Yüzmek|Nadar|Nadar|Nager|Im Wasser bewegen|Nuotare|
 BRAVE|B1|Not afraid of danger|Cesur|Valiente|Corajoso|Courageux|Mutig|Coraggioso|
 HONEST|B1|Always tells the truth|Dürüst|Sincero, no miente|Não mente|Ne ment pas|Ehrlich|Non dice bugie|
 REWARD|B1|Given for good work|Ödül|Recompensa|Recompensa|Récompense|Belohnung|Ricompensa|
-ISLAND|B1|Land with sea all around|Ada|Isla|Ilha|Île|Land im Meer|Isola|🏝️
+ISLAND|A1|Land with sea all around|Ada|Isla|Ilha|Île|Land im Meer|Isola|🏝️
 DESERT|B1|Hot place full of sand|Çöl|Mucha arena y poca agua|Muita areia, pouca água|Beaucoup de sable|Wüste|Tanta sabbia, poca acqua|🏜️
 FOREST|B1|Place with many trees|Orman|Bosque|Floresta|Beaucoup d'arbres|Wald|Foresta|
 VALLEY|B1|Land between mountains|Vadi|Valle|Vale|Vallée|Tal|Valle|
-BRIDGE|B1|You cross a river on it|Köprü|Puente|Ponte|Pont|Brücke|Ponte|🌉
-TOWER|B1|Tall narrow building|Kule|Torre|Torre|Tour (bâtiment)|Turm|Torre|
+BRIDGE|A1|You cross a river on it|Köprü|Puente|Ponte|Pont|Brücke|Ponte|🌉
+TOWER|A1|Tall narrow building|Kule|Torre|Torre|Tour (bâtiment)|Turm|Torre|
 CASTLE|B1|A king lives in it|Kale (yapı)|Castillo|Castelo|Château|Burg|Castello|🏰
 TREASURE|B1|Pirates look for it|Hazine|Tesoro|Tesouro|Trésor|Schatz|Tesoro|💰
 SECRET|B1|Do not tell anyone|Sır|No se cuenta a nadie|Segredo|Ne le dis à personne|Geheimnis|Segreto|
-DREAM|B1|You see it while asleep|Rüya|Sueño|Sonho|Rêve|Traum|Sogno|
+DREAM|A1|You see it while asleep|Rüya|Sueño|Sonho|Rêve|Traum|Sogno|
 TRUTH|B1|The opposite of a lie|Gerçek (yalan değil)|Verdad|Verdade|Vérité|Wahrheit|Verità|
-PEACE|B1|The opposite of war|Barış|Paz|Paz|Paix|Frieden|Pace|
-HEALTH|B1|Sport is good for it|Sağlık|Salud|Saúde|Santé|Gesundheit|Salute|
+PEACE|A1|The opposite of war|Barış|Paz|Paz|Paix|Frieden|Pace|
+HEALTH|A1|Sport is good for it|Sağlık|Salud|Saúde|Santé|Gesundheit|Salute|
 EARTH|B1|The planet we live on|Dünya (gezegen)|Planeta Tierra|Planeta Terra|Planète Terre|Unser Planet|Pianeta Terra|🌍
 SMOKE|B1|It comes from a fire|Duman|Humo|Fumaça|Fumée|Rauch|Fumo|💨
 SHADOW|B1|It follows you in the sun|Gölge|Sombra|Sombra|Ombre|Schatten|Ombra|
@@ -140,43 +140,43 @@ SNAIL|B1|It carries its house|Salyangoz|Caracol|Caracol|Escargot|Schnecke|Lumaca
 NEST|B1|A bird's home|Kuş yuvası|Nido|Ninho|Nid|Zuhause der Vögel|Nido|
 STORM|B1|Strong wind and rain|Fırtına|Tormenta|Tempestade|Tempête|Sturm|Tempesta|⛈️
 THUNDER|B1|Loud noise in a storm|Gök gürültüsü|Trueno|Trovão|Tonnerre|Donner|Tuono|🌩️
-STRONG|B1|Not weak|Güçlü|Fuerte|Forte|Fort|Stark|Forte|
+STRONG|A1|Not weak|Güçlü|Fuerte|Forte|Fort|Stark|Forte|
 WEAK|B1|Not strong|Zayıf (güçsüz)|Débil|Fraco|Faible|Schwach|Debole|
 EMPTY|B1|With nothing inside|Boş|Vacío|Vazio|Vide|Leer|Vuoto|
 DEEP|B1|Not shallow|Derin|Profundo|Fundo|Profond|Tief|Profondo|
 NARROW|B1|Not wide|Dar (yol)|Estrecho|Estreito|Étroit|Schmal|Stretto|
 ANCIENT|B1|Very, very old|Çok eski, antik|Antiguo|Antigo|Antique|Uralt|Antico|
-CLEVER|B1|Learns quickly|Zeki|Listo, inteligente|Esperto|Malin|Schlau|Furbo|
+CLEVER|A1|Learns quickly|Zeki|Listo, inteligente|Esperto|Malin|Schlau|Furbo|
 POLITE|B1|Says please and thank you|Kibar|Educado|Educado|Poli|Höflich|Educato|
 PROUD|B1|Pleased with your success|Gururlu|Orgulloso|Orgulhoso|Fier|Stolz|Orgoglioso|
-LONELY|B1|Sad to be without friends|Yalnız (üzgün)|Solitario|Solitário|Solitaire|Einsam|Solitario|
+LONELY|A1|Sad to be without friends|Yalnız (üzgün)|Solitario|Solitário|Solitaire|Einsam|Solitario|
 RARE|B1|Not often seen|Nadir|Poco común|Pouco comum|Pas fréquent|Selten|Non comune|
 ENEMY|B1|The opposite of a friend|Düşman|Enemigo|Inimigo|Ennemi|Feind|Nemico|
-GUEST|B1|You invite them home|Misafir|Invitado|Convidado|Invité|Gast|Ospite|
+GUEST|A1|You invite them home|Misafir|Invitado|Convidado|Invité|Gast|Ospite|
 THIEF|B1|Takes what is not theirs|Hırsız|Ladrón|Ladrão|Voleur|Dieb|Ladro|
 CROWD|B1|A lot of people together|Kalabalık|Multitud|Multidão|Foule|Menschenmenge|Folla|
 JOURNEY|B1|A long trip|Yolculuk|Viaje largo|Viagem longa|Long voyage|Lange Reise|Lungo viaggio|
 ADVICE|B1|Help in words|Öğüt|Consejo|Conselho|Conseil|Ratschlag|Consiglio|
 EFFORT|B1|Hard work to reach a goal|Çaba|Esfuerzo|Esforço|Travail pour réussir|Mühe|Sforzo|
 ERROR|B1|A mistake|Hata|Equivocación|Engano|Faute|Fehler|Sbaglio|
-IDEA|B1|A new thought|Fikir|Ocurrencia|Pensamento novo|Pensée nouvelle|Einfall|Pensiero nuovo|
+IDEA|A1|A new thought|Fikir|Ocurrencia|Pensamento novo|Pensée nouvelle|Einfall|Pensiero nuovo|
 TASTE|B1|Sweet or salty, for example|Tat|Sabor|Sabor|Goût|Geschmack|Gusto|
-NOISE|B1|Loud, unpleasant sound|Gürültü|Ruido|Barulho|Bruit|Lärm|Rumore|
+NOISE|A1|Loud, unpleasant sound|Gürültü|Ruido|Barulho|Bruit|Lärm|Rumore|
 TRADE|B1|Buying and selling|Ticaret|Comercio|Comércio|Commerce|Handel|Commercio|
 HARVEST|B1|When farmers pick crops|Hasat|Cosecha|Colheita|Récolte|Ernte|Raccolto|
-ANSWER|B1|It follows a question|Cevap|Respuesta|Resposta|Réponse|Antwort|Risposta|
+ANSWER|A1|It follows a question|Cevap|Respuesta|Resposta|Réponse|Antwort|Risposta|
 ESCAPE|B1|Get away from danger|Kaçmak|Huir|Fugir|S'enfuir|Fliehen|Fuggire|
-BORROW|B1|Take and give back later|Ödünç almak|Pedir prestado|Pegar emprestado|Emprunter|Ausleihen|Prendere in prestito|
-FORGET|B1|Not remember|Unutmak|Olvidar|Esquecer|Oublier|Vergessen|Dimenticare|
-BELIEVE|B1|Think something is true|İnanmak|Creer|Acreditar|Croire|Glauben|Credere|
+BORROW|A1|Take and give back later|Ödünç almak|Pedir prestado|Pegar emprestado|Emprunter|Ausleihen|Prendere in prestito|
+FORGET|A1|Not remember|Unutmak|Olvidar|Esquecer|Oublier|Vergessen|Dimenticare|
+BELIEVE|A1|Think something is true|İnanmak|Creer|Acreditar|Croire|Glauben|Credere|
 REACH|B1|Arrive at a place|Ulaşmak|Alcanzar|Alcançar|Atteindre|Erreichen|Raggiungere|
-REPEAT|B1|Say it again|Tekrar etmek|Decir otra vez|Dizer outra vez|Redire|Wiederholen|Dire di nuovo|
+REPEAT|A1|Say it again|Tekrar etmek|Decir otra vez|Dizer outra vez|Redire|Wiederholen|Dire di nuovo|
 IMPROVE|B1|Make better|Geliştirmek|Mejorar|Melhorar|Améliorer|Verbessern|Migliorare|
 EXPLORE|B1|Discover new places|Keşfetmek|Descubrir lugares|Descobrir lugares|Découvrir des lieux|Erforschen|Scoprire luoghi|
 PROTECT|B1|Keep safe|Korumak|Proteger|Proteger|Protéger|Schützen|Proteggere|
 ANCHOR|B1|Heavy hook that holds a ship still|Çapa|Ancla|Âncora|Ancre|Anker|Ancora|⚓
 CANDLE|A2|Wax light with a flame|Mum|Vela|Vela|Bougie|Kerze|Candela|🕯️
-CLIMB|B1|Go up a tree or a wall|Tırmanmak|Escalar|Escalar|Grimper|Klettern|Arrampicarsi|
+CLIMB|A1|Go up a tree or a wall|Tırmanmak|Escalar|Escalar|Grimper|Klettern|Arrampicarsi|
 COAST|B1|Land next to the sea|Sahil|Costa|Costa|Côte|Küste|Costa|
 COTTON|B1|Soft plant used for shirts|Pamuk|Algodón|Algodão|Coton|Baumwolle|Cotone|
 DIARY|B1|Book for your daily secrets|Günlük|Diario|Diário|Journal|Tagebuch|Diario|
@@ -187,10 +187,10 @@ MARKET|A2|Place to buy fruit and vegetables|Pazar|Mercado|Mercado|Marché|Markt|
 MEDAL|B1|Prize for the winner of a race|Madalya|Medalla|Medalha|Médaille|Medaille|Medaglia|🏅
 PARROT|B1|Colorful bird that can talk|Papağan|Loro|Papagaio|Perroquet|Papagei|Pappagallo|🦜
 PLANET|B1|Earth and Mars are two of them|Gezegen|Planeta|Planeta|Planète|Planet|Pianeta|🪐
-POCKET|B1|Small bag sewn into trousers|Cep|Bolsillo|Bolso|Poche|Tasche|Tasca|
+POCKET|A1|Small bag sewn into trousers|Cep|Bolsillo|Bolso|Poche|Tasche|Tasca|
 PUZZLE|B1|Game you have to solve|Bulmaca|Rompecabezas|Quebra-cabeça|Casse-tête|Puzzle|Rompicapo|🧩
 ROCKET|A2|It flies into space|Roket|Cohete|Foguete|Fusée|Rakete|Razzo|🚀
-SAILOR|B1|Person who works on a ship|Denizci|Marinero|Marinheiro|Marin|Seemann|Marinaio|
+SAILOR|A1|Person who works on a ship|Denizci|Marinero|Marinheiro|Marin|Seemann|Marinaio|
 SHELL|B1|Hard cover you find on the beach|Deniz kabuğu|Concha|Concha|Coquillage|Muschel|Conchiglia|🐚
 SILVER|B1|Shiny grey metal|Gümüş|Plata|Prata|Argent|Silber|Argento|
 SPIDER|A2|It has eight legs|Örümcek|Araña|Aranha|Araignée|Spinne|Ragno|🕷️
@@ -201,21 +201,21 @@ WHISTLE|B1|Blow it to make a high sound|Düdük|Silbato|Apito|Sifflet|Pfeife|Fis
 WOOL|B1|Soft hair from sheep|Yün|Lana|Lã|Laine|Wolle|Lana|🧶
 CARPET|B1|Thick cloth on the floor|Halı|Alfombra|Tapete|Tapis|Teppich|Tappeto|
 CEILING|B1|Top of a room|Tavan|Techo|Teto|Plafond|Zimmerdecke|Soffitto|
-COUSIN|B1|Child of your aunt or uncle|Kuzen|Primo|Primo|Cousin|Cousin|Cugino|
+COUSIN|A1|Child of your uncle|Kuzen|Primo|Primo|Enfant de ton oncle|Kind deines Onkels|Cugino|
 DRAGON|B1|Creature in stories that breathes fire|Ejderha|Dragón|Dragão|Dragon|Drache|Drago|🐉
 FOG|B1|Thick cloud near the ground|Sis|Niebla|Neblina|Brouillard|Nebel|Nebbia|
 GARLIC|B1|Strong white plant for cooking|Sarımsak|Ajo|Alho|Ail|Knoblauch|Aglio|🧄
-KNEE|A2|Middle of your leg|Diz|Rodilla|Joelho|Genou|Knie|Ginocchio|
-LIBRARY|B1|Building full of books to borrow|Kütüphane|Biblioteca|Biblioteca|Bibliothèque|Bibliothek|Biblioteca|
+KNEE|A1|Middle of your leg|Diz|Rodilla|Joelho|Genou|Knie|Ginocchio|
+LIBRARY|A1|Building full of books to borrow|Kütüphane|Biblioteca|Biblioteca|Bibliothèque|Bibliothek|Biblioteca|
 MAGNET|B1|It pulls metal to it|Mıknatıs|Imán|Ímã|Aimant|Magnet|Calamita|🧲
 PILLOW|A2|Soft thing for your head in bed|Yastık|Almohada|Travesseiro|Oreiller|Kissen|Cuscino|
 SCARF|A2|You wear it around your neck|Atkı|Bufanda|Cachecol|Écharpe|Schal|Sciarpa|🧣
 STAMP|B1|You stick it on a letter|Pul|Sello|Selo|Timbre|Briefmarke|Francobollo|
 THUMB|B1|Short, thick finger|Başparmak|Pulgar|Polegar|Pouce|Daumen|Pollice|
-TOWEL|A2|You dry yourself with it|Havlu|Toalla|Toalha|Serviette|Handtuch|Asciugamano|
+TOWEL|A1|You dry yourself with it|Havlu|Toalla|Toalha|Serviette|Handtuch|Asciugamano|
 TUNNEL|B1|Road that goes under a mountain|Tünel|Túnel|Túnel|Tunnel|Tunnel|Galleria|
 VOICE|B1|Sound you make when you speak|Ses|Voz|Voz|Voix|Stimme|Voce|
-WHEEL|A2|Round part of a car|Tekerlek|Rueda|Roda|Roue|Rad|Ruota|
+WHEEL|A1|Round part of a car|Tekerlek|Rueda|Roda|Roue|Rad|Ruota|
 WING|A2|A bird flies with it|Kanat|Ala|Asa|Aile|Flügel|Ala|
 CAMEL|A2|Desert animal with a hump|Deve|Camello|Camelo|Chameau|Kamel|Cammello|🐫
 OWL|A2|Bird that is awake at night|Baykuş|Búho|Coruja|Hibou|Eule|Gufo|🦉
@@ -293,17 +293,17 @@ DUSK|B2|Time when the day gets dark|Alacakaranlık|Anochecer|Anoitecer|Crépuscu
 FROST|B2|Thin white ice on the grass|Kırağı|Escarcha|Geada|Givre|Raureif|Brina|
 MEADOW|B2|Field full of grass and flowers|Çayır|Prado|Prado|Prairie|Wiese|Prato|
 BOULDER|B2|Very big rock|Kaya parçası|Roca|Rocha|Rocher|Felsbrocken|Masso|
-BANANA|A2|Long yellow fruit|Muz|Plátano|Banana|Banane|Banane|Banana|🍌
+BANANA|A1|Long yellow fruit|Muz|Plátano|Fruta amarela comprida|Fruit jaune et long|Lange gelbe Frucht|Frutto giallo e lungo|🍌
 LEMON|A2|Sour yellow fruit|Limon|Limón|Limão|Citron|Zitrone|Limone|🍋
 CHERRY|A2|Small red fruit with a stone|Kiraz|Cereza|Cereja|Cerise|Kirsche|Ciliegia|🍒
-GRAPE|A2|Small round fruit that grows in bunches|Üzüm|Uva|Uva|Raisin|Traube|Uva|🍇
+GRAPE|A1|Small round fruit that grows in bunches|Üzüm|Uva|Uva|Raisin|Traube|Uva|🍇
 PEACH|A2|Soft, furry orange fruit|Şeftali|Melocotón|Pêssego|Pêche|Pfirsich|Pesca|🍑
-CAKE|A2|Sweet food for a birthday|Pasta|Pastel|Bolo|Gâteau|Torte|Torta|🎂
-CANDY|A2|Small sweet from a shop|Şekerleme|Caramelo|Bala|Bonbon|Bonbon|Caramella|🍬
-COOKIE|A2|Small sweet biscuit|Kurabiye|Galleta|Biscoito|Biscuit|Keks|Biscotto|🍪
-BUTTER|A2|Yellow fat you put on bread|Tereyağı|Mantequilla|Manteiga|Beurre|Butter|Burro|🧈
-SUGAR|A2|Sweet white powder|Şeker|Azúcar|Açúcar|Sucre|Zucker|Zucchero|
-JUICE|A2|Drink made from fruit|Meyve suyu|Zumo|Suco|Jus|Saft|Succo|🧃
+CAKE|A1|Sweet food for a birthday|Pasta|Pastel|Bolo|Gâteau|Torte|Torta|🎂
+CANDY|A1|Small sweet from a shop|Şekerleme|Caramelo|Bala|Bonbon|Bonbon|Caramella|🍬
+COOKIE|A1|Small sweet biscuit|Kurabiye|Galleta|Biscoito|Biscuit|Keks|Biscotto|🍪
+BUTTER|A1|You put it on bread|Tereyağı|Mantequilla|Manteiga|Beurre|Aufs Brot, aus Milch|Burro|🧈
+SUGAR|A1|Sweet white powder|Şeker|Azúcar|Açúcar|Sucre|Zucker|Zucchero|
+JUICE|A1|Drink made from fruit|Meyve suyu|Zumo|Suco|Jus|Saft|Succo|🧃
 PIE|A2|Baked dish with fruit inside|Turta|Tarta|Torta|Tarte|Obstkuchen|Crostata|🥧
 JAM|A2|Sweet fruit spread for bread|Reçel|Mermelada|Geleia|Confiture|Marmelade|Marmellata|
 SAND|A2|The beach is covered with it|Kum|Arena|Areia|Sable|Sand|Sabbia|
@@ -311,29 +311,29 @@ WAVE|A2|Water that rolls onto the beach|Dalga|Ola|Onda|Vague|Welle|Onda|🌊
 CRAB|A2|Sea animal that walks sideways|Yengeç|Cangrejo|Caranguejo|Crabe|Krabbe|Granchio|🦀
 SHARK|A2|Big fish with sharp teeth|Köpekbalığı|Tiburón|Tubarão|Requin|Hai|Squalo|🦈
 DOLPHIN|A2|Clever sea animal that jumps|Yunus|Delfín|Golfinho|Dauphin|Delfin|Delfino|🐬
-MONKEY|A2|Animal that swings in trees|Maymun|Mono|Macaco|Singe|Affe|Scimmia|🐒
-FROG|A2|Green animal that jumps and croaks|Kurbağa|Rana|Sapo|Grenouille|Frosch|Rana|🐸
-SNAKE|A2|Long animal with no legs|Yılan|Serpiente|Cobra|Serpent|Schlange|Serpente|🐍
+MONKEY|A1|Animal that swings in trees|Maymun|Mono|Macaco|Singe|Affe|Scimmia|🐒
+FROG|A1|Green animal that jumps and croaks|Kurbağa|Rana|Sapo|Grenouille|Frosch|Rana|🐸
+SNAKE|A1|Long animal with no legs|Yılan|Serpiente|Cobra|Serpent|Schlange|Serpente|🐍
 PALM|A2|Tree that grows on hot beaches|Palmiye|Palmera|Palmeira|Palmier|Palme|Palma|🌴
-SUNNY|A2|With lots of sunshine|Güneşli|Soleado|Ensolarado|Ensoleillé|Sonnig|Soleggiato|
-WARM|A2|A little hot|Ilık|Templado|Morno|Tiède|Warm|Tiepido|
-CAMERA|A2|You take photos with it|Kamera|Cámara|Câmera|Appareil photo|Kamera|Fotocamera|📷
-TICKET|A2|Paper you need to get on a train|Bilet|Billete|Bilhete|Billet|Fahrkarte|Biglietto|🎫
-MAP|A2|Paper that shows roads and towns|Harita|Mapa|Mapa|Carte|Landkarte|Mappa|🗺️
-BOX|A2|Container made of card|Kutu|Caja|Caixa|Boîte|Kiste|Scatola|📦
+SUNNY|A1|With lots of sunshine|Güneşli|Soleado|Ensolarado|Ensoleillé|Sonnig|Soleggiato|
+WARM|A1|A little hot|Ilık|Templado|Morno|Tiède|Ein bisschen heiß|Tiepido|
+CAMERA|A1|You take photos with it|Fotoğraf makinesi|Sirve para hacer fotos|Tira fotos|Appareil photo|Fotoapparat|Macchina fotografica|📷
+TICKET|A1|Paper you need to get on a train|Bilet|Billete|Bilhete|Billet|Fahrkarte|Biglietto|🎫
+MAP|A1|Paper that shows roads and towns|Harita|Mapa|Mapa|Carte|Landkarte|Mappa|🗺️
+BOX|A1|Container made of card|Kutu|Caja|Caixa|Boîte|Kiste|Scatola|📦
 ROPE|A2|Thick string for climbing|Halat|Cuerda|Corda|Corde|Seil|Corda|
-SALAD|A2|Dish of cold vegetables|Salata|Ensalada|Salada|Salade|Salat|Insalata|🥗
+SALAD|A1|Dish of cold vegetables|Salata|Ensalada|Salada|Salade|Salat|Insalata|🥗
 OCEAN|A2|Very large sea|Okyanus|Océano|Oceano|Océan|Ozean|Oceano|
-GOLD|A2|Yellow precious metal|Altın|Oro|Ouro|Or|Gold|Oro|
+GOLD|A1|Yellow metal for rings|Altın|Oro|Ouro|Or|Gelbes Edelmetall|Oro|
 NORTH|A2|Opposite of south|Kuzey|Norte|Norte|Nord|Norden|Nord|
 SOUTH|A2|Opposite of north|Güney|Sur|Sul|Sud|Süden|Sud|
 WEST|A2|Where the sun goes down|Batı|Oeste|Oeste|Ouest|Westen|Ovest|
 FORK|A2|You eat with it, next to the knife|Çatal|Tenedor|Garfo|Fourchette|Gabel|Forchetta|
-BOWL|A2|Round dish for soup|Kase|Cuenco|Tigela|Bol|Schüssel|Ciotola|🥣
+BOWL|A1|Round dish for soup|Kase|Cuenco|Tigela|Bol|Schüssel|Ciotola|🥣
 OVEN|A2|You bake bread in it|Fırın|Horno|Forno|Four|Ofen|Forno|
-SONG|A2|Music with words|Şarkı|Canción|Canção|Chanson|Lied|Canzone|
-TEAM|A2|Group that plays together|Takım|Equipo|Equipe|Équipe|Mannschaft|Squadra|
-DRUM|A2|You hit it to make music|Davul|Tambor|Tambor|Tambour|Trommel|Tamburo|🥁
+SONG|A1|Music with words|Şarkı|Canción|Canção|Chanson|Lied|Canzone|
+TEAM|A1|Group that plays together|Takım|Equipo|Equipe|Équipe|Mannschaft|Squadra|
+DRUM|A1|You hit it to make music|Davul|Tambor|Tambor|Tambour|Trommel|Tamburo|🥁
 QUEEN|A2|Wife of a king|Kraliçe|Reina|Rainha|Reine|Königin|Regina|
 CROWN|A2|King's gold hat|Taç|Corona|Coroa|Couronne|Krone|Corona|👑
 TINY|A2|Very, very small|Minik|Diminuto|Minúsculo|Minuscule|Winzig|Minuscolo|
@@ -360,58 +360,58 @@ RAFT|B1|Flat boat made of logs|Sal|Balsa|Jangada|Radeau|Floß|Zattera|
 HAMMOCK|B1|Rope bed between two trees|Hamak|Hamaca|Rede|Hamac|Hängematte|Amaca|
 VOLCANO|B1|Mountain that throws out fire|Yanardağ|Volcán|Vulcão|Volcan|Vulkan|Vulcano|🌋
 CAVE|B1|Big hole inside a mountain|Mağara|Cueva|Caverna|Grotte|Höhle|Grotta|
-FLAG|B1|Colored cloth of a country|Bayrak|Bandera|Bandeira|Drapeau|Flagge|Bandiera|🚩
+FLAG|A1|Colored cloth of a country|Bayrak|Bandera|Bandeira|Drapeau|Flagge|Bandiera|🚩
 FLOUR|B1|White powder for making bread|Un|Harina|Farinha|Farine|Mehl|Farina|
 RECIPE|B1|Instructions for cooking a dish|Tarif|Receta|Receita|Recette|Rezept|Ricetta|
 DESSERT|B1|Sweet food after dinner|Tatlı|Postre|Sobremesa|Dessert|Nachtisch|Dolce|
-CREAM|B1|Thick white part of milk|Krema|Nata|Creme|Crème|Sahne|Panna|
+CREAM|A1|Thick white part of milk|Krema|Nata|Creme|Crème|Sahne|Panna|
 BAKER|B1|Person who makes bread|Fırıncı|Panadero|Padeiro|Boulanger|Bäcker|Fornaio|
 SLICE|B1|Thin piece cut from bread|Dilim|Rebanada|Fatia|Tranche|Scheibe|Fetta|
 STIR|B1|Mix with a spoon|Karıştırmak|Remover|Mexer|Remuer|Umrühren|Mescolare|
 BOIL|B1|Heat water until it bubbles|Kaynatmak|Hervir|Ferver|Bouillir|Kochen|Bollire|
 FRY|B1|Cook in hot oil|Kızartmak|Freír|Fritar|Frire|Braten|Friggere|
 SOUR|B1|Taste of a lemon|Ekşi|Ácido|Azedo|Acide|Sauer|Aspro|
-SWEET|B1|Taste of sugar|Şekerli|Dulce|Doce|Sucré|Süß|Dolce|
+SWEET|A1|Taste of sugar|Şekerli|Dulce|Doce|Sucré|Süß|Dolce|
 SALTY|B1|Full of salt|Tuzlu|Salado|Salgado|Salé|Salzig|Salato|
 BITTER|B1|Taste of black coffee|Acı|Amargo|Amargo|Amer|Bitter|Amaro|
 GUARD|B1|Person who protects a place|Bekçi|Guardia|Guarda|Garde|Wächter|Guardia|
 KNIGHT|B1|Soldier on a horse long ago|Şövalye|Caballero|Cavaleiro|Chevalier|Ritter|Cavaliere|
-PRINCE|B1|Son of a king|Prens|Príncipe|Príncipe|Prince|Prinz|Principe|
+PRINCE|A1|Son of a king|Prens|Hijo del rey|Filho do rei|Fils du roi|Königssohn|Figlio del re|
 SHIELD|B1|A knight holds it to stay safe|Kalkan|Escudo|Escudo|Bouclier|Schild|Scudo|🛡️
 GIANT|B1|Very tall person in stories|Dev|Gigante|Gigante|Géant|Riese|Gigante|
-FAIRY|B1|Tiny magic person with wings|Peri|Hada|Fada|Fée|Fee|Fata|🧚
+FAIRY|A1|Tiny magic person with wings|Peri|Hada|Fada|Fée|Fee|Fata|🧚
 MAGIC|B1|Tricks that seem impossible|Sihir|Magia|Magia|Magie|Magie|Magia|
 WIZARD|B1|Man who does magic|Büyücü|Mago|Mago|Sorcier|Zauberer|Mago|🧙
-GHOST|B1|White shape in scary stories|Hayalet|Fantasma|Fantasma|Fantôme|Gespenst|Fantasma|👻
+GHOST|A1|White shape in scary stories|Hayalet|Fantasma|Fantasma|Fantôme|Gespenst|Fantasma|👻
 TROPHY|B1|Gold cup for the winner|Kupa|Trofeo|Troféu|Trophée|Pokal|Trofeo|🏆
 SCORE|B1|Number of points in a game|Skor|Puntuación|Placar|Score|Punktestand|Punteggio|
-COACH|B1|Person who trains a team|Antrenör|Entrenador|Treinador|Entraîneur|Trainer|Allenatore|
+COACH|A1|Person who trains a team|Antrenör|Entrenador|Treinador|Entraîneur|Trainer|Allenatore|
 RACE|B1|Contest to see who is fastest|Yarış|Carrera|Corrida|Course|Rennen|Gara|
-GOAL|B1|Point scored in football|Gol|Gol|Gol|But|Tor|Gol|
+GOAL|A1|Point scored in football|Gol|Gol|Gol|But|Tor|Gol|
 FLUTE|B1|Thin pipe you blow to make music|Flüt|Flauta|Flauta|Flûte|Flöte|Flauto|
-POEM|B1|Short text that often rhymes|Şiir|Poema|Poema|Poème|Gedicht|Poesia|
-PAINT|B1|Colored liquid for pictures|Boya|Pintura|Tinta|Peinture|Farbe|Pittura|🎨
-BRUSH|B1|You paint with it|Fırça|Pincel|Pincel|Pinceau|Pinsel|Pennello|🖌️
+POEM|A1|Short text that often rhymes|Şiir|Poema|Poema|Poème|Gedicht|Poesia|
+PAINT|A1|Colored liquid for pictures|Boya|Pintura|Tinta|Peinture|Farbe|Pittura|🎨
+BRUSH|A1|You paint with it|Fırça|Pincel|Pincel|Pinceau|Pinsel|Pennello|🖌️
 CHALK|B1|You write on a board with it|Tebeşir|Tiza|Giz|Craie|Kreide|Gesso|
 GLUE|B1|It makes paper stick|Yapıştırıcı|Pegamento|Cola|Colle|Kleber|Colla|
 SCREEN|B1|Flat glass part of a TV|Ekran|Pantalla|Tela|Écran|Bildschirm|Schermo|
-BUTTON|B1|You press it to switch something on|Düğme|Botón|Botão|Bouton|Knopf|Pulsante|
+BUTTON|A1|You press it to switch something on|Düğme|Botón|Botão|Bouton|Knopf|Pulsante|
 BATTERY|B1|It gives power to a toy|Pil|Pila|Pilha|Pile|Batterie|Batteria|🔋
 SEARCH|B1|Look carefully for something|Aramak|Buscar|Procurar|Chercher|Suchen|Cercare|
-DIG|B1|Make a hole in the ground|Kazmak|Cavar|Cavar|Creuser|Graben|Scavare|
+DIG|A1|Make a hole in the ground|Kazmak|Cavar|Cavar|Creuser|Graben|Scavare|
 GREEDY|B1|Wanting more than you need|Açgözlü|Codicioso|Ganancioso|Avide|Gierig|Avido|
 FROZEN|B1|Turned into ice|Donmuş|Congelado|Congelado|Gelé|Gefroren|Congelato|
 WILD|B1|Living free in nature|Yabani|Salvaje|Selvagem|Sauvage|Wild|Selvaggio|
 CALM|B1|Quiet and peaceful|Sakin|Tranquilo|Calmo|Calme|Ruhig|Calmo|
 WISE|B1|Knowing a lot from life|Bilge|Sabio|Sábio|Sage|Weise|Saggio|
 REPAIR|B1|Fix something broken|Tamir etmek|Reparar|Consertar|Réparer|Reparieren|Riparare|
-SPEND|B1|Use money to buy things|Harcamak|Gastar|Gastar|Dépenser|Ausgeben|Spendere|
+SPEND|A1|Use money to buy things|Harcamak|Gastar|Gastar|Dépenser|Ausgeben|Spendere|
 HERO|B1|Brave person everyone admires|Kahraman|Héroe|Herói|Héros|Held|Eroe|🦸
 LEND|B1|Give for a short time|Ödünç vermek|Prestar|Emprestar|Prêter|Leihen|Prestare|
 EARN|B1|Get money for work|Kazanmak|Ganar|Ganhar|Gagner|Verdienen|Guadagnare|
 DUST|B1|Tiny dry dirt in the air|Toz|Polvo|Poeira|Poussière|Staub|Polvere|
-TEMPLE|B1|Old building for prayer|Tapınak|Templo|Templo|Temple|Tempel|Tempio|
-PALACE|B1|Huge home of a king|Saray|Palacio|Palácio|Palais|Palast|Palazzo|
+TEMPLE|A1|Old building for prayer|Tapınak|Templo|Templo|Lieu de prière antique|Tempel|Tempio|
+PALACE|A1|Huge home of a king|Saray|Palacio|Palácio|Palais|Palast|Palazzo|
 PEARL|B1|White ball found in a shell|İnci|Perla|Pérola|Perle|Perle|Perla|
 JEWEL|B1|Precious stone|Mücevher|Joya|Joia|Bijou|Juwel|Gioiello|💎
 IRON|B1|Strong grey metal|Demir|Hierro|Ferro|Fer|Eisen|Ferro|
@@ -508,8 +508,8 @@ ARROW|B1|You shoot it from a bow|Ok|Flecha|Flecha|Flèche|Pfeil|Freccia|
 BADGE|B1|Small sign pinned on your shirt|Rozet|Insignia|Crachá|Badge|Abzeichen|Distintivo|
 BEARD|B1|Hair on a man's chin|Sakal|Barba|Barba|Barbe|Bart|Barba|🧔
 BELT|B1|You wear it around your waist|Kemer|Cinturón|Cinto|Ceinture|Gürtel|Cintura|
-BONE|B1|Hard white part inside your body|Kemik|Hueso|Osso|Os|Knochen|Osso|🦴
-BRAIN|B1|You think with it|Beyin|Cerebro|Cérebro|Cerveau|Gehirn|Cervello|🧠
+BONE|A1|Hard white part inside your body|Kemik|Hueso|Osso|Os|Knochen|Osso|🦴
+BRAIN|A1|You think with it|Beyin|Cerebro|Cérebro|Cerveau|Gehirn|Cervello|🧠
 CHEEK|B1|Side of your face|Yanak|Mejilla|Bochecha|Joue|Wange|Guancia|
 CHIN|B1|Bottom part of your face|Çene|Barbilla|Queixo|Menton|Kinn|Mento|
 ELBOW|B1|Middle of your arm|Dirsek|Codo|Cotovelo|Coude|Ellbogen|Gomito|
@@ -519,52 +519,52 @@ WRIST|B1|Joint between hand and arm|Bilek|Muñeca|Pulso|Poignet|Handgelenk|Polso
 ANKLE|B1|Joint between foot and leg|Ayak bileği|Tobillo|Tornozelo|Cheville|Knöchel|Caviglia|
 CHEST|B1|Front of your body|Göğüs|Pecho|Peito|Poitrine|Brust|Petto|
 HEEL|B1|Back of your foot|Topuk|Talón|Calcanhar|Talon|Ferse|Tallone|
-FEVER|B1|High body heat when you are ill|Ateş|Fiebre|Febre|Fièvre|Fieber|Febbre|🤒
+FEVER|A1|High body heat when you are ill|Ateş|Fiebre|Febre|Fièvre|Fieber|Febbre|🤒
 COUGH|B1|Noise when your throat hurts|Öksürük|Tos|Tosse|Toux|Husten|Tosse|
 PILL|B1|Small medicine you swallow|Hap|Pastilla|Comprimido|Pilule|Tablette|Pillola|💊
 ALARM|B1|Bell that wakes you up|Alarm|Alarma|Alarme|Alarme|Wecker|Sveglia|⏰
 CALENDAR|B1|It shows the days and months|Takvim|Calendario|Calendário|Calendrier|Kalender|Calendario|📅
-WEEK|A2|Seven days|Hafta|Semana|Semana|Semaine|Woche|Settimana|
+WEEK|A1|Seven days|Hafta|Semana|Semana|Semaine|Woche|Settimana|
 CENTURY|B1|One hundred years|Yüzyıl|Siglo|Século|Siècle|Jahrhundert|Secolo|
-FUTURE|B1|Time that is still to come|Gelecek|Futuro|Futuro|Futur|Zukunft|Futuro|
-HISTORY|B1|Study of the past|Tarih|Historia|História|Histoire|Geschichte|Storia|
-SCIENCE|B1|Study of nature with experiments|Bilim|Ciencia|Ciência|Science|Wissenschaft|Scienza|🔬
-LESSON|B1|Time when you learn something|Ders|Lección|Lição|Leçon|Unterricht|Lezione|
+FUTURE|A1|Time that is still to come|Gelecek|Futuro|Futuro|Futur|Zukunft|Futuro|
+HISTORY|A1|Study of the past|Tarih|Historia|História|Histoire|Geschichte|Storia|
+SCIENCE|A1|You study nature in this lesson|Fen, bilim|Ciencia|Ciência|Matière : physique, chimie|Wissenschaft|Scienza|🔬
+LESSON|A1|Time when you learn something|Ders|Lección|Lição|Leçon|Unterricht|Lezione|
 EXAM|B1|Big test at school|Sınav|Examen|Exame|Examen|Prüfung|Esame|
-DESK|B1|Table you work at|Masa|Escritorio|Escrivaninha|Bureau|Schreibtisch|Scrivania|
-RULER|B1|Long flat stick for drawing lines|Cetvel|Regla|Régua|Règle|Lineal|Righello|📏
+DESK|A1|Table you work at|Çalışma masası|Escritorio|Escrivaninha|Bureau|Schreibtisch|Scrivania|
+RULER|A1|Long flat stick for drawing lines|Cetvel|Regla|Régua|Règle|Lineal|Righello|📏
 ERASER|B1|It rubs out pencil marks|Silgi|Goma|Borracha|Gomme|Radiergummi|Gomma|
-PENCIL|A2|You write and draw with it|Kurşun kalem|Lápiz|Lápis|Crayon|Bleistift|Matita|✏️
+PENCIL|A1|You write and draw with it|Kurşun kalem|Lápiz|Lápis|Crayon|Bleistift|Matita|✏️
 UNIFORM|B1|Clothes everyone in a group wears|Üniforma|Uniforme|Uniforme|Uniforme|Uniform|Divisa|
 DOCTOR|A1|Person who helps sick people|Doktor|Médico|Médico|Médecin|Arzt|Medico|
-FARMER|A2|Person who grows food|Çiftçi|Granjero|Fazendeiro|Fermier|Bauer|Contadino|
+FARMER|A1|Person who grows food|Çiftçi|Granjero|Fazendeiro|Fermier|Bauer|Contadino|
 DENTIST|B1|Doctor for your teeth|Diş hekimi|Dentista|Dentista|Dentiste|Zahnarzt|Dentista|
 ARTIST|B1|Person who paints pictures|Sanatçı|Artista|Artista|Artiste|Künstler|Artista|
-WAITER|B1|Person who brings food in a restaurant|Garson|Camarero|Garçom|Serveur|Kellner|Cameriere|
+WAITER|A1|Person who brings food in a restaurant|Garson|Camarero|Garçom|Serveur|Kellner|Cameriere|
 BUTCHER|B1|Person who sells meat|Kasap|Carnicero|Açougueiro|Boucher|Metzger|Macellaio|
 STRANGER|B1|Person you do not know|Yabancı|Desconocido|Desconhecido|Inconnu|Fremder|Sconosciuto|
 TWIN|B1|One of two children born together|İkiz|Gemelo|Gêmeo|Jumeau|Zwilling|Gemello|
-BABY|A1|Very young child|Bebek|Bebé|Bebê|Bébé|Baby|Neonato|👶
+BABY|A1|Very young child|Bebek|Bebé|Bebê|Bébé|Ganz kleines Kind|Neonato|👶
 BRIDE|B1|Woman on her wedding day|Gelin|Novia|Noiva|Mariée|Braut|Sposa|👰
 WEDDING|B1|Day when two people get married|Düğün|Boda|Casamento|Mariage|Hochzeit|Matrimonio|💒
-GIFT|B1|Present|Hediye|Regalo|Presente|Cadeau|Geschenk|Regalo|🎁
-PARTY|A2|Fun meeting with music and food|Parti|Fiesta|Festa|Fête|Party|Festa|🎉
+GIFT|A1|Present|Hediye|Regalo|Presente|Cadeau|Geschenk|Regalo|🎁
+PARTY|A1|Fun with friends and cake|Parti, eğlence|Fiesta|Festa|Fête|Feier mit Freunden|Festa|🎉
 BALLOON|B1|Rubber bag full of air|Balon|Globo|Balão|Ballon|Luftballon|Palloncino|🎈
 MASK|B1|You cover your face with it|Maske|Máscara|Máscara|Masque|Maske|Maschera|🎭
 CIRCUS|B1|Show with clowns and acrobats|Sirk|Circo|Circo|Cirque|Zirkus|Circo|🎪
 CLOWN|B1|Funny person with a red nose|Palyaço|Payaso|Palhaço|Clown|Clown|Pagliaccio|🤡
 JOKE|B1|Short funny story|Şaka|Chiste|Piada|Blague|Witz|Barzelletta|
-TOY|A2|Children play with it|Oyuncak|Juguete|Brinquedo|Jouet|Spielzeug|Giocattolo|🧸
-KITE|B1|Toy that flies on a string|Uçurtma|Cometa|Pipa|Cerf-volant|Drachen|Aquilone|🪁
+TOY|A1|Children play with it|Oyuncak|Juguete|Brinquedo|Jouet|Spielzeug|Giocattolo|🧸
+KITE|A1|Toy that flies on a string|Uçurtma|Cometa|Pipa|Cerf-volant|Drachen|Aquilone|🪁
 SWING|B1|Seat on ropes in a park|Salıncak|Columpio|Balanço|Balançoire|Schaukel|Altalena|
 CHESS|B1|Game with kings and queens on a board|Satranç|Ajedrez|Xadrez|Échecs|Schach|Scacchi|♟️
 DICE|B1|Small cubes with dots|Zar|Dados|Dados|Dés|Würfel|Dadi|🎲
 NOVEL|B1|Long story in a book|Roman|Novela|Romance|Roman|Roman|Romanzo|
 AUTHOR|B1|Person who writes books|Yazar|Autor|Autor|Auteur|Autor|Autore|
-PAGE|A2|One side of paper in a book|Sayfa|Página|Página|Page|Seite|Pagina|
+PAGE|A1|One side of paper in a book|Sayfa|Página|Página|Feuille d'un livre|Buchseite|Pagina|
 TITLE|B1|Name of a book|Başlık|Título|Título|Titre|Titel|Titolo|
-STAGE|B1|Raised floor in a theatre|Sahne|Escenario|Palco|Scène|Bühne|Palco|
-ACTOR|B1|Person who plays in films|Oyuncu|Actor|Ator|Acteur|Schauspieler|Attore|
+STAGE|A1|Raised floor in a theatre|Sahne|Escenario|Palco|Scène|Bühne|Palco|
+ACTOR|A1|He plays in films|Erkek oyuncu|Trabaja en películas|Trabalha em filmes|Il joue dans des films|Schauspieler|Attore|
 AUDIENCE|B1|People watching a show|Seyirci|Público|Plateia|Public|Publikum|Pubblico|
 FRESH|B1|Just made or just picked|Taze|Fresco|Fresco|Frais|Frisch|Fresco|
 ORBIT|B2|Path around a planet|Yörünge|Órbita|Órbita|Orbite|Umlaufbahn|Orbita|
@@ -613,83 +613,83 @@ FLOOD|B2|Too much water over the land|Sel|Inundación|Enchente|Inondation|Übers
 BLIZZARD|B2|Snowstorm with strong wind|Tipi|Ventisca|Nevasca|Blizzard|Schneesturm|Bufera|
 HAIL|B2|Small balls of ice from the sky|Dolu|Granizo|Granizo|Grêle|Hagel|Grandine|
 MIST|B2|Thin fog|Pus|Bruma|Névoa|Brume|Dunst|Foschia|
-PIG|A2|Pink farm animal|Domuz|Cerdo|Porco|Cochon|Schwein|Maiale|🐷
+PIG|A1|Pink farm animal|Domuz|Cerdo|Porco|Cochon|Schwein|Maiale|🐷
 HEN|A2|Farm bird that lays eggs|Tavuk|Gallina|Galinha|Poule|Huhn|Gallina|🐔
-MOUSE|A2|Small grey animal with a long tail|Fare|Ratón|Rato|Souris|Maus|Topo|🐭
-RABBIT|A2|Animal with long ears|Tavşan|Conejo|Coelho|Lapin|Kaninchen|Coniglio|🐰
+MOUSE|A1|Small grey animal with a long tail|Fare|Ratón|Rato|Souris|Maus|Topo|🐭
+RABBIT|A1|Animal with long ears|Tavşan|Conejo|Coelho|Lapin|Kaninchen|Coniglio|🐰
 FOX|A2|Orange animal with a bushy tail|Tilki|Zorro|Raposa|Renard|Fuchs|Volpe|🦊
-WINDOW|A2|Glass in a wall|Pencere|Ventana|Janela|Fenêtre|Fenster|Finestra|
+WINDOW|A1|Glass in a wall|Pencere|Ventana|Janela|Fenêtre|Fenster|Finestra|
 ROOF|A2|Top of a house|Çatı|Tejado|Telhado|Toit|Dach|Tetto|
-FLOOR|A2|You walk on it in a room|Zemin|Suelo|Chão|Sol|Boden|Pavimento|
-WALL|A2|Side of a room|Duvar|Pared|Parede|Mur|Wand|Muro|
-GARDEN|A2|Place with flowers next to a house|Bahçe|Jardín|Jardim|Jardin|Garten|Giardino|
-KITCHEN|A2|Room where you cook|Mutfak|Cocina|Cozinha|Cuisine|Küche|Cucina|
+FLOOR|A1|You walk on it in a room|Zemin|Suelo|Chão|Sol|Boden|Pavimento|
+WALL|A1|Side of a room|Duvar|Pared|Parede|Mur|Wand|Muro|
+GARDEN|A1|Place with flowers next to a house|Bahçe|Jardín|Jardim|Jardin|Garten|Giardino|
+KITCHEN|A1|Room where you cook|Mutfak|Cocina|Cozinha|Cuisine|Küche|Cucina|
 LAMP|A2|It gives light on a desk|Lamba|Lámpara|Luminária|Lampe|Lampe|Lampada|
-PHONE|A2|You call people with it|Telefon|Teléfono|Telefone|Téléphone|Telefon|Telefono|📱
-CHEESE|A2|Yellow food made from milk|Peynir|Queso|Queijo|Fromage|Käse|Formaggio|🧀
+PHONE|A1|You call people with it|Telefon|Teléfono|Telefone|Téléphone|Telefon|Telefono|📱
+CHEESE|A1|Yellow food made from milk|Peynir|Queso|Queijo|Fromage|Käse|Formaggio|🧀
 ONION|A2|Vegetable that makes you cry|Soğan|Cebolla|Cebola|Oignon|Zwiebel|Cipolla|🧅
 CARROT|A2|Long orange vegetable|Havuç|Zanahoria|Cenoura|Carotte|Karotte|Carota|🥕
-POTATO|A2|Vegetable you make chips from|Patates|Patata|Batata|Pomme de terre|Kartoffel|Patata|🥔
-TOMATO|A2|Red fruit used in salads|Domates|Tomate|Tomate|Tomate|Tomate|Pomodoro|🍅
+POTATO|A1|Vegetable you make chips from|Patates|Patata|Batata|Pomme de terre|Kartoffel|Patata|🥔
+TOMATO|A1|Red fruit used in salads|Domates|Tomate|Tomate|Tomate|Tomate|Pomodoro|🍅
 PEAR|A2|Green fruit shaped like a bell|Armut|Pera|Pera|Poire|Birne|Pera|🍐
-CORN|A2|Yellow vegetable on a cob|Mısır|Maíz|Milho|Maïs|Mais|Mais|🌽
-BUS|A1|Big vehicle for many people|Otobüs|Autobús|Ônibus|Bus|Bus|Autobus|🚌
-BIKE|A2|Two wheels, you pedal it|Bisiklet|Bici|Bicicleta|Vélo|Fahrrad|Bici|🚲
-STREET|A2|Road in a town|Sokak|Calle|Rua|Rue|Straße|Via|
-SHOP|A2|Place where you buy things|Dükkan|Tienda|Loja|Magasin|Laden|Negozio|
-CITY|A2|Very big town|Şehir|Ciudad|Cidade|Ville|Stadt|Città|🏙️
+CORN|A1|Yellow vegetable on a cob|Mısır|Maíz|Milho|Maïs|Mais|Mais|🌽
+BUS|A1|Big car for many people|Otobüs|Autobús|Ônibus|Il transporte des passagers|Großes Fahrzeug für viele|Autobus|🚌
+BIKE|A1|Two wheels, you pedal it|Bisiklet|Bici|Bicicleta|Vélo|Fahrrad|Bici|🚲
+STREET|A1|Road in a town|Sokak|Calle|Rua|Rue|Straße|Via|
+SHOP|A1|Place where you buy things|Dükkan|Tienda|Loja|Magasin|Laden|Negozio|
+CITY|A1|Very big town|Şehir|Ciudad|Cidade|Ville|Stadt|Città|🏙️
 FRIEND|A1|Person you like and trust|Arkadaş|Amigo|Amigo|Ami|Freund|Amico|
 FAMILY|A1|Parents and their children|Aile|Familia|Família|Famille|Familie|Famiglia|
 MOTHER|A1|Your mum|Anne|Madre|Mãe|Mère|Mutter|Madre|
 FATHER|A1|Your dad|Baba|Padre|Pai|Père|Vater|Padre|
 BROTHER|A1|Boy with the same parents as you|Erkek kardeş|Hermano|Irmão|Frère|Bruder|Fratello|
 HAPPY|A1|Feeling good|Mutlu|Feliz|Feliz|Heureux|Glücklich|Felice|😊
-ANGRY|A2|Very cross|Kızgın|Enfadado|Bravo|Fâché|Wütend|Arrabbiato|😠
+ANGRY|A1|Very cross|Kızgın|Enfadado|Bravo|Fâché|Wütend|Arrabbiato|😠
 SCARED|A2|Afraid|Korkmuş|Asustado|Assustado|Effrayé|Verängstigt|Spaventato|😨
-FUNNY|A2|It makes you laugh|Komik|Gracioso|Engraçado|Drôle|Lustig|Divertente|
+FUNNY|A1|It makes you laugh|Komik|Gracioso|Engraçado|Drôle|Lustig|Divertente|
 SLOW|A1|Not fast|Yavaş|Lento|Lento|Lent|Langsam|Lento|
 FAST|A1|Very quick|Hızlı|Veloz|Rápido|Vite|Schnell|Veloce|
-CLEAN|A2|Not dirty|Temiz|Limpio|Limpo|Propre|Sauber|Pulito|
-DIRTY|A2|Not clean|Kirli|Sucio|Sujo|Sale|Schmutzig|Sporco|
-DARK|A2|With no light|Karanlık|Oscuro|Escuro|Sombre|Dunkel|Buio|
-HEAVY|A2|Hard to lift|Ağır|Pesado|Pesado|Lourd|Schwer|Pesante|
+CLEAN|A1|Not dirty|Temiz|Limpio|Limpo|Propre|Sauber|Pulito|
+DIRTY|A1|Not clean|Kirli|Sucio|Sujo|Sale|Schmutzig|Sporco|
+DARK|A1|With no light|Karanlık|Oscuro|Escuro|Sombre|Dunkel|Buio|
+HEAVY|A1|Hard to lift|Ağır|Pesado|Pesado|Lourd|Schwer|Pesante|
 CHEAP|A2|Costs little money|Ucuz|Barato|Barato|Bon marché|Billig|Economico|
-RICH|A2|With lots of money|Zengin|Rico|Rico|Riche|Reich|Ricco|
-POOR|A2|With little money|Fakir|Pobre|Pobre|Pauvre|Arm|Povero|
-BUSY|A2|With a lot to do|Meşgul|Ocupado|Ocupado|Occupé|Beschäftigt|Occupato|
-BALL|A1|Round toy you kick or throw|Top|Pelota|Bola|Balle|Ball|Palla|⚽
+RICH|A1|With lots of money|Zengin|Rico|Rico|Riche|Reich|Ricco|
+POOR|A1|With little money|Fakir|Pobre|Pobre|Pauvre|Arm|Povero|
+BUSY|A1|With a lot to do|Meşgul|Ocupado|Ocupado|Occupé|Beschäftigt|Occupato|
+BALL|A1|You kick or throw it|Top|Pelota|Bola|Ballon|Man wirft oder tritt ihn|Palla|⚽
 SCHOOL|A1|Place where children learn|Okul|Escuela|Escola|École|Schule|Scuola|🏫
 KITTEN|A2|Baby cat|Yavru kedi|Gatito|Gatinho|Chaton|Kätzchen|Gattino|
 KETTLE|B1|You boil water in it|Çaydanlık|Hervidor|Chaleira|Bouilloire|Wasserkocher|Bollitore|
 FRIDGE|B1|It keeps food cold|Buzdolabı|Nevera|Geladeira|Frigo|Kühlschrank|Frigorifero|
 DRAWER|B1|Box that slides out of a desk|Çekmece|Cajón|Gaveta|Tiroir|Schublade|Cassetto|
-SHELF|B1|Board on a wall for books|Raf|Estante|Prateleira|Étagère|Regal|Scaffale|
+SHELF|A1|Board on a wall for books|Raf|Estante|Prateleira|Étagère|Regal|Scaffale|
 CURTAIN|B1|Cloth that covers a window|Perde|Cortina|Cortina|Rideau|Vorhang|Tendina|
 BASKET|B1|You carry fruit in it|Sepet|Cesta|Cesta|Panier|Korb|Cestino|🧺
 JAR|B1|Glass pot for jam|Kavanoz|Tarro|Pote|Bocal|Einmachglas|Barattolo|
 TRAY|B1|Flat board to carry plates|Tepsi|Bandeja|Bandeja|Plateau|Tablett|Vassoio|
-APRON|B1|You wear it when you cook|Önlük|Delantal|Avental|Tablier|Schürze|Grembiule|
+APRON|A1|You wear it when you cook|Önlük|Delantal|Avental|Tablier|Schürze|Grembiule|
 BROOM|B1|You sweep the floor with it|Süpürge|Escoba|Vassoura|Balai|Besen|Scopa|🧹
 SPONGE|B1|Soft thing for washing dishes|Sünger|Esponja|Esponja|Éponge|Schwamm|Spugna|🧽
 STAIRS|B1|Steps between floors|Basamaklar|Escaleras|Escada|Escalier|Treppe|Scale|
 FENCE|B1|Wooden wall around a garden|Çit|Valla|Cerca|Clôture|Zaun|Recinto|
 CHIMNEY|B1|Smoke goes up through it|Baca|Chimenea|Chaminé|Cheminée|Schornstein|Camino|
-FACTORY|B1|Building where things are made|Fabrika|Fábrica|Fábrica|Usine|Fabrik|Fabbrica|🏭
-STATION|B1|Place where trains stop|İstasyon|Estación|Estação|Gare|Bahnhof|Stazione|
-AIRPORT|B1|Place where planes land|Havalimanı|Aeropuerto|Aeroporto|Aéroport|Flughafen|Aeroporto|
-CORNER|B1|Where two streets meet|Köşe|Esquina|Esquina|Coin|Ecke|Angolo|
+FACTORY|A1|Building where things are made|Fabrika|Fábrica|Fábrica|Usine|Fabrik|Fabbrica|🏭
+STATION|A1|Place where trains stop|İstasyon|Estación|Estação|Gare|Bahnhof|Stazione|
+AIRPORT|A1|Place where planes land|Havalimanı|Aeropuerto|Aeroporto|Aéroport|Flughafen|Aeroporto|
+CORNER|A1|Where two streets meet|Köşe|Esquina|Esquina|Coin|Ecke|Angolo|
 SQUARE|B1|Shape with four equal sides|Kare|Cuadrado|Quadrado|Carré|Quadrat|Quadrato|
-CIRCLE|B1|Round shape|Daire|Círculo|Círculo|Cercle|Kreis|Cerchio|⭕
+CIRCLE|A1|Round shape|Daire|Círculo|Círculo|Cercle|Kreis|Cerchio|⭕
 TRIANGLE|B1|Shape with three sides|Üçgen|Triángulo|Triângulo|Triangle|Dreieck|Triangolo|🔺
-TRUCK|B1|Big vehicle for carrying goods|Kamyon|Camión|Caminhão|Camion|Lastwagen|Camion|🚚
-SEAT|B1|Place to sit in a car|Koltuk|Asiento|Assento|Siège|Sitz|Sedile|💺
-DRIVER|B1|Person who drives a car|Şoför|Conductor|Motorista|Conducteur|Fahrer|Autista|
+TRUCK|A1|Big vehicle for carrying goods|Kamyon|Camión|Caminhão|Camion|Lastwagen|Camion|🚚
+SEAT|A1|Place to sit in a car|Koltuk|Asiento|Assento|Siège|Sitz|Sedile|💺
+DRIVER|A1|Person who drives a car|Şoför|Conductor|Motorista|Conducteur|Fahrer|Autista|
 TRAFFIC|B1|Many cars on the road|Trafik|Tráfico|Trânsito|Circulation|Verkehr|Traffico|🚦
 PASSPORT|B1|Little book you need to travel abroad|Pasaport|Pasaporte|Passaporte|Passeport|Reisepass|Passaporto|
 LUGGAGE|B1|Bags for a trip|Bagaj|Equipaje|Bagagem|Bagages|Gepäck|Bagagli|🧳
 OAK|B1|Big tree with acorns|Meşe|Roble|Carvalho|Chêne|Eiche|Quercia|
 PINE|B1|Tree with needles|Çam|Pino|Pinheiro|Pin|Kiefer|Pino|
-ROSE|B1|Red flower with thorns|Gül|Rosa|Rosa|Rose|Rose|Rosa|🌹
+ROSE|A1|Flower with thorns|Gül|Rosa|Rosa|Fleur avec des épines|Blume mit Dornen|Rosa|🌹
 TULIP|B1|Spring flower in many colors|Lale|Tulipán|Tulipa|Tulipe|Tulpe|Tulipano|🌷
 DAISY|B1|Small white flower|Papatya|Margarita|Margarida|Pâquerette|Gänseblümchen|Margherita|🌼
 MOSS|B1|Soft green plant on rocks|Yosun|Musgo|Musgo|Mousse|Moos|Muschio|
@@ -707,82 +707,82 @@ PIGEON|B1|Grey bird in city squares|Güvercin|Paloma|Pombo|Pigeon|Taube|Piccione
 OCTOPUS|B1|Sea animal with eight arms|Ahtapot|Pulpo|Polvo|Pieuvre|Krake|Polpo|🐙
 LOBSTER|B1|Red sea animal with big claws|Istakoz|Langosta|Lagosta|Homard|Hummer|Aragosta|🦞
 SALMON|B1|Pink fish that swims up rivers|Somon|Salmón|Salmão|Saumon|Lachs|Salmone|
-ARRIVE|B1|Get to a place|Varmak|Llegar|Chegar|Arriver|Ankommen|Arrivare|
-LEAVE|B1|Go away from a place|Ayrılmak|Salir|Sair|Partir|Verlassen|Partire|
-CARRY|B1|Hold and take somewhere|Taşımak|Llevar|Carregar|Porter|Tragen|Portare|
-PUSH|B1|Opposite of pull|İtmek|Empujar|Empurrar|Pousser|Drücken|Spingere|
+ARRIVE|A1|Get to a place|Varmak|Llegar|Chegar|Arriver|Ankommen|Arrivare|
+LEAVE|A1|Go away from a place|Ayrılmak|Salir|Sair|Partir|Verlassen|Partire|
+CARRY|A1|Hold and take somewhere|Taşımak|Llevar|Carregar|Porter|Tragen|Portare|
+PUSH|A1|Opposite of pull|İtmek|Empujar|Empurrar|Pousser|Drücken|Spingere|
 PULL|B1|Opposite of push|Çekmek|Tirar|Puxar|Tirer|Ziehen|Tirare|
-HIDE|B1|Go where nobody can see you|Saklanmak|Esconderse|Esconder-se|Se cacher|Sich verstecken|Nascondersi|
+HIDE|A1|Go where nobody can see you|Saklanmak|Esconderse|Esconder-se|Se cacher|Sich verstecken|Nascondersi|
 SHOUT|B1|Speak very loudly|Bağırmak|Gritar|Gritar|Crier|Schreien|Gridare|
-LAUGH|B1|Make a happy sound|Gülmek|Reír|Rir|Rire|Lachen|Ridere|😂
-SMILE|A2|Happy face|Gülümseme|Sonrisa|Sorriso|Sourire|Lächeln|Sorriso|🙂
-CRY|A2|Have tears in your eyes|Ağlamak|Llorar|Chorar|Pleurer|Weinen|Piangere|😢
+LAUGH|A1|Make a happy sound|Gülmek|Reír|Rir|Rire|Lachen|Ridere|😂
+SMILE|A1|Happy face|Gülümseme|Sonrisa|Sorriso|Sourire|Lächeln|Sorriso|🙂
+CRY|A1|Have tears in your eyes|Ağlamak|Llorar|Chorar|Pleurer|Weinen|Piangere|😢
 KNOCK|B1|Hit a door to be let in|Kapı çalmak|Llamar|Bater|Frapper|Klopfen|Bussare|
-JUMP|A2|Push off the ground with your legs|Zıplamak|Saltar|Pular|Sauter|Springen|Saltare|
-KICK|B1|Hit a ball with your foot|Tekmelemek|Patear|Chutar|Taper|Treten|Calciare|
-SHARE|B1|Give part to others|Paylaşmak|Compartir|Compartilhar|Partager|Teilen|Condividere|
+JUMP|A1|Push off the ground with your legs|Zıplamak|Saltar|Pular|Sauter|Springen|Saltare|
+KICK|A1|Hit a ball with your foot|Tekmelemek|Patear|Chutar|Taper|Treten|Calciare|
+SHARE|A1|Give part to others|Paylaşmak|Compartir|Compartilhar|Partager|Teilen|Condividere|
 ALLOW|B1|Let someone do something|İzin vermek|Permitir|Permitir|Permettre|Erlauben|Permettere|
 INVITE|B1|Ask someone to a party|Davet etmek|Invitar|Convidar|Inviter|Einladen|Invitare|
-REMEMBER|B1|Not forget|Hatırlamak|Recordar|Lembrar|Se souvenir|Erinnern|Ricordare|
-CHOOSE|B1|Pick one|Seçmek|Elegir|Escolher|Choisir|Wählen|Scegliere|
+REMEMBER|A1|Not forget|Hatırlamak|Recordar|Lembrar|Se souvenir|Erinnern|Ricordare|
+CHOOSE|A1|Pick one|Seçmek|Elegir|Escolher|Choisir|Wählen|Scegliere|
 DECIDE|B1|Make up your mind|Karar vermek|Decidir|Decidir|Décider|Entscheiden|Decidere|
 EXPLAIN|B1|Make something clear|Açıklamak|Explicar|Explicar|Expliquer|Erklären|Spiegare|
 PROMISE|B1|Say you will surely do it|Söz vermek|Prometer|Prometer|Promettre|Versprechen|Promettere|
-WORRY|B1|Feel nervous about something|Endişelenmek|Preocuparse|Preocupar-se|S'inquiéter|Sich sorgen|Preoccuparsi|
-HOPE|B1|Wish for something good|Umut etmek|Esperar|Esperar|Espérer|Hoffen|Sperare|
-WAIT|A2|Stay until something happens|Beklemek|Aguardar|Aguardar|Attendre|Warten|Aspettare|
-COLLECT|B1|Gather things as a hobby|Biriktirmek|Coleccionar|Colecionar|Collectionner|Sammeln|Collezionare|
+WORRY|A1|Feel nervous about something|Endişelenmek|Preocuparse|Preocupar-se|S'inquiéter|Sich sorgen|Preoccuparsi|
+HOPE|A1|Wish for something good|Umut etmek|Esperar|Esperar|Espérer|Hoffen|Sperare|
+WAIT|A1|Stay until something happens|Beklemek|Aguardar|Aguardar|Attendre|Warten|Aspettare|
+COLLECT|A1|Gather things as a hobby|Biriktirmek|Coleccionar|Colecionar|Collectionner|Sammeln|Collezionare|
 DELIVER|B1|Bring a parcel to a house|Teslim etmek|Entregar|Entregar|Livrer|Liefern|Consegnare|
 MEASURE|B1|Find the size of something|Ölçmek|Medir|Medir|Mesurer|Messen|Misurare|
 COUNT|B1|Say numbers in order|Saymak|Contar|Contar|Compter|Zählen|Contare|
-TRAVEL|B1|Go to other places|Seyahat etmek|Viajar|Viajar|Voyager|Reisen|Viaggiare|
+TRAVEL|A1|Go to other places|Seyahat etmek|Viajar|Viajar|Voyager|Reisen|Viaggiare|
 FOLLOW|B1|Go after someone|Takip etmek|Seguir|Seguir|Suivre|Folgen|Seguire|
-GUESS|B1|Answer without knowing|Tahmin etmek|Adivinar|Adivinhar|Deviner|Raten|Indovinare|
-WIN|A2|Be first in a game|Yenmek|Vencer|Vencer|Remporter|Gewinnen|Vincere|
+GUESS|A1|Answer without knowing|Tahmin etmek|Adivinar|Adivinhar|Deviner|Raten|Indovinare|
+WIN|A1|Be first in a game|Yenmek|Vencer|Vencer|Remporter|Gewinnen|Vincere|
 LOSE|A2|Not win|Kaybetmek|Perder|Perder|Perdre|Verlieren|Perdere|
-BLOW|B1|Push air out of your mouth|Üflemek|Soplar|Soprar|Souffler|Blasen|Soffiare|
+BLOW|A1|Push air out of your mouth|Üflemek|Soplar|Soprar|Souffler|Blasen|Soffiare|
 POUR|B1|Make water flow from a jug|Dökmek|Verter|Despejar|Verser|Gießen|Versare|
-SHAKE|B1|Move quickly up and down|Sallamak|Agitar|Sacudir|Secouer|Schütteln|Scuotere|
+SHAKE|A1|Move quickly up and down|Sallamak|Agitar|Sacudir|Secouer|Schütteln|Scuotere|
 SWEEP|B1|Clean the floor with a broom|Süpürmek|Barrer|Varrer|Balayer|Fegen|Spazzare|
-FEED|B1|Give food to|Beslemek|Alimentar|Alimentar|Nourrir|Füttern|Nutrire|
-LAZY|B1|Does not like to work|Tembel|Perezoso|Preguiçoso|Paresseux|Träge|Pigro|
-SHY|B1|Nervous with new people|Utangaç|Vergonzoso|Envergonhado|Réservé|Scheu|Riservato|
+FEED|A1|Give food to|Beslemek|Alimentar|Alimentar|Nourrir|Füttern|Nutrire|
+LAZY|A1|Does not like to work|Tembel|Perezoso|Preguiçoso|Paresseux|Träge|Pigro|
+SHY|A1|Nervous with new people|Utangaç|Vergonzoso|Envergonhado|Réservé|Scheu|Riservato|
 FRIENDLY|B1|Kind and nice to others|Arkadaş canlısı|Amable|Simpático|Aimable|Freundlich|Amichevole|
-CAREFUL|B1|Paying attention to avoid danger|Dikkatli|Cuidadoso|Cuidadoso|Prudent|Vorsichtig|Attento|
-FAMOUS|B1|Known by many people|Ünlü|Famoso|Famoso|Célèbre|Berühmt|Famoso|
-SPECIAL|B1|Not like the others|Özel|Especial|Especial|Spécial|Besonders|Speciale|
-STRANGE|B1|Unusual|Garip|Insólito|Esquisito|Étrange|Merkwürdig|Insolito|
+CAREFUL|A1|Paying attention to avoid danger|Dikkatli|Cuidadoso|Cuidadoso|Prudent|Vorsichtig|Attento|
+FAMOUS|A1|Known by many people|Ünlü|Famoso|Famoso|Célèbre|Berühmt|Famoso|
+SPECIAL|A1|Not like the others|Özel|Diferente del resto|Diferente dos outros|Pas ordinaire|Besonders|Speciale|
+STRANGE|A1|Unusual|Garip|Insólito|Esquisito|Étrange|Merkwürdig|Insolito|
 USEFUL|B1|It helps you do things|Faydalı|Útil|Útil|Utile|Nützlich|Utile|
-EASY|A2|Not difficult|Kolay|Fácil|Fácil|Facile|Leicht|Facile|
+EASY|A1|Not difficult|Kolay|Fácil|Fácil|Facile|Leicht|Facile|
 SAFE|B1|Not in danger|Güvenli|Seguro|Seguro|En sécurité|Sicher|Sicuro|
 DANGER|B1|Chance of getting hurt|Tehlike|Peligro|Perigo|Danger|Gefahr|Pericolo|⚠️
 SHARP|B1|Able to cut|Keskin|Afilado|Afiado|Tranchant|Scharf|Affilato|
-BRIGHT|B1|Full of light|Parlak|Brillante|Brilhante|Lumineux|Hell|Luminoso|
+BRIGHT|A1|Full of light|Parlak|Brillante|Brilhante|Lumineux|Hell|Luminoso|
 LOUD|B1|Very noisy|Gürültülü|Ruidoso|Barulhento|Bruyant|Laut|Rumoroso|
 WIDE|B1|Not narrow|Geniş|Ancho|Largo|Large|Breit|Largo|
-TALL|A2|High, like a giraffe|Uzun boylu|Alto|Alto|Grand|Groß|Alto|
+TALL|A1|High, like a giraffe|Uzun boylu|Alto|Alto|Grand|Groß|Alto|
 ROUND|B1|Shaped like a ball|Yuvarlak|Redondo|Redondo|Rond|Rund|Rotondo|
-FLAT|B1|With no hills|Düz|Plano|Plano|Plat|Flach|Piatto|
-THICK|B1|Not thin|Kalın|Grueso|Grosso|Épais|Dick|Spesso|
-ENGINEER|B1|Person who designs machines|Mühendis|Ingeniero|Engenheiro|Ingénieur|Ingenieur|Ingegnere|
-TEACHER|A2|Person who works in a school|Öğretmen|Maestro|Professor|Enseignant|Lehrer|Insegnante|
-SINGER|B1|Person who sings|Şarkıcı|Cantante|Cantor|Chanteur|Sänger|Cantante|
+FLAT|A1|With no hills|Düz|Plano|Plano|Plat|Flach|Piatto|
+THICK|A1|Not thin|Kalın|Grueso|Grosso|Épais|Dick|Spesso|
+ENGINEER|A1|Person who designs machines|Mühendis|Ingeniero|Engenheiro|Ingénieur|Ingenieur|Ingegnere|
+TEACHER|A1|Person who works in a school|Öğretmen|Maestro|Professor|Enseignant|Lehrer|Insegnante|
+SINGER|A1|Person who sings|Şarkıcı|Cantante|Cantor|Chanteur|Sänger|Cantante|
 DANCER|B1|Person who dances|Dansçı|Bailarín|Dançarino|Danseur|Tänzer|Ballerino|
 PAINTER|B1|Person who paints pictures|Ressam|Pintor|Pintor|Peintre|Maler|Pittore|
 LAWYER|B1|Person who helps you in court|Avukat|Abogado|Advogado|Avocat|Anwalt|Avvocato|
 VIOLIN|B1|Small instrument played with a bow|Keman|Violín|Violino|Violon|Geige|Violino|🎻
 TRUMPET|B1|Brass instrument you blow|Trompet|Trompeta|Trompete|Trompette|Trompete|Tromba|🎺
-CONCERT|B1|Live music show|Konser|Concierto|Concerto|Concert|Konzert|Concerto|
-DANCE|A2|Move to music|Dans|Baile|Dança|Danse|Tanz|Ballo|💃
-FIELD|B1|Grass area for sport or farming|Tarla|Campo|Campo|Champ|Feld|Campo|
+CONCERT|A1|Music show|Konser|Concierto|Show de música|Spectacle de musique|Konzert|Concerto|
+DANCE|A1|Move to music|Dans|Baile|Dança|Danse|Tanz|Ballo|💃
+FIELD|A1|Grass area for sport or farming|Tarla|Campo|Campo|Champ|Feld|Campo|
 REFEREE|B1|Person who makes the rules in a match|Hakem|Árbitro|Árbitro|Arbitre|Schiedsrichter|Arbitro|
 KEYBOARD|B1|You type on it|Klavye|Teclado|Teclado|Clavier|Tastatur|Tastiera|⌨️
 PRINTER|B1|Machine that puts words on paper|Yazıcı|Impresora|Impressora|Imprimante|Drucker|Stampante|🖨️
-MESSAGE|B1|Words you send to someone|Mesaj|Mensaje|Mensagem|Message|Nachricht|Messaggio|
+MESSAGE|A1|You send it by phone|Mesaj|Mensaje|Mensagem|Texto envoyé|Nachricht|Messaggio|
 PASSWORD|B1|Secret word to open your account|Şifre|Contraseña|Senha|Mot de passe|Passwort|Password|
-HOMEWORK|B1|School work you do at home|Ödev|Deberes|Lição de casa|Devoirs|Hausaufgaben|Compiti|
-QUESTION|A2|Sentence that asks something|Soru|Pregunta|Pergunta|Question|Frage|Domanda|❓
-WEATHER|A2|Rain, sun or snow today|Hava durumu|Tiempo|Tempo|Météo|Wetter|Meteo|
+HOMEWORK|A1|School work you do at home|Ödev|Deberes|Lição de casa|Devoirs|Hausaufgaben|Compiti|
+QUESTION|A1|It needs an answer|Soru|Pregunta|Pergunta|On y répond|Frage|Domanda|❓
+WEATHER|A1|Rain, sun or snow today|Hava durumu|Tiempo|Tempo|Météo|Wetter|Meteo|
 SEASON|B1|Spring, summer, autumn or winter|Mevsim|Temporada|Temporada|Saison|Jahreszeit|Stagione|
 CLIMATE|B1|Usual weather of a place|İklim|Clima|Clima|Climat|Klima|Clima|
 MIDNIGHT|B1|Twelve o'clock at night|Gece yarısı|Medianoche|Meia-noite|Minuit|Mitternacht|Mezzanotte|🕛
@@ -791,11 +791,11 @@ FEAR|B1|Feeling of being afraid|Korku|Miedo|Medo|Peur|Angst|Paura|
 JOY|B1|Great happiness|Neşe|Alegría|Alegria|Joie|Glück|Gioia|
 ANGER|B1|Strong feeling when you are cross|Öfke|Ira|Raiva|Colère|Wut|Rabbia|
 PRIDE|B1|Feeling of being proud|Gurur|Orgullo|Orgulho|Fierté|Stolz|Orgoglio|
-LOVE|A2|Strong warm feeling for someone|Sevgi|Amor|Amor|Amour|Liebe|Amore|
+LOVE|A1|Strong warm feeling for someone|Sevgi|Amor|Amor|Amour|Liebe|Amore|
 CHAIN|B1|Metal rings joined together|Zincir|Cadena|Corrente|Chaîne|Kette|Catena|⛓️
 COIN|B1|Round metal money|Madeni para|Moneda|Moeda|Pièce|Münze|Moneta|
-GLASS|A2|You drink water from it|Bardak|Vaso|Copo|Verre|Trinkglas|Bicchiere|
-BOTTLE|A2|Glass container for water|Şişe|Botella|Garrafa|Bouteille|Flasche|Bottiglia|
+GLASS|A1|You drink water from it|Bardak|Vaso|Copo|Verre|Trinkglas|Bicchiere|
+BOTTLE|A1|Glass container for water|Şişe|Botella|Garrafa|Bouteille|Flasche|Bottiglia|
 PARCEL|B1|Package sent by post|Koli|Paquete|Pacote|Colis|Paket|Pacco|
 ENVELOPE|B1|Paper cover for a letter|Zarf|Sobre|Envelope|Enveloppe|Umschlag|Busta|
 ABANDON|B2|Leave behind forever|Terk etmek|Abandonar|Abandonar|Abandonner|Aufgeben|Abbandonare|
@@ -809,7 +809,7 @@ AVOID|B2|Stay away from|Kaçınmak|Evitar|Evitar|Éviter|Vermeiden|Evitare|
 BALANCE|B2|Staying steady without falling|Denge|Equilibrio|Equilíbrio|Équilibre|Gleichgewicht|Equilibrio|
 BEHAVE|B2|Act in a good way|Uslu durmak|Portarse bien|Comportar-se|Se tenir bien|Sich benehmen|Comportarsi|
 BOUNCE|B2|Jump back up like a ball|Sekmek|Rebotar|Quicar|Rebondir|Hüpfen|Rimbalzare|
-BREATHE|B2|Take air in and out|Nefes almak|Respirar|Respirar|Respirer|Atmen|Respirare|
+BREATHE|A1|Take air in and out|Nefes almak|Respirar|Respirar|Respirer|Atmen|Respirare|
 CAPTURE|B2|Catch and keep|Ele geçirmek|Capturar|Capturar|Capturer|Fangen|Catturare|
 CHASE|B2|Run after|Kovalamak|Perseguir|Perseguir|Poursuivre|Jagen|Inseguire|
 CHEW|B2|Bite food many times|Çiğnemek|Masticar|Mastigar|Mâcher|Kauen|Masticare|
@@ -821,10 +821,10 @@ CREATE|B2|Make something new|Yaratmak|Crear|Criar|Créer|Erschaffen|Creare|
 DECLINE|B2|Say no politely|Reddetmek|Rechazar|Recusar|Décliner|Ablehnen|Declinare|
 DEFEND|B2|Protect from attack|Savunmak|Defender|Defender|Défendre|Verteidigen|Difendere|
 DESERVE|B2|Earn by what you did|Hak etmek|Merecer|Merecer|Mériter|Verdienen|Meritare|
-DISCUSS|B2|Talk about a topic|Görüşmek|Debatir|Debater|Discuter|Besprechen|Discutere|
+DISCUSS|A1|Talk about a topic|Görüşmek|Debatir|Debater|Discuter|Besprechen|Discutere|
 DOUBT|B2|Feeling of not being sure|Şüphe|Duda|Dúvida|Doute|Zweifel|Dubbio|
 ENDURE|B2|Put up with something hard|Dayanmak|Soportar|Suportar|Endurer|Ertragen|Sopportare|
-ENJOY|B2|Like doing something|Keyif almak|Disfrutar|Aproveitar|Apprécier|Genießen|Godersi|
+ENJOY|A1|Like doing something|Keyif almak|Disfrutar|Aproveitar|Apprécier|Genießen|Godersi|
 EXPAND|B2|Grow bigger|Genişlemek|Expandir|Expandir|Agrandir|Ausdehnen|Espandere|
 FORGIVE|B2|Stop being angry with someone|Affetmek|Perdonar|Perdoar|Pardonner|Vergeben|Perdonare|
 FREEZE|B2|Turn into ice|Donmak|Congelar|Congelar|Geler|Gefrieren|Congelare|
@@ -832,12 +832,12 @@ GLANCE|B2|Quick look|Göz atmak|Vistazo|Olhadela|Coup d'œil|Blick|Occhiata|
 GUIDE|B2|Show the way|Rehberlik etmek|Guiar|Guiar|Guider|Führen|Guidare|
 HESITATE|B2|Stop before acting, unsure|Tereddüt etmek|Dudar|Hesitar|Hésiter|Zögern|Esitare|
 HUNT|B2|Chase animals for food|Avlanmak|Cazar|Caçar|Chasser|Jagen|Cacciare|
-IMAGINE|B2|Picture in your mind|Hayal etmek|Imaginar|Imaginar|Imaginer|Sich vorstellen|Immaginare|
+IMAGINE|A1|Picture in your mind|Hayal etmek|Imaginar|Imaginar|Imaginer|Sich vorstellen|Immaginare|
 INSPIRE|B2|Give someone ideas|İlham vermek|Inspirar|Inspirar|Inspirer|Inspirieren|Ispirare|
 INVENT|B2|Make something for the first time|İcat etmek|Inventar|Inventar|Inventer|Erfinden|Inventare|
-JUDGE|B2|Person who decides in court|Hakim|Juez|Juiz|Juge|Richter|Giudice|
+JUDGE|A1|Person who decides in court|Hakim|Juez|Juiz|Juge|Richter|Giudice|
 LAUNCH|B2|Send a rocket into the sky|Fırlatmak|Lanzar|Lançar|Lancer|Starten|Lanciare|
-MEMORY|B2|Something you remember|Anı|Recuerdo|Lembrança|Souvenir|Erinnerung|Ricordo|
+MEMORY|A1|Something you remember|Anı|Recuerdo|Lembrança|Souvenir|Erinnerung|Ricordo|
 MERGE|B2|Join into one|Birleştirmek|Fusionar|Fundir|Fusionner|Verschmelzen|Fondere|
 OBEY|B2|Do what you are told|İtaat etmek|Obedecer|Obedecer|Obéir|Gehorchen|Obbedire|
 OBSERVE|B2|Watch carefully|Gözlemlemek|Observar|Observar|Observer|Beobachten|Osservare|
@@ -850,14 +850,14 @@ RELAX|B2|Rest and feel calm|Dinlenmek|Relajarse|Relaxar|Se détendre|Entspannen|
 RESIST|B2|Fight against|Direnmek|Resistir|Resistir|Résister|Widerstehen|Resistere|
 RETURN|B2|Come back|Geri dönmek|Volver|Voltar|Revenir|Zurückkehren|Tornare|
 SCRATCH|B2|Rub with sharp nails|Kaşımak|Rascar|Coçar|Gratter|Kratzen|Grattare|
-SOLVE|B2|Find the answer|Çözmek|Resolver|Resolver|Résoudre|Lösen|Risolvere|
+SOLVE|A1|Find the answer|Çözmek|Resolver|Resolver|Résoudre|Lösen|Risolvere|
 STEAL|B2|Take without asking|Çalmak|Robar|Roubar|Voler|Stehlen|Rubare|
 STRUGGLE|B2|Try very hard with difficulty|Mücadele etmek|Luchar|Lutar|Lutter|Kämpfen|Lottare|
 SUCCEED|B2|Do what you tried to do|Başarılı olmak|Tener éxito|Ter sucesso|Réussir|Gelingen|Riuscire|
 SURVIVE|B2|Stay alive|Hayatta kalmak|Sobrevivir|Sobreviver|Survivre|Überleben|Sopravvivere|
 TEASE|B2|Make fun of in a playful way|Takılmak|Burlarse|Provocar|Taquiner|Necken|Prendere in giro|
 TRUST|B2|Believe someone is honest|Güvenmek|Confiar|Confiar|Faire confiance|Vertrauen|Fidarsi|
-VISIT|A2|Go to see someone|Ziyaret etmek|Visitar|Visitar|Visiter|Besuchen|Visitare|
+VISIT|A1|Go to see someone|Ziyaret etmek|Visitar|Visitar|Visiter|Besuchen|Visitare|
 WARN|B2|Tell about a danger|Uyarmak|Advertir|Avisar|Avertir|Warnen|Avvertire|
 WASTE|B2|Use badly|İsraf etmek|Malgastar|Desperdiçar|Gaspiller|Verschwenden|Sprecare|
 ANCESTOR|B2|Family member who lived long ago|Ata|Antepasado|Antepassado|Ancêtre|Vorfahr|Antenato|
@@ -867,7 +867,7 @@ BORDER|B2|Line between two countries|Sınır|Frontera|Fronteira|Frontière|Grenz
 BREATH|B2|Air going in and out|Nefes|Aliento|Fôlego|Souffle|Atem|Respiro|
 CANAL|B2|Man-made river for boats|Kanal|Canal|Canal|Canal|Kanal|Canale|
 CHOICE|B2|What you pick|Seçim|Elección|Escolha|Choix|Wahl|Scelta|
-CONTEST|B2|Competition|Yarışma|Concurso|Concurso|Concours|Wettbewerb|Concorso|
+CONTEST|A1|Competition|Yarışma|Concurso|Concurso|Concours|Wettbewerb|Concorso|
 CRADLE|B2|Rocking bed for a baby|Beşik|Cuna|Berço|Berceau|Wiege|Culla|
 DIAMOND|B2|Hardest shiny stone|Elmas|Diamante|Diamante|Diamant|Diamant|Diamante|
 DISTANCE|B2|How far it is|Mesafe|Distancia|Distância|Distance|Entfernung|Distanza|
@@ -877,15 +877,15 @@ FAME|B2|Being known by many people|Şöhret|Fama|Fama|Célébrité|Ruhm|Fama|
 FORTUNE|B2|Lots of money or luck|Servet|Fortuna|Fortuna|Fortune|Vermögen|Fortuna|
 FOUNTAIN|B2|Water that shoots up in a park|Çeşme|Fuente|Fonte|Fontaine|Brunnen|Fontana|⛲
 GESTURE|B2|Hand movement that shows a meaning|Jest|Gesto|Gesto|Geste|Geste|Gesto|
-HABIT|B2|Something you do often|Alışkanlık|Hábito|Hábito|Habitude|Gewohnheit|Abitudine|
+HABIT|A1|Something you do often|Alışkanlık|Hábito|Hábito|Habitude|Gewohnheit|Abitudine|
 HARMONY|B2|Living together in peace|Uyum|Armonía|Harmonia|Harmonie|Harmonie|Armonia|
 INSTINCT|B2|Knowing without learning|İçgüdü|Instinto|Instinto|Instinct|Instinkt|Istinto|
 KINGDOM|B2|Land ruled by a king|Krallık|Reino|Reino|Royaume|Königreich|Regno|
 LABEL|B2|Small paper with a name on it|Etiket|Etiqueta|Etiqueta|Étiquette|Etikett|Etichetta|🏷️
-LEADER|B2|Person in charge|Lider|Líder|Líder|Chef|Anführer|Capo|
+LEADER|A1|Person in charge|Lider|Líder|Líder|Chef|Anführer|Capo|
 METHOD|B2|Way of doing something|Yöntem|Método|Método|Méthode|Methode|Metodo|
 MISSION|B2|Important task|Görev|Misión|Missão|Mission|Auftrag|Missione|
-MOMENT|B2|Very short time|An|Momento|Momento|Moment|Augenblick|Momento|
+MOMENT|A1|Very short time|An|Instante|Instante|Instant|Augenblick|Attimo|
 MOOD|B2|How you feel right now|Ruh hali|Humor|Humor|Humeur|Laune|Umore|
 MUSCLE|B2|It makes your body strong|Kas|Músculo|Músculo|Muscle|Muskel|Muscolo|💪
 OPINION|B2|What you think about something|Görüş|Opinión|Opinião|Opinion|Meinung|Opinione|
@@ -893,7 +893,7 @@ ORIGIN|B2|Where something comes from|Köken|Origen|Origem|Origine|Ursprung|Origi
 PARADE|B2|People marching in a festival|Geçit töreni|Desfile|Desfile|Défilé|Parade|Sfilata|
 PATIENCE|B2|Ability to wait calmly|Sabır|Paciencia|Paciência|Patience|Geduld|Pazienza|
 PEAK|B2|Pointed top of a mountain|Doruk|Pico|Pico|Pic|Spitze|Picco|
-PLEASURE|B2|Feeling of joy|Zevk|Placer|Prazer|Plaisir|Vergnügen|Piacere|
+PLEASURE|A1|Feeling of joy|Zevk|Placer|Prazer|Plaisir|Vergnügen|Piacere|
 POTION|B2|Magic drink|İksir|Poción|Poção|Potion|Zaubertrank|Pozione|🧪
 POWER|B2|Strength|Güç|Poder|Poder|Pouvoir|Macht|Potere|
 PROGRESS|B2|Moving forward|İlerleme|Progreso|Progresso|Progrès|Fortschritt|Progresso|
@@ -928,14 +928,14 @@ GIGANTIC|B2|Extremely big|Dev gibi|Gigantesco|Gigantesco|Gigantesque|Gigantisch|
 GLORIOUS|B2|Wonderful and grand|Görkemli|Glorioso|Glorioso|Glorieux|Glorreich|Glorioso|
 GRACEFUL|B2|Moving in a beautiful way|Narin|Garboso|Gracioso|Gracieux|Anmutig|Aggraziato|
 HARMLESS|B2|Not dangerous|Zararsız|Inofensivo|Inofensivo|Inoffensif|Harmlos|Innocuo|
-HEALTHY|B2|Not ill, in good shape|Sağlıklı|Sano|Saudável|Sain|Gesund|Sano|
+HEALTHY|A1|Not ill, in good shape|Sağlıklı|Sano|Saudável|Sain|Gesund|Sano|
 HOPEFUL|B2|Expecting good things|Umutlu|Esperanzado|Esperançoso|Plein d'espoir|Hoffnungsvoll|Speranzoso|
 INFINITE|B2|Without end|Sonsuz|Infinito|Infinito|Infini|Unendlich|Infinito|♾️
 INNOCENT|B2|Did nothing wrong|Masum|Inocente|Inocente|Innocent|Unschuldig|Innocente|
 INTENSE|B2|Very strong|Yoğun|Intenso|Intenso|Intense|Intensiv|Intenso|
 JOLLY|B2|Happy and cheerful|Şen|Jovial|Jovial|Jovial|Heiter|Gioviale|
 LIVELY|B2|Full of energy|Hayat dolu|Animado|Animado|Animé|Munter|Vivace|
-LUCKY|B2|Having good luck|Şanslı|Afortunado|Sortudo|Chanceux|Glückspilz|Fortunato|🍀
+LUCKY|A1|Having good luck|Şanslı|Afortunado|Sortudo|Chanceux|Glückspilz|Fortunato|🍀
 MASSIVE|B2|Very big and heavy|Kocaman|Masivo|Maciço|Massif|Massiv|Massiccio|
 MODEST|B2|Not boasting|Mütevazı|Modesto|Modesto|Modeste|Zurückhaltend|Modesto|
 NOBLE|B2|Very honorable|Asil|Noble|Nobre|Noble|Edel|Nobile|
@@ -948,13 +948,13 @@ ROYAL|B2|Of a king or queen|Kraliyet|Real|Real|Royal|Königlich|Reale|
 SERIOUS|B2|Not joking|Ciddi|Serio|Sério|Sérieux|Ernst|Serio|
 SINCERE|B2|Honest and true|Samimi|Sincero|Sincero|Sincère|Aufrichtig|Sincero|
 STEADY|B2|Not shaking|Sabit|Estable|Estável|Stable|Stetig|Stabile|
-STRICT|B2|Wants rules followed|Disiplinli|Estricto|Rigoroso|Strict|Streng|Severo|
+STRICT|A1|With many rules|Sert, kuralcı|Severo|Rigoroso|Sévère|Streng|Severo|
 TIDY|B2|With everything in its place|Derli toplu|Arreglado|Organizado|Rangé|Aufgeräumt|In ordine|
 UNIQUE|B2|The only one of its kind|Eşsiz|Único|Único|Unique|Einzigartig|Unico|
 URGENT|B2|Must be done now|Acil|Urgente|Urgente|Urgent|Dringend|Urgente|
 VISIBLE|B2|You can see it|Görünür|Visible|Visível|Visible|Sichtbar|Visibile|
 WEALTHY|B2|Rich|Varlıklı|Adinerado|Abastado|Aisé|Wohlhabend|Benestante|
-CLOUDY|B1|Full of clouds|Bulutlu|Nublado|Nublado|Nuageux|Bewölkt|Nuvoloso|☁️
+CLOUDY|A1|Full of clouds|Bulutlu|Nublado|Nublado|Nuageux|Bewölkt|Nuvoloso|☁️
 GLIDE|B2|Fly smoothly without flapping|Süzülmek|Planear|Planar|Planer|Gleiten|Planare|
 ASCEND|B2|Go up|Yükselmek|Ascender|Subir|Monter|Aufsteigen|Salire|
 DESCEND|B2|Go down|İnmek|Descender|Descer|Descendre|Absteigen|Scendere|
@@ -1018,34 +1018,34 @@ DEVOUR|C1|Eat very hungrily|Silip süpürmek|Devorar|Devorar|Dévorer|Verschling
 LINGER|C1|Stay longer than needed|Oyalanmak|Demorarse|Demorar-se|S'attarder|Verweilen|Indugiare|
 SAIL|B1|Cloth on a boat that catches the wind|Yelken|Vela|Vela|Voile|Segel|Vela|⛵
 HELMET|B1|Hard hat that keeps your head safe|Kask|Casco|Capacete|Casque|Helm|Casco|
-BELL|B1|It rings in a tower|Çan|Campana|Sino|Cloche|Glocke|Campana|🔔
+BELL|A1|It rings in a tower|Çan|Campana|Sino|Cloche|Glocke|Campana|🔔
 HORN|B1|Hard point on a goat's head|Boynuz|Cuerno|Chifre|Corne|Horn|Corno|
 HAMMER|B1|Tool to hit nails|Çekiç|Martillo|Martelo|Marteau|Hammer|Martello|🔨
-TOOL|B1|Thing you use to fix or make things|Alet|Herramienta|Ferramenta|Outil|Werkzeug|Attrezzo|
+TOOL|A1|Thing you use to fix or make things|Alet|Herramienta|Ferramenta|Outil|Werkzeug|Attrezzo|
 SCREW|B1|Metal pin you turn into wood|Vida|Tornillo|Parafuso|Vis|Schraube|Vite|🔩
 WIRE|B1|Thin metal string|Tel|Cable|Fio|Fil|Draht|Filo|
 WOOD|B1|Material from trees|Tahta|Madera|Madeira|Bois|Holz|Legno|
 MATTRESS|B1|Soft thick part of a bed|Şilte|Colchón|Colchão|Matelas|Matratze|Materasso|
 SOCK|A2|You wear it on your foot|Çorap|Calcetín|Meia|Chaussette|Socke|Calzino|🧦
-SKIRT|A2|Clothing that hangs from the waist|Etek|Falda|Saia|Jupe|Rock|Gonna|
-JACKET|A2|Short coat|Ceket|Chaqueta|Jaqueta|Veste|Jacke|Giacca|
+SKIRT|A1|Clothing that hangs from the waist|Etek|Falda|Saia|Jupe|Rock|Gonna|
+JACKET|A1|Short coat|Ceket|Chaqueta|Jaqueta|Veste|Jacke|Giacca|
 SLEEVE|B1|Part of a shirt for your arm|Elbise kolu|Manga|Manga|Manche|Ärmel|Manica|
-LEAF|A2|Green part of a tree|Yaprak|Hoja|Folha|Feuille|Blatt|Foglia|🍃
+LEAF|A1|Green part of a tree|Yaprak|Hoja|Folha|Feuille|Blatt|Foglia|🍃
 FLOWER|A1|Colorful part of a plant|Çiçek|Flor|Flor|Fleur|Blume|Fiore|🌸
-HILL|A2|Small mountain|Tepe|Colina|Colina|Colline|Hügel|Collina|
-MOUNTAIN|A2|Very high hill|Dağ|Montaña|Montanha|Montagne|Berg|Montagna|⛰️
+HILL|A1|Small mountain|Tepe|Colina|Colina|Colline|Hügel|Collina|
+MOUNTAIN|A1|Very high hill|Dağ|Montaña|Montanha|Montagne|Berg|Montagna|⛰️
 SKY|A1|Blue space above you|Gökyüzü|Cielo|Céu|Ciel|Himmel|Cielo|
 AIR|A2|What you breathe|Hava|Aire|Ar|Air|Luft|Aria|
-WORLD|A2|The Earth and everything on it|Dünya|Mundo|Mundo|Monde|Welt|Mondo|🌍
+WORLD|A1|The Earth and everything on it|Dünya|Mundo|Mundo|Monde|Welt|Mondo|🌍
 PEN|A1|You write with ink in it|Tükenmez kalem|Bolígrafo|Caneta|Stylo|Kuli|Penna|🖊️
 CUP|A1|Small container for tea|Fincan|Taza|Xícara|Tasse|Tasse|Tazza|
 KING|A1|Man who rules a country|Kral|Rey|Rei|Roi|König|Re|🤴
-HAND|A1|It is at the end of your arm|El|Mano|Mão|Main|Hand|Mano|✋
-FOOT|A1|It is at the end of your leg|Ayak|Pie|Pé|Pied|Fuß|Piede|🦶
-ARM|A1|Between shoulder and hand|Kol|Brazo|Braço|Bras|Arm|Braccio|
+HAND|A1|It is at the end of your arm|El|Mano|Mão|Main|Sie hat fünf Finger|Mano|✋
+FOOT|A2|It is at the end of your leg|Ayak|Pie|Pé|Pied|Fuß|Piede|🦶
+ARM|A1|Between shoulder and hand|Kol|Brazo|Braço|Bras|Von Schulter bis Hand|Braccio|
 HAIR|A1|It grows on your head|Saç|Pelo|Cabelo|Cheveux|Haare|Capelli|
 MOUTH|A1|You eat with it|Ağız|Boca|Boca|Bouche|Mund|Bocca|👄
-NECK|A2|Between head and shoulders|Boyun|Cuello|Pescoço|Cou|Hals|Collo|
+NECK|A1|Between head and shoulders|Boyun|Cuello|Pescoço|Cou|Hals|Collo|
 FINGER|A2|One of five on a hand|Parmak|Dedo|Dedo|Doigt|Finger|Dito|
 LIP|B1|Soft edge of your mouth|Dudak|Labio|Lábio|Lèvre|Lippe|Labbro|
 TONGUE|B1|Pink part in your mouth for tasting|Dil|Lengua|Língua|Langue|Zunge|Lingua|👅
@@ -1061,10 +1061,10 @@ DEBATE|B2|Discussion with two sides|Münazara|Debate|Debate|Débat|Debatte|Dibat
 DISTANT|B2|Far away|Uzaktaki|Lejano|Distante|Lointain|Fern|Lontano|
 EMOTION|B2|Strong feeling|Duygu|Sentimiento|Sentimento|Émotion|Gefühl|Emozione|
 FLEET|B2|Group of ships|Filo|Flota|Frota|Flotte|Flotte|Flotta|
-FOCUS|B2|Give all your attention|Odaklanmak|Concentrarse|Concentrar-se|Se concentrer|Sich konzentrieren|Concentrarsi|
+FOCUS|A1|Give all your attention|Odaklanmak|Concentrarse|Concentrar-se|Se concentrer|Sich konzentrieren|Concentrarsi|
 FORECAST|B2|What the weather will be|Hava tahmini|Pronóstico|Previsão|Prévision|Vorhersage|Previsione|
 GRAZE|B2|Eat grass in a field|Otlamak|Pastar|Pastar|Brouter|Grasen|Pascolare|
-IDEAL|B2|Perfect|İdeal|Ideal|Ideal|Idéal|Ideal|Ideale|
+IDEAL|A1|Perfect|Tam istenen gibi|Perfecto|Perfeito|Parfait|Perfekt|Perfetto|
 IMMENSE|B2|Very large|Muazzam|Inmenso|Imenso|Immense|Ungeheuer|Immenso|
 INSIST|B2|Say firmly that you want it|Üstelemek|Insistir|Insistir|Insister|Bestehen|Insistere|
 MOTION|B2|Movement|Hareket|Movimiento|Movimento|Mouvement|Bewegung|Movimento|
@@ -1117,3 +1117,413 @@ ADORN|C1|Decorate|Süslemek|Adornar|Adornar|Orner|Schmücken|Adornare|
 KINDLE|C1|Start a small fire|Tutuşturmak|Encender|Acender|Allumer|Entfachen|Accendere|
 QUENCH|C1|Stop your thirst|Gidermek|Saciar|Saciar|Étancher|Stillen|Dissetare|
 UNRAVEL|C1|Solve a mystery slowly|Çözümlemek|Desentrañar|Desvendar|Démêler|Enträtseln|Districare|
+ABATE|C2|Become less strong|Hafiflemek|Amainar|Amainar|Faiblir|Nachlassen|Attenuarsi|
+ABHOR|C2|Hate deeply|Tiksinmek|Detestar|Detestar|Détester|Verabscheuen|Detestare|
+ACUMEN|C2|Skill in making good judgments|Keskin zekâ|Perspicacia|Perspicácia|Perspicacité|Scharfsinn|Perspicacia|
+ADAGE|C2|Old wise saying|Özdeyiş|Refrán|Provérbio|Proverbe|Sprichwort|Proverbio|
+ADEPT|C2|Very skilled|Usta, becerikli|Muy hábil|Muito hábil|Très habile|Sehr geschickt|Molto abile|
+AFFABLE|C2|Friendly and easy to talk to|Cana yakın|Simpático|Simpático|Avenant|Umgänglich|Cordiale|
+ALOOF|C2|Cool and distant|Soğuk, mesafeli|Distante|Distante|Distant|Unnahbar|Distaccato|
+AMASS|C2|Collect a large amount|Biriktirmek|Acumular|Acumular|Accumuler|Anhäufen|Accumulare|
+APATHY|C2|Lack of interest|Kayıtsızlık|Desinterés|Desinteresse|Indifférence|Teilnahmslosigkeit|Indifferenza|
+APLOMB|C2|Calm self-confidence|Soğukkanlılık|Seguridad en uno mismo|Autoconfiança|Assurance|Souveränes Auftreten|Sicurezza di sé|
+ARDENT|C2|Full of passion|Ateşli, tutkulu|Apasionado|Apaixonado|Passionné|Leidenschaftlich|Appassionato|
+ASTUTE|C2|Clever and quick to notice|Kurnaz, zeki|Sagaz|Perspicaz|Perspicace|Scharfsinnig|Sagace|
+AVID|C2|Very keen|Hevesli, tutkun|Entusiasta|Entusiasta|Passionné|Begeistert|Appassionato|
+BANE|C2|Cause of trouble|Baş belası|Pesadilla|Tormento|Fléau|Plage|Rovina|
+BOON|C2|Something very helpful|Nimet|Gran ayuda|Dádiva|Aubaine|Segen|Manna|
+BREVITY|C2|Shortness of speech or writing|Kısalık, özlük|Concisión|Concisão|Concision|Kürze|Concisione|
+CAJOLE|C2|Persuade with sweet words|Tatlı dille kandırmak|Engatusar|Persuadir com jeitinho|Amadouer|Beschwatzen|Blandire|
+CANDID|C2|Honest and direct|Açık sözlü|Franco|Franco|Franc|Offenherzig|Schietto|
+CHASM|C2|Very deep gap|Derin yarık|Sima|Abismo|Gouffre|Tiefe Kluft|Baratro|
+COGENT|C2|Clear and convincing|İkna edici|Convincente|Convincente|Convaincant|Überzeugend|Convincente|
+COVET|C2|Want what someone else has|Göz dikmek|Codiciar|Cobiçar|Convoiter|Begehren|Bramare|
+DEARTH|C2|Too little of something|Kıtlık|Escasez|Escassez|Pénurie|Mangel|Scarsità|
+DEFT|C2|Quick and skillful|Eli çabuk|Diestro|Destro|Adroit|Flink|Destro|
+DIRE|C2|Extremely serious|Vahim|Gravísimo|Gravíssimo|Catastrophique|Verheerend|Gravissimo|
+DOCILE|C2|Quiet and easy to control|Uysal|Obediente|Obediente|Obéissant|Fügsam|Mansueto|
+ELATED|C2|Extremely happy|Sevinçten uçan|Eufórico|Eufórico|Fou de joie|Überglücklich|Euforico|
+ELICIT|C2|Draw out an answer|Ağzından almak|Sonsacar|Suscitar|Susciter|Entlocken|Suscitare|
+ELUDE|C2|Escape by being clever|Ustaca kaçmak|Esquivar|Esquivar-se|Échapper à|Entwischen|Sfuggire|
+ENNUI|C2|Boredom, nothing excites you|Can sıkıntısı|Hastío|Tédio|Lassitude|Langeweile|Noia|
+EPITOME|C2|Perfect example|Mükemmel örnek|Personificación|Personificação|Exemple parfait|Inbegriff|Esempio perfetto|
+ERUDITE|C2|Showing great learning|Derin bilgili|Muy culto|Muito culto|Très savant|Hochgebildet|Dottissimo|
+EVOKE|C2|Bring a feeling to mind|Çağrıştırmak|Hacer recordar|Trazer à mente|Rappeler|Wachrufen|Richiamare alla mente|
+FACADE|C2|Front of a building|Bina ön yüzü|Frente de un edificio|Frente de um prédio|Devant d'un bâtiment|Vorderseite eines Hauses|Fronte di un edificio|
+FERVOR|C2|Very strong feeling|Coşku|Ardor|Ardor|Ardeur|Inbrunst|Ardore|
+FIASCO|C2|Complete failure|Tam başarısızlık|Fracaso total|Fracasso total|Échec total|Totaler Reinfall|Fallimento totale|
+FLAUNT|C2|Show off|Hava atmak|Alardear de|Ostentar|Étaler, exhiber|Zur Schau stellen|Ostentare|
+FOIBLE|C2|Small weakness of character|Küçük kusur|Pequeña manía|Pequeno defeito|Petit travers|Kleine Schwäche|Piccola debolezza|
+FUTILE|C2|Having no chance of success|Beyhude|Inútil|Inútil|Vain, inutile|Zwecklos|Vano, inutile|
+GIST|C2|Main idea|Ana fikir|Idea principal|Ideia principal|Idée principale|Kernaussage|Succo del discorso|
+GUILE|C2|Clever trickery|Kurnazlık|Astucia|Astúcia|Ruse|Arglist|Astuzia|
+HAVEN|C2|Safe place|Güvenli yer|Refugio|Refúgio|Refuge|Zufluchtsort|Rifugio|
+HONE|C2|Improve a skill|Beceriyi geliştirmek|Perfeccionar|Aprimorar|Perfectionner|Verfeinern|Perfezionare|
+IMPASSE|C2|No way forward|Çıkmaz|Callejón sin salida|Beco sem saída|Blocage total|Sackgasse|Vicolo cieco|
+INEPT|C2|Without skill|Beceriksiz|Torpe|Desajeitado|Maladroit|Unfähig|Incapace|
+INKLING|C2|Slight idea|Sezgi|Ligera sospecha|Leve suspeita|Vague idée|Leise Ahnung|Vago sospetto|
+JADED|C2|Tired from too much of something|Bıkkın|Hastiado|Enfastiado|Blasé|Abgestumpft|Disincantato|
+LITHE|C2|Bending and moving easily|Kıvrak|Ágil y flexible|Ágil e flexível|Souple|Geschmeidig|Flessuoso|
+LUCID|C2|Clear and easy to follow|Açık seçik|Muy claro|Muito claro|Très clair|Klar verständlich|Chiarissimo|
+MIRTH|C2|Happy laughter|Neşe, kahkaha|Regocijo|Alegria|Gaieté|Heiterkeit|Ilarità|
+MYRIAD|C2|Countless number|Sayısız|Sinfín|Inúmeros|Nombre infini|Unzählige|Numero infinito|
+NADIR|C2|Lowest point|En dip nokta|Punto más bajo|Ponto mais baixo|Point le plus bas|Tiefster Punkt|Punto più basso|
+NOVICE|C2|Beginner|Acemi|Principiante|Principiante|Débutant|Neuling|Principiante|
+OPAQUE|C2|Not letting light through|Işık geçirmez|No deja pasar la luz|Não deixa passar luz|Pas transparent|Lichtundurchlässig|Non trasparente|
+PANACHE|C2|Confident style|Gösterişli tarz|Estilo y garbo|Estilo e brio|Style et brio|Schwungvoller Stil|Stile e brio|
+PITHY|C2|Short and full of meaning|Özlü|Breve y sustancioso|Breve e expressivo|Bref et percutant|Kurz und treffend|Breve e incisivo|
+PLIGHT|C2|Difficult situation|Zor durum|Situación difícil|Situação difícil|Situation difficile|Notlage|Situazione difficile|
+QUELL|C2|Put an end to, calm|Bastırmak|Sofocar|Sufocar|Étouffer, calmer|Unterdrücken|Sedare|
+QUIRK|C2|Odd habit|Tuhaf huy|Manía rara|Mania estranha|Petite manie|Marotte|Stranezza|
+RUSE|C2|Trick to fool someone|Hile|Ardid|Ardil|Stratagème|Trick, Finte|Stratagemma|
+SAVVY|C2|Practical know-how|İşbilirlik|Conocimiento práctico|Conhecimento prático|Savoir-faire|Durchblick|Competenza pratica|
+STOIC|C2|Accepting pain without complaint|Acıya sessizce katlanan|Imperturbable|Imperturbável|Imperturbable|Unerschütterlich|Imperturbabile|
+TACIT|C2|Understood without words|Sözsüz, örtük|Sin palabras|Sem palavras|Sous-entendu|Stillschweigend|Sottinteso|
+TERSE|C2|Using very few words|Az ve kısa sözlü|Escueto|Lacônico|Laconique|Wortkarg|Laconico|
+TRITE|C2|Used too often, not original|Basmakalıp|Trillado|Batido, banal|Rebattu|Abgedroschen|Trito e ritrito|
+UNCANNY|C2|Strange and hard to explain|Tekinsiz|Inquietante|Inquietante|Troublant|Unheimlich|Perturbante|
+UPSHOT|C2|Final result|Nihai sonuç|Resultado final|Resultado final|Résultat final|Endergebnis|Risultato finale|
+VERVE|C2|Energy and enthusiasm|Coşkulu enerji|Brío|Entusiasmo|Entrain|Schwung|Brio|
+VIE|C2|Compete for something|Yarışmak|Rivalizar|Rivalizar|Rivaliser|Wetteifern|Gareggiare|
+WANE|C2|Slowly grow smaller, like the moon|Ay gibi küçülmek|Menguar|Minguar|Décroître|Abnehmen|Calare|
+WHIM|C2|Sudden wish|Anlık heves|Capricho|Capricho|Caprice|Laune|Capriccio|
+WILY|C2|Full of clever tricks|Cin fikirli|Astuto|Astuto|Malin, rusé|Gerissen|Astuto|
+WRY|C2|Amused in a dry way|İnce alaylı|Socarrón|Sarcástico|Ironique|Trocken-ironisch|Ironico|
+YEARN|C2|Long for something|Özlem duymak|Anhelar|Ansiar|Désirer ardemment|Sich sehnen|Bramare|
+ZEAL|C2|Great energy for a cause|Şevk|Fervor|Fervor|Ardeur|Eifer|Fervore|
+ZENITH|C2|Highest point|Doruk noktası|Punto más alto|Ponto mais alto|Point le plus haut|Höhepunkt|Culmine|
+ABOVE|A1|Higher than|Üstünde|Por encima de|Acima de|Au-dessus de|Oberhalb von|Al di sopra di|
+ADD|A1|Put more, plus|Eklemek|Añadir|Adicionar|Ajouter|Hinzufügen|Aggiungere|➕
+ADDRESS|A1|Street and number of a home|Ev adresi|Calle y número|Rua e número|Rue et numéro|Straße und Hausnummer|Via e numero|
+AFRAID|A1|Feeling fear|Korkmuş|Asustado|Com medo|Effrayé|Ängstlich|Impaurito|
+AFTER|A1|Not before|Sonra|Después|Depois|Après|Nach|Dopo|
+AGAIN|A1|One more time|Tekrar|Otra vez|De novo|Encore une fois|Noch einmal|Di nuovo|
+AGE|A1|How old you are|Yaş|Edad|Idade|Ton nombre d'années|Alter|Età|
+ALONE|A1|With no other people|Yalnız, tek başına|Solo|Sozinho|Seul|Allein|Da solo|
+ALWAYS|A1|Every time|Her zaman|Siempre|Sempre|Toujours|Immer|Sempre|
+ANIMAL|A1|A dog or a cat is one|Hayvan|Perro o gato, por ejemplo|Cão ou gato, por exemplo|Chien ou chat, par exemple|Tier|Cane o gatto, per esempio|
+APRIL|A1|Month after March|Nisan|Mes después de marzo|Mês depois de março|Mois après mars|Monat nach März|Mese dopo marzo|
+ART|A1|Pictures and paintings|Sanat|Arte|Arte|Peinture et dessin|Kunst|Arte|
+ASK|A1|Say a question|Sormak|Preguntar|Perguntar|Poser une question|Fragen|Chiedere|
+AUGUST|A1|Month after July|Ağustos|Agosto|Agosto|Août|Monat nach Juli|Agosto|
+AUTUMN|A1|Season after summer|Sonbahar|Otoño|Outono|Automne|Herbst|Autunno|🍂
+AWAKE|A1|Not sleeping|Uyanık|Despierto|Acordado|Éveillé|Wach|Sveglio|
+BACK|A1|Not the front|Arka, sırt|Espalda|Costas|Dos|Rücken|Schiena|
+BAD|A1|Not good|Kötü|Malo|Ruim|Mauvais|Schlecht|Cattivo|
+BAG|A1|You carry things in it|Çanta|Bolso|Bolsa|Sac|Tasche|Borsa|👜
+BANK|A1|Place for your money|Para yatırılan yer|Lugar para el dinero|Lugar do dinheiro|On y garde l'argent|Dort liegt dein Geld|Ci metti i soldi|🏦
+BAT|A1|Animal that flies at night|Yarasa|Murciélago|Morcego|Chauve-souris|Fledermaus|Pipistrello|🦇
+BATH|A1|You wash your body in it|Küvet, banyo|Bañera|Banheira|Bain|Badewanne|Vasca da bagno|🛁
+BATHROOM|A1|Room with a shower|Banyo odası|Cuarto de baño|Banheiro|Salle de bains|Badezimmer|Stanza da bagno|
+BEAN|A1|Small vegetable from a pod|Fasulye|Frijol|Feijão|Haricot|Bohne|Fagiolo|
+BEDROOM|A1|You sleep in this room|Yatak odası|Dormitorio|Quarto de dormir|Chambre|Schlafzimmer|Camera da letto|
+BEEF|A1|Meat from a cow|Sığır eti|Carne de vaca|Carne de boi|Viande de bœuf|Rindfleisch|Carne di manzo|
+BEFORE|A1|Not after|Önce|Antes|Antes|Avant|Vor|Prima|
+BEGIN|A1|Start|Başlamak|Empezar|Começar|Commencer|Anfangen|Iniziare|
+BEHIND|A1|At the back of|Arkasında|Detrás de|Atrás de|Derrière|Hinter|Dietro|
+BEST|A1|Better than all others|En iyi|El mejor|O melhor|Le meilleur|Am besten, Nr. 1|Il migliore|
+BETWEEN|A1|In the middle of two things|Arasında|Entre|Entre|Entre|Zwischen|Tra|
+BIRTHDAY|A1|You get a cake and gifts|Doğum günü|Cumpleaños|Aniversário|Anniversaire|Geburtstag|Compleanno|🎂
+BISCUIT|A1|Small, dry and sweet|Kurabiye gibi, çayla yenir|Galleta|Bolacha|Petit gâteau sec|Keks|Dolcetto secco|
+BODY|A1|Arms, legs and head|Vücut|Cuerpo|Corpo|Corps|Körper|Corpo|
+BORING|A1|Not interesting|Sıkıcı|Aburrido|Chato|Ennuyeux|Langweilig|Noioso|
+BREAK|A1|Make something go to pieces|Kırmak|Romper|Quebrar|Casser|Zerbrechen|Rompere|
+BRING|A1|Come with something|Getirmek|Traer|Trazer|Apporter|Mitnehmen, holen|Portare|
+BROWN|A1|Color of chocolate|Kahverengi|Marrón|Marrom|Marron|Braun|Marrone|🟤
+BUCKET|A1|You carry water in it|Kova|Cubo|Balde|Seau|Eimer|Secchio|🪣
+BUILD|A1|Make a house|İnşa etmek|Construir|Construir|Construire|Bauen|Costruire|
+BUILDING|A1|House, school or hotel|Bina|Edificio|Edifício|Bâtiment|Gebäude|Edificio|🏢
+BURGER|A1|Meat in round bread|Ekmek arası köfte|Carne en pan redondo|Carne no pão redondo|Viande dans un pain rond|Fleisch im runden Brötchen|Carne in un panino tondo|🍔
+BUY|A1|Get something with money|Satın almak|Comprar|Comprar|Acheter|Kaufen|Comprare|
+CAFE|A1|You drink coffee there|Kahve içilen yer|Bar para tomar algo|Lugar para um lanche|On y boit un verre|Dort trinkt man Kaffee|Locale per la colazione|
+CALL|A1|Phone somebody|Telefon etmek|Llamar|Ligar|Appeler|Anrufen|Chiamare|
+CAMP|A1|Sleep in a tent|Çadırda kalmak|Dormir en tienda|Acampar|Dormir sous la tente|Zelten|Dormire in tenda|🏕️
+CAP|A1|Hat for sunny days|Şapka, kasket|Gorra|Boné|Casquette|Schirmmütze|Berretto|🧢
+CARD|A1|You send it on birthdays|Kart|Tarjeta|Cartão|Carte|Karte|Biglietto|
+CATCH|A1|Get a ball in the air|Yakalamak|Atrapar|Pegar|Attraper|Fangen|Prendere al volo|
+CHANGE|A1|Make different|Değiştirmek|Cambiar|Mudar|Changer|Ändern|Cambiare|
+CHICKEN|A1|Farm bird, also meat|Tavuk|Pollo|Frango|Poulet|Huhn|Pollo|🐔
+CHILD|A1|Young boy or girl|Çocuk|Niño|Criança|Enfant|Kind|Bambino|🧒
+CHURCH|A1|People pray there on Sunday|Kilise|Iglesia|Igreja|Église|Kirche|Chiesa|⛪
+CINEMA|A1|You watch films there|Film izlenen yer|Allí ves películas|Lá você vê filmes|On y voit des films|Filmtheater|Ci vedi i film|🎬
+CLASS|A1|Group of students|Sınıf|Grupo de alumnos|Turma|Groupe d'élèves|Schulgruppe|Gruppo di studenti|
+CLOSE|A1|Not open it but shut it|Kapatmak|Cerrar|Fechar|Fermer|Zumachen|Chiudere|
+CLOSED|A1|Not open|Kapalı|Cerrado|Fechado|Fermé|Geschlossen|Chiuso|
+CLOTHES|A1|Shirts, trousers, dresses|Giysiler|Ropa|Roupas|Vêtements|Kleidung|Vestiti|
+COFFEE|A1|Hot black drink|Kahve|Bebida negra y caliente|Bebida preta e quente|Boisson noire et chaude|Kaffee|Bevanda nera e calda|☕
+COLLEGE|A1|School after high school|Yüksekokul|Universidad|Faculdade|Études après le lycée|Hochschule|Università|
+COLOR|A1|Red, blue or green|Renk|Rojo o azul, por ejemplo|Vermelho ou azul|Couleur|Farbe|Rosso o blu, per esempio|
+COME|A1|Not go|Gelmek|Venir|Vir|Venir|Kommen|Venire|
+COMPUTER|A1|Machine with a screen|Bilgisayar|Ordenador|Tem tela e teclado|Ordinateur|Rechner mit Bildschirm|Macchina con tastiera|💻
+COOK|A1|Make food|Yemek pişirmek|Cocinar|Cozinhar|Cuisiner|Kochen|Cucinare|🧑‍🍳
+COOL|A1|A little cold|Serin|Fresco|Fresco|Frais|Kühl|Fresco|
+COPY|A1|Make the same again|Aynısını yapmak|Hacer igual|Fazer igual|Faire pareil|Nachmachen|Fare uguale|
+CORRECT|A1|Right, no mistakes|Doğru|Sin errores|Sem erros|Juste, sans erreur|Richtig|Giusto|
+COUCH|A1|Long soft seat|Kanepe|Asiento largo y blando|Assento longo e macio|Canapé|Weiches Möbel zum Sitzen|Divano|🛋️
+CUT|A1|Use scissors|Kesmek|Cortar|Cortar|Couper|Schneiden|Tagliare|✂️
+CUTE|A1|Pretty, like a kitten|Şirin|Mono, lindo|Fofo|Mignon|Niedlich|Carino|
+DAD|A1|Father|Baba|Papá|Papai|Papa|Papa|Papà|
+DATE|A1|Day, month and year|Tarih|Día, mes y año|Dia, mês e ano|Jour, mois et année|Tag, Monat und Jahr|Giorno, mese e anno|📅
+DAUGHTER|A1|She is your girl|Kız evlat|Hija|Filha|Fille de ses parents|Tochter|Figlia|
+DECEMBER|A1|Last month of the year|Aralık|Último mes|Último mês|Dernier mois|Letzter Monat|Ultimo mese|
+DINNER|A1|Evening meal|Akşam yemeği|Cena|Jantar|Repas du soir|Abendessen|Cena|
+DISH|A1|Food on a plate|Tabak yemek|Plato|Prato|Plat|Gericht|Piatto|
+DOLL|A1|Toy that looks like a person|Oyuncak bebek|Muñeca|Boneca|Poupée|Puppe|Bambola|🪆
+DOLLAR|A1|Money in America|Amerikan parası|Dinero de EE. UU.|Dinheiro dos EUA|Argent américain|Geld in den USA|Soldi americani|💵
+DOWN|A1|Not up|Aşağı|Abajo|Para baixo|En bas|Runter|Giù|⬇️
+DRAW|A1|Make a picture with a pencil|Resim çizmek|Dibujar|Desenhar|Dessiner|Zeichnen|Disegnare|✏️
+DRINK|A1|Have some water|İçmek|Beber|Beber|Boire|Trinken|Bere|
+DRIVE|A1|Move a car|Araba sürmek|Conducir|Dirigir|Conduire|Auto fahren|Guidare|
+DRY|A1|Not wet|Kuru|Seco|Seco|Sec|Trocken|Asciutto|
+EARLY|A1|Not late|Erken|Temprano|Cedo|Tôt|Früh|Presto|
+EIGHTEEN|A1|Number, 18|On sekiz|Dieciocho|Dezoito|Dix-huit|Achtzehn|Diciotto|
+ELEVEN|A1|Number after ten|On bir|Once|Onze|Onze|Elf|Undici|
+EMAIL|A1|Letter on a computer|Elektronik posta|Correo electrónico|Correio eletrônico|Courrier électronique|Elektronische Post|Posta elettronica|📧
+END|A1|Last part|Son|Final|Fim|Fin|Schluss|Fine|
+EVENING|A1|Time before night|Akşam|Final de la tarde|Fim da tarde|Soir|Abend|Sera|
+EXCITED|A1|Very happy about something coming|Heyecanlı|Emocionado|Animado|Tout content, impatient|Aufgeregt|Emozionato|
+FACE|A1|Eyes, nose and mouth|Yüz|Cara|Rosto|Visage|Gesicht|Viso|
+FALSE|A1|Not true|Yanlış|No es verdad|Não é verdade|Faux|Falsch|Non vero|
+FAN|A1|It makes cool air|Vantilatör|Ventilador|Ventilador|Ventilateur|Ventilator|Ventilatore|
+FAT|A1|Not thin|Şişman|Gordo|Gordo|Gros|Dick|Grasso|
+FAVORITE|A1|You like it most|En sevilen|Preferido|Preferido|Préféré|Lieblings-|Preferito|
+FEBRUARY|A1|Shortest month|Şubat|Febrero|Fevereiro|Février|Kürzester Monat|Febbraio|
+FEEL|A1|Be happy or sad|Hissetmek|Sentir|Sentir|Ressentir|Fühlen|Sentire|
+FIFTEEN|A1|Number, 15|On beş|Quince|Quinze|Quinze|Fünfzehn|Quindici|
+FIFTY|A1|Number, 50|Elli|Cincuenta|Cinquenta|Cinquante|Fünfzig|Cinquanta|
+FIND|A1|Not lose|Bulmak|Encontrar|Encontrar|Trouver|Etwas entdecken|Trovare|
+FINISH|A1|Come to the end|Bitirmek|Terminar|Terminar|Terminer|Beenden|Finire|🏁
+FIRE|A1|It is hot and burns|Ateş, yangın|Fuego|Fogo|Feu|Feuer|Fuoco|🔥
+FIRST|A1|Before all others|Birinci|Primero|Primeiro|Premier|Erster|Primo|🥇
+FIVE|A1|Number after four|Beş|Cinco|Cinco|Cinq|Fünf|Cinque|5️⃣
+FLY|A1|Move in the air|Uçmak|Volar|Voar|Voler|Fliegen|Volare|
+FOGGY|A1|You can't see far outside|Sisli|Con niebla|Com neblina|Brumeux|Neblig|Nebbioso|
+FOOD|A1|You eat it|Yiyecek|Comida|Comida|Nourriture|Essen|Cibo|
+FOOTBALL|A1|Game with goals|Ayak topu oyunu|Deporte con porterías|Esporte com gols|Sport avec des buts|Spiel mit zwei Toren|Sport con le porte|⚽
+FORTY|A1|Number, 40|Kırk|Cuarenta|Quarenta|Quarante|Vierzig|Quaranta|
+FOUR|A1|Number after three|Dört|Cuatro|Quatro|Quatre|Vier|Quattro|4️⃣
+FREE|A1|It costs no money|Bedava|Gratis|Grátis|Gratuit|Kostenlos|Gratis|🆓
+FRIDAY|A1|Day after Thursday|Cuma|Viernes|Sexta-feira|Vendredi|Freitag|Venerdì|
+FRONT|A1|Not the back|Ön taraf|Parte delantera|Parte da frente|L'avant|Vorderseite|Davanti|
+FRUIT|A1|Apples and bananas|Meyve|Manzana o pera|Maçã ou pera|Pomme ou poire|Obst|Mela o pera|
+FULL|A1|Not empty|Dolu|Lleno|Cheio|Plein|Voll|Pieno|
+GAME|A1|Chess or football|Oyun|Juego|Jogo|Jeu|Spiel|Gioco|🎮
+GARBAGE|A1|Things you throw away|Çöp|Basura|Lixo|Ordures|Müll|Spazzatura|🗑️
+GIVE|A1|Not take|Vermek|Dar|Dar|Donner|Geben|Dare|
+GLAD|A1|Happy|Memnun|Contento|Contente|Content|Froh|Contento|
+GLASSES|A1|You see better with them|Gözlük|Gafas|Óculos|Lunettes|Brille|Occhiali|👓
+GOOD|A1|Not bad|İyi|Bueno|Bom|Bon|Gut|Buono|👍
+GRANDMA|A1|Mother of your mother|Büyükanne|Abuela|Vovó|Mamie|Oma|Nonna|👵
+GRANDPA|A1|Father of your father|Büyükbaba|Abuelo|Vovô|Papi|Opa|Nonno|👴
+GRAY|A1|Color of an elephant|Gri|Gris|Cinza|Gris|Grau|Grigio|
+GROUP|A1|Some people together|Topluluk|Varias personas|Várias pessoas|Plusieurs personnes|Mehrere Leute zusammen|Più persone insieme|
+GROW|A1|Get bigger|Büyümek|Crecer|Crescer|Grandir|Wachsen|Crescere|🌱
+GUITAR|A1|It has six strings|Gitar|Tiene seis cuerdas|Violão|Instrument à six cordes|Gitarre|Chitarra|🎸
+HALF|A1|One of two equal parts|Yarım|Mitad|Metade|Moitié|Die Hälfte|Metà|
+HANDSOME|A1|Good-looking man|Yakışıklı|Guapo|Bonito, sobre homem|Beau|Gut aussehend|Bello, di un uomo|
+HARD|A1|Not soft|Sert|Duro|Duro|Dur|Fest, nicht weich|Duro|
+HEAD|A1|Your hair is on it|Baş|Cabeza|Cabeça|Tête|Kopf|Testa|
+HEADACHE|A1|Pain above your eyes|Baş ağrısı|Dolor de cabeza|Dor de cabeça|Mal de tête|Kopfschmerzen|Mal di testa|🤕
+HEAR|A1|Use your ears|Duymak|Oír|Ouvir|Entendre|Hören|Sentire suoni|
+HELLO|A1|You say it when you meet|Merhaba|Hola|Olá|Bonjour|Guten Tag|Ciao|👋
+HELP|A1|Do something for a friend|Yardım etmek|Ayudar|Ajudar|Aider|Helfen|Aiutare|
+HERE|A1|In this place|Burada|Aquí|Aqui|Ici|Hier|Qui|
+HIGH|A1|Not low|Yüksek|Alto|Alto|Haut|Hoch|Alto|
+HOBBY|A1|Fun thing in your free time|Boş zaman uğraşı|Afición|Passatempo|Passe-temps|Freizeitspaß|Passatempo|
+HOLIDAY|A1|No school or work|Tatil|Vacaciones|Férias, feriado|Jour de congé|Ferien, Urlaub|Vacanza|🏖️
+HOME|A1|You live there|Yuva, ev|Hogar|Lar|Chez soi|Zuhause|Casa|🏠
+HOSPITAL|A1|Doctors work there|Hastane|Allí trabajan médicos|Lá trabalham médicos|Hôpital|Krankenhaus|Ospedale|🏥
+HOTEL|A1|You sleep there on holiday|Tatilde kalınan yer|Duermes allí de viaje|Lugar para turistas|On y dort en voyage|Dort schläft man auf Reisen|Ci dormi in viaggio|🏨
+HOUR|A1|Sixty minutes|Saat, 60 dakika|Hora|Hora|Heure|Stunde|Ora|
+HURRY|A1|Move fast, no time|Acele etmek|Darse prisa|Apressar-se|Se dépêcher|Sich beeilen|Sbrigarsi|
+HUSBAND|A1|Married man|Koca, eş|Marido|Marido|Mari|Ehemann|Marito|
+INSIDE|A1|Not outside|İçeride|Dentro|Dentro|Dedans|Drinnen|Dentro|
+JANUARY|A1|First month|Ocak|Enero|Janeiro|Janvier|Erster Monat|Gennaio|
+JEANS|A1|Blue trousers|Kot pantolon|Pantalón vaquero|Calça azul|Pantalon en denim|Blaue Hose|Pantaloni di tela blu|👖
+JOB|A1|Work for money|İş, meslek|Trabajo|Emprego|Travail|Arbeit|Lavoro|
+JULY|A1|Month after June|Temmuz|Julio|Julho|Juillet|Monat nach Juni|Luglio|
+JUNE|A1|Month after May|Haziran|Junio|Junho|Juin|Monat nach Mai|Giugno|
+KEEP|A1|Not give away|Saklamak|Guardar|Guardar|Garder|Behalten|Tenere|
+KID|A1|Young person|Çocuk, ufaklık|Chaval|Garoto|Gamin|Kleiner Junge|Ragazzino|
+KIND|A1|Nice to people|Nazik|Amable|Gentil|Gentil|Nett|Gentile|
+KNOW|A1|Have the answer|Bilmek|Saber|Saber|Savoir|Wissen|Sapere|
+LADY|A1|Polite word for a woman|Hanımefendi|Señora|Senhora|Dame|Dame|Signora|
+LANGUAGE|A1|English is one|Dil, lisan|Idioma|Idioma|Langue|Sprache|Lingua|
+LARGE|A1|Big|Büyük, geniş|Grande|Grande|Grand|Groß|Grande|
+LATE|A1|Not early|Geç|Tarde|Atrasado|En retard|Spät|In ritardo|
+LEARN|A1|Get to know new things|Öğrenmek|Aprender|Aprender|Apprendre|Lernen|Imparare|
+LIFE|A1|Time from birth on|Hayat|Vida|Vida|Vie|Leben|Vita|
+LIGHT|A1|It helps you see at night|Işık|Luz|Luz|Lumière|Licht|Luce|💡
+LIKE|A1|Think it is nice|Beğenmek|Gustar|Gostar|Aimer bien|Mögen|Piacere|
+LINE|A1|Long thin mark|Çizgi|Raya|Linha|Trait|Strich|Riga|
+LISTEN|A1|Use your ears for music|Dinlemek|Escuchar|Escutar|Écouter|Zuhören|Ascoltare|🎧
+LITTLE|A1|Small|Küçük, ufak|Pequeño|Pequeno|Petit|Klein|Piccolo|
+LIVE|A1|Have your home there|Yaşamak|Vivir|Viver|Habiter|Leben, wohnen|Vivere|
+LONG|A1|Not short|Uzun|Largo|Comprido|Pas court|Nicht kurz|Lungo|
+LOOK|A1|Use your eyes|Bakmak|Mirar|Olhar|Regarder|Schauen|Guardare|👀
+LUNCH|A1|Meal at noon|Öğle yemeği|Almuerzo|Almoço|Déjeuner|Mittagessen|Pranzo|
+MAIL|A1|Letters and parcels|Posta|Correo|Correio|Courrier|Post|Posta|📬
+MAN|A1|Not a woman|Adam|Hombre|Homem|Homme|Erwachsener Junge|Uomo|👨
+MANY|A1|A lot of|Birçok|Muchos|Muitos|Beaucoup|Viele|Molti|
+MARCH|A1|Month after February|Mart|Marzo|Março|Mars|März|Marzo|
+MATH|A1|Lesson with numbers|Sayılar dersi|Clase de números|Aula de números|Cours avec des nombres|Fach mit Zahlen|Lezione con i numeri|🧮
+MAYBE|A1|Not sure|Belki|Quizás|Talvez|Peut-être|Vielleicht|Forse|
+MEAL|A1|Lunch or dinner|Öğün|Comida o cena|Refeição|Repas|Mahlzeit|Pasto|
+MEDICINE|A1|It helps when you are sick|İlaç|Remedio|Remédio|Remède|Arznei|Farmaco|💊
+MEET|A1|See somebody for the first time|Tanışmak|Conocer a alguien|Conhecer alguém|Rencontrer|Treffen|Incontrare|
+MIDDLE|A1|Between the start and the end|Orta|Medio|Meio|Milieu|Mitte|Mezzo|
+MINUTE|A1|Sixty seconds|Dakika|Sesenta segundos|Sessenta segundos|Soixante secondes|Sechzig Sekunden|Sessanta secondi|
+MOM|A1|Mother|Anne, anneciğim|Mamá|Mamãe|Maman|Mama|Mamma|
+MONDAY|A1|Day after Sunday|Pazartesi|Lunes|Segunda-feira|Lundi|Montag|Lunedì|
+MONTH|A1|January or May|Ay, 30 gün|Mes|Mês|Mois|Monat|Mese|
+MOVE|A1|Not stay still|Hareket etmek|Moverse|Mexer-se|Bouger|Sich bewegen|Muoversi|
+MOVIE|A1|You watch it at the cinema|Sinema filmi|Película|Filme|Film|Kinofilm|Film|🍿
+MUSIC|A1|Songs and guitars|Müzik|Canciones|Canções|Chansons et mélodies|Lieder und Melodien|Canzoni e melodie|🎵
+NAME|A1|Tom or Anna|Ad, isim|Nombre|Nome|Nom|So heißt du|Nome|
+NEAR|A1|Not far|Yakın|Cerca|Perto|Près|Nah|Vicino|
+NEIGHBOR|A1|Person next door|Komşu|Vecino|Vizinho|Voisin|Nachbar|Vicino di casa|
+NEVER|A1|At no time|Asla|Nunca|Nunca|Jamais|Nie|Mai|
+NEW|A1|Not old|Yeni|Nuevo|Novo|Nouveau|Neu|Nuovo|🆕
+NEWS|A1|What happened today, on TV|Haberler|Noticias|Notícias|Actualités|Nachrichten|Notizie|📰
+NICE|A1|Good and friendly|Hoş, güzel|Agradable|Legal, agradável|Agréable|Schön, nett|Bello, simpatico|
+NINE|A1|Number after eight|Dokuz|Nueve|Nove|Neuf|Neun|Nove|9️⃣
+NINETEEN|A1|Number, 19|On dokuz|Diecinueve|Dezenove|Dix-neuf|Neunzehn|Diciannove|
+NINETY|A1|Number, 90|Doksan|Noventa|Noventa|Quatre-vingt-dix|Neunzig|Novanta|
+NOTEBOOK|A1|You write in it at school|Defter|Cuaderno|Caderno|Cahier|Heft|Quaderno|📓
+NOTHING|A1|Not one thing|Hiçbir şey|Nada|Nada|Rien|Nichts|Niente|
+NOVEMBER|A1|Month after October|Kasım|Mes después de octubre|Mês depois de outubro|Mois après octobre|Monat nach Oktober|Mese dopo ottobre|
+NOW|A1|At this time|Şimdi|Ahora|Agora|Maintenant|Jetzt|Adesso|
+NUMBER|A1|One, two or three|Sayı|Uno, dos o tres|Um, dois ou três|Un, deux ou trois|Zahl|Uno, due o tre|🔢
+OCTOBER|A1|Month after September|Ekim|Octubre|Outubro|Octobre|Monat nach September|Ottobre|
+OFFICE|A1|People work there at desks|Ofis|Oficina|Escritório|Bureau|Büro|Ufficio|
+OFTEN|A1|Many times|Sık sık|A menudo|Frequentemente|Souvent|Häufig|Spesso|
+ONCE|A1|One time|Bir kez|Una vez|Uma vez|Une fois|Einmal|Una volta|
+ONE|A1|First number|Bir|Uno|Um|Un|Eins|Uno|1️⃣
+ORANGE|A1|Round fruit with juice|Portakal|Fruta para zumo|Laranja|Fruit rond pour le jus|Runde Frucht mit Saft|Arancia|🍊
+OUTSIDE|A1|Not in the house|Dışarıda|Afuera|Lá fora|Dehors|Draußen|Fuori|
+PAIR|A1|Two of something|Çift|Dos cosas iguales|Dupla|Deux choses ensemble|Zwei Stück|Due cose insieme|
+PANTS|A1|Clothes for your legs|Pantolon|Pantalones|Calças|Pantalon|Hose|Pantaloni|
+PARENT|A1|Mother or father|Anne ya da baba|Padre o madre|Pai ou mãe|Père ou mère|Mutter oder Vater|Genitore|
+PARK|A1|Green place in the city|Şehirde yeşil alan|Lugar verde en la ciudad|Lugar verde na cidade|Lieu vert en ville|Grüner Ort in der Stadt|Zona verde in città|🏞️
+PAY|A1|Give money|Para ödemek|Pagar|Pagar|Payer|Bezahlen|Pagare|
+PEOPLE|A1|Men, women and children|İnsanlar|Gente|Pessoas|Les gens|Leute|Gente|
+PERSON|A1|Man, woman or child|Kişi|Hombre o mujer|Homem ou mulher|Homme ou femme|Mensch|Uomo o donna|
+PET|A1|Animal at home|Evcil hayvan|Mascota|Animal de estimação|Animal de compagnie|Haustier|Animale domestico|
+PHOTO|A1|Picture from a camera|Çekilen resim|La haces con la cámara|Imagem da câmera|Image prise avec un appareil|Bild aus der Kamera|Scatto della macchina|📷
+PIANO|A1|It has black and white keys|Siyah beyaz tuşlu çalgı|Teclas blancas y negras|Teclas brancas e pretas|Touches noires et blanches|Klavier|Tasti bianchi e neri|🎹
+PICNIC|A1|Lunch on the grass|Piknik|Comida en el campo|Refeição no parque|Repas sur l'herbe|Essen im Grünen|Pranzo sul prato|🧺
+PICTURE|A1|Photo or drawing|Resim|Imagen|Imagem|Image|Bild|Immagine|🖼️
+PINK|A1|Light red|Pembe|Rosado|Cor-de-rosa|Rose|Rosa|Rosa|🩷
+PIZZA|A1|Round Italian food with cheese|Yuvarlak İtalyan yemeği|Comida italiana redonda|Comida italiana redonda|Plat italien rond|Rundes Essen aus Italien|Piatto tondo di Napoli|🍕
+PLAY|A1|Have fun with a ball or toys|Oynamak|Jugar|Brincar|Jouer|Spielen|Giocare|
+PLEASE|A1|Polite word|Lütfen|Por favor|Por favor|S'il vous plaît|Bitte|Per favore|🙏
+POOL|A1|You swim in it|Yüzme havuzu|Piscina|Piscina|Piscine|Schwimmbecken|Piscina|🏊
+PRESENT|A1|You get it on your birthday|Hediye|Regalo|Presentinho|Cadeau|Geschenk|Regalo|🎁
+PRETTY|A1|Nice to look at|Güzel|Bonito|Bonito|Joli|Hübsch|Grazioso|
+PRICE|A1|How much it costs|Fiyat|Precio|Preço|Ce que ça coûte|Preis|Prezzo|🏷️
+PRINCESS|A1|Daughter of a king|Prenses|Hija del rey|Filha do rei|Fille du roi|Königstochter|Figlia del re|👸
+PROBLEM|A1|Something is wrong|Sorun|Algo va mal|Algo deu errado|Souci|Schwierigkeit|Guaio|
+PURPLE|A1|Red and blue together|Mor|Morado|Roxo|Violet|Lila|Viola|🟣
+QUIET|A1|With no noise|Sessiz|Silencioso|Silencioso|Silencieux|Leise|Silenzioso|🤫
+RADIO|A1|You hear music and news on it|Müzik ve haber dinlenir|Oyes música y noticias|Toca música e notícias|On y écoute les infos|Man hört Musik damit|Ci ascolti le notizie|📻
+RAINY|A1|Take an umbrella today|Yağmurlu|Lluvioso|Chuvoso|Pluvieux|Regnerisch|Piovoso|🌧️
+RAT|A1|Bigger than a mouse|Sıçan|Más grande que un ratón|Maior que camundongo|Plus gros qu'une souris|Größer als eine Maus|Più grande di un topo|🐀
+READ|A1|Look at words in a book|Okumak|Leer|Ler|Lire|Lesen|Leggere|
+READY|A1|You can start now|Hazır|Listo|Pronto|Prêt|Bereit|Pronto|
+RIDE|A1|Go on a horse or bike|Ata binmek|Montar|Andar a cavalo|Monter à cheval|Reiten|Cavalcare|🏇
+RIGHT|A1|Not left|Sağ|Derecha|Direita|Droite|Rechts|Destra|➡️
+ROOM|A1|Part of a house|Oda|Habitación|Quarto, sala|Pièce|Zimmer|Stanza|
+SAME|A1|Not different|Aynı|Igual|Igual|Pareil|Gleich|Uguale|
+SANDWICH|A1|Bread with cheese inside|İki ekmek arası|Pan con algo dentro|Pão com recheio|Deux tranches de pain garnies|Belegtes Brot|Pane con dentro qualcosa|🥪
+SATURDAY|A1|Day before Sunday|Cumartesi|Sábado|Sábado|Samedi|Samstag|Sabato|
+SAY|A1|Use words|Söylemek|Decir|Dizer|Dire|Sagen|Dire|
+SECOND|A1|After first|İkinci|Número dos|Número dois|Deuxième|Zweiter|Numero due|🥈
+SEE|A1|Use your eyes|Görmek|Ver|Ver|Voir|Mit den Augen merken|Vedere|
+SELL|A1|Give for money|Satmak|Vender|Vender|Vendre|Verkaufen|Vendere|
+SHORT|A1|Not long or tall|Kısa|Corto|Curto|Court|Kurz|Corto|
+SHOULDER|A1|Top of your arm|Omuz|Hombro|Ombro|Épaule|Schulter|Spalla|
+SHOW|A1|Let somebody see|Göstermek|Mostrar|Mostrar|Montrer|Zeigen|Mostrare|
+SHOWER|A1|You wash under it|Duş|Ducha|Chuveiro|Douche|Dusche|Doccia|🚿
+SICK|A1|Not well|Hasta|Enfermo|Doente|Malade|Krank|Malato|🤒
+SIT|A1|Use a chair|Oturmak|Sentarse|Sentar-se|S'asseoir|Auf dem Stuhl ruhen|Sedersi|
+SIXTEEN|A1|Number, 16|On altı|Dieciséis|Dezesseis|Seize|Sechzehn|Sedici|
+SIXTY|A1|Number, 60|Altmış|Sesenta|Sessenta|Soixante|Sechzig|Sessanta|
+SMALL|A1|Not big|Küçük|Pequeño|Pequeno|Petit|Klein|Piccolo|
+SMART|A1|Good at thinking|Akıllı|Inteligente|Inteligente|Intelligent|Klug|Intelligente|
+SMELL|A1|Use your nose|Koklamak|Oler|Cheirar|Sentir avec le nez|Riechen|Annusare|👃
+SNOWY|A1|White winter weather|Karlı|Nevado|Com neve|Enneigé|Verschneit|Nevoso|🌨️
+SOCCER|A1|Ball game with goals|Amerika'da futbol|Fútbol, en EE. UU.|Futebol, nos EUA|Foot, aux États-Unis|Fußball in den USA|Calcio, negli USA|
+SOFA|A1|Two people can sit on it|İki kişilik koltuk|Asiento del salón|Assento da sala|Meuble du salon|Polstermöbel|Divano|
+SON|A1|He is your boy|Erkek evlat|Hijo varón|Filho|Fils|Sohn|Figlio|
+SOON|A1|In a short time|Yakında|Pronto|Em breve|Bientôt|Bald|Tra poco|
+SORRY|A1|You say it after a mistake|Üzgünüm, özür|Perdón|Desculpe|Désolé|Entschuldigung|Scusa|
+SPEAK|A1|Say words|Konuşmak|Hablar|Falar|Parler|Sprechen|Parlare|
+SPORT|A1|Tennis or football|Futbol, tenis, yüzme|Tenis o fútbol|Esporte|Tennis ou foot|Tennis oder Fußball|Tennis o calcio|
+STAND|A1|Be on your feet|Ayakta durmak|Estar de pie|Ficar em pé|Être debout|Auf den Füßen sein|Stare in piedi|🧍
+START|A1|Begin|Başlamak|Comenzar|Iniciar|Débuter|Beginnen|Cominciare|
+STAY|A1|Not go away|Kalmak|Quedarse|Ficar|Rester|Bleiben|Restare|
+STOP|A1|Red road sign says it|Durmak|Parar|Parar|S'arrêter|Anhalten|Fermarsi|🛑
+STORE|A1|You buy things there|Mağaza|Tienda|Loja|Magasin|Laden|Negozio|🏬
+STORY|A1|It starts with "one day"|Hikâye|Cuento|História|Histoire|Geschichte|Storia|
+STUDENT|A1|Person at school|Öğrenci|Alumno|Aluno|Élève|Schüler|Alunno|🧑‍🎓
+STUDY|A1|Read and learn for a test|Ders çalışmak|Estudiar|Estudar|Étudier|Lernen, studieren|Studiare|
+SUNDAY|A1|Day after Saturday|Pazar günü|Domingo|Domingo|Dimanche|Sonntag|Domenica|
+TABLE|A1|You eat at it|Masa|Mesa|Mesa|Meuble pour manger|Tisch|Tavolo|
+TAKE|A1|Not give|Almak|Tomar|Pegar|Prendre|Nehmen|Prendere|
+TALK|A1|Speak with somebody|Sohbet etmek|Conversar|Conversar|Discuter|Reden|Chiacchierare|💬
+TAXI|A1|Yellow car you pay for|Ücretli sarı araba|Coche con conductor|Carro com motorista|Voiture avec chauffeur|Auto mit Fahrer|Auto con autista|🚕
+TEACH|A1|Help students learn|Öğretmek|Enseñar|Ensinar|Enseigner|Unterrichten|Insegnare|
+TELL|A1|Give information|Anlatmak|Contar|Contar|Raconter|Erzählen|Raccontare|
+TENNIS|A1|Sport with a racket and net|Raket sporu|Deporte con raqueta|Esporte com raquete|Sport avec une raquette|Sport mit Schläger und Netz|Sport con la racchetta|🎾
+TEST|A1|School exam|Sınav|Examen|Prova|Contrôle à l'école|Prüfung|Esame|
+THANKS|A1|You say it for a gift|Teşekkürler|Gracias|Obrigado|Merci|Danke|Grazie|
+THIN|A1|Not fat|İnce, zayıf|Delgado|Magro|Mince|Dünn|Magro|
+THINK|A1|Use your head|Düşünmek|Pensar|Pensar|Penser|Denken|Pensare|🤔
+THIRTEEN|A1|Number, 13|On üç|Trece|Treze|Treize|Dreizehn|Tredici|
+THREE|A1|Number after two|Üç|Tres|Três|Trois|Drei|Tre|3️⃣
+THROW|A1|Send a ball in the air|Fırlatmak|Lanzar|Jogar, lançar|Lancer|Werfen|Lanciare|
+THURSDAY|A1|Day after Wednesday|Perşembe|Jueves|Quinta-feira|Jeudi|Donnerstag|Giovedì|
+TIGER|A1|Big cat with stripes|Kaplan|Tigre|Tigre|Tigre|Großkatze mit Streifen|Tigre|🐯
+TIME|A1|A clock shows it|Zaman|Tiempo|Tempo|Temps|Zeit|Tempo|⏰
+TOGETHER|A1|Not alone|Birlikte|Juntos|Juntos|Ensemble|Zusammen|Insieme|
+TOILET|A1|Seat in the bathroom|Tuvalet|Inodoro|Vaso sanitário|Les WC|Klo|Gabinetto|🚽
+TOMORROW|A1|Day after today|Yarın|Mañana|Amanhã|Demain|Morgen|Domani|
+TONIGHT|A1|This evening|Bu gece|Esta noche|Hoje à noite|Ce soir|Heute Abend|Stasera|
+TOP|A1|Highest part|En üst|Lo más alto|Parte mais alta|Le plus haut|Oberster Teil|Cima|🔝
+TOUCH|A1|Use your fingers|Dokunmak|Tocar|Tocar|Toucher|Berühren|Toccare|
+TOWN|A1|Small city|Kasaba|Pueblo|Cidade pequena|Petite ville|Kleine Stadt|Cittadina|
+TRIP|A1|Short journey|Gezi|Viaje corto|Passeio|Petit voyage|Ausflug|Gita|
+TRUE|A1|Not false|Doğru, gerçek|Verdadero|Verdadeiro|Vrai|Wahr|Vero|
+TRY|A1|Want to do it and start|Denemek|Intentar|Tentar|Essayer|Versuchen|Provare|
+TUESDAY|A1|Day after Monday|Salı|Martes|Terça-feira|Mardi|Dienstag|Martedì|
+TURKEY|A1|Big bird, bigger than a chicken|Hindi|Pavo|Peru|Dinde|Truthahn|Tacchino|🦃
+TWELVE|A1|Number after eleven|On iki|Doce|Doze|Douze|Zwölf|Dodici|
+TWENTY|A1|Number, 20|Yirmi|Veinte|Vinte|Vingt|Zwanzig|Venti|
+UGLY|A1|Not pretty|Çirkin|Feo|Feio|Laid|Hässlich|Brutto|
+UMBRELLA|A1|You use it in the rain|Şemsiye|Paraguas|Guarda-chuva|Parapluie|Regenschirm|Ombrello|☂️
+UNDER|A1|Below|Altında|Debajo de|Embaixo de|Sous|Unter|Sotto|
+VASE|A1|You put flowers in it|Çiçek konur|Jarrón|Recipiente para flores|Pot pour les fleurs|Blumengefäß|Contenitore per fiori|🏺
+VIDEO|A1|Film on your phone|Telefonla çekilen film|Película con el móvil|Filme no celular|Film sur ton téléphone|Handyfilm|Filmato|
+WAKE|A1|Stop sleeping|Uyanmak|Despertar|Acordar|Se réveiller|Aufwachen|Svegliarsi|
+WALK|A1|Go on foot|Yürümek|Caminar|Andar|Marcher|Zu Fuß gehen|Camminare|🚶
+WANT|A1|Would like|İstemek|Querer|Querer|Vouloir|Wollen|Volere|
+WASH|A1|Clean with water|Yıkamak|Lavar|Lavar|Laver|Waschen|Lavare|🧼
+WATCH|A1|Small clock on your arm|Kol saati|Reloj de pulsera|Relógio de pulso|Montre|Armbanduhr|Orologio da polso|⌚
+WEAR|A1|Have clothes on|Giymek|Llevar puesto|Vestir|Porter un vêtement|Kleidung tragen|Indossare|
+WEEKEND|A1|Saturday and Sunday|Hafta sonu|Fin de semana|Fim de semana|Samedi et dimanche|Wochenende|Fine settimana|
+WELCOME|A1|Word for a guest|Hoş geldin|Bienvenido|Bem-vindo|Bienvenue|Willkommen|Benvenuto|
+WHAT|A1|Question word for a thing|Ne?|¿Qué?|O quê?|Quoi ?|Was?|Che cosa?|
+WHEN|A1|Question word for time|Ne zaman?|¿Cuándo?|Quando?|Quand ?|Wann?|Quando?|
+WHERE|A1|Question word for a place|Nerede?|¿Dónde?|Onde?|Où ?|Wo?|Dove?|
+WHO|A1|Question word for a person|Kim?|¿Quién?|Quem?|Qui ?|Wer?|Chi?|
+WHY|A1|Question word for a reason|Neden?|¿Por qué?|Por quê?|Pourquoi ?|Warum?|Perché?|
+WIFE|A1|Married woman|Karı, eş|Esposa|Esposa|Épouse|Ehefrau|Moglie|
+WOMAN|A1|Mother, aunt or grandma|Kadın|Mujer|Mulher|Femme|Frau|Donna|👩
+WORD|A1|You write it with letters|Kelime|Palabra|Palavra|Mot|Wort|Parola|
+WORK|A1|Do your job|Çalışmak|Trabajar|Trabalhar|Travailler|Arbeiten|Lavorare|
+WRONG|A1|Not right|Yanlış|Equivocado|Errado|Faux|Falsch|Sbagliato|❌
+YEAR|A1|Twelve months|Yıl|Año|Ano|Année|Jahr|Anno|
+YELLOW|A1|Color of a lemon|Sarı|Amarillo|Amarelo|Jaune|Gelb|Giallo|🟡
+YOGURT|A1|White food made from milk|Sütten yapılır, ayranı olur|Lácteo blanco y cremoso|Laticínio branco|Laitage blanc en pot|Weiße Speise aus Milch|Latticino bianco|
+YOUNG|A1|Not old|Genç|Joven|Jovem|Jeune|Jung|Giovane|
+ZOO|A1|You see lions and monkeys there|Hayvanat bahçesi|Allí ves leones|Lá você vê leões|On y voit des lions|Tierpark|Ci vedi i leoni|🦁

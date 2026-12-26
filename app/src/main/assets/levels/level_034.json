@@ -1,21 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 34,
-  "difficulty": 4,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Move on hands and knees", "tr": "Emeklemek", "es": "Gatear", "pt": "Engatinhar", "fr": "Ramper", "de": "Krabbeln", "it": "Gattonare"}, "answer": "CRAWL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Arm of a tree", "tr": "Dal", "es": "Rama", "pt": "Galho", "fr": "Branche", "de": "Ast", "it": "Ramo"}, "answer": "BRANCH", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "A king's special chair", "tr": "Taht", "es": "Trono", "pt": "Trono", "fr": "Trône", "de": "Thron", "it": "Trono"}, "answer": "THRONE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "You dry yourself with it", "tr": "Havlu", "es": "Toalla", "pt": "Toalha", "fr": "Serviette", "de": "Handtuch", "it": "Asciugamano"}, "answer": "TOWEL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "With lots of sunshine", "tr": "Güneşli", "es": "Soleado", "pt": "Ensolarado", "fr": "Ensoleillé", "de": "Sonnig", "it": "Soleggiato"}, "answer": "SUNNY", "direction": "DOWN", "cluePosition": {"row": 2, "column": 3}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w06", "clues": {"en": "Number of points in a game", "tr": "Skor", "es": "Puntuación", "pt": "Placar", "fr": "Score", "de": "Punktestand", "it": "Punteggio"}, "answer": "SCORE", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w07", "clues": {"en": "Tricks that seem impossible", "tr": "Sihir", "es": "Magia", "pt": "Magia", "fr": "Magie", "de": "Magie", "it": "Magia"}, "answer": "MAGIC", "direction": "DOWN", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w08", "clues": {"en": "Long hair on a lion's neck", "tr": "Yele", "es": "Melena", "pt": "Juba", "fr": "Crinière", "de": "Mähne", "it": "Criniera"}, "answer": "MANE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w09", "clues": {"en": "Hot and wet, said of air", "tr": "Nemli", "es": "Húmedo", "pt": "Úmido", "fr": "Humide", "de": "Schwül", "it": "Umido"}, "answer": "HUMID", "direction": "DOWN", "cluePosition": {"row": 6, "column": 6}, "startPosition": {"row": 6, "column": 7}},
-    {"id": "w10", "clues": {"en": "Open your mouth wide when sleepy", "tr": "Esnemek", "es": "Bostezar", "pt": "Bocejar", "fr": "Bâiller", "de": "Gähnen", "it": "Sbadigliare"}, "picture": "🥱", "answer": "YAWN", "direction": "DOWN", "cluePosition": {"row": 7, "column": 4}, "startPosition": {"row": 7, "column": 5}},
-    {"id": "w11", "clues": {"en": "Quiet and peaceful", "tr": "Sakin", "es": "Tranquilo", "pt": "Calmo", "fr": "Calme", "de": "Ruhig", "it": "Calmo"}, "answer": "CALM", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 4}, "startPosition": {"row": 8, "column": 4}},
-    {"id": "w12", "clues": {"en": "Flat glass part of a TV", "tr": "Ekran", "es": "Pantalla", "pt": "Tela", "fr": "Écran", "de": "Bildschirm", "it": "Schermo"}, "answer": "SCREEN", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+    {"id": "w01", "clues": {"en": "This evening", "tr": "Bu gece", "es": "Esta noche", "pt": "Hoje à noite", "fr": "Ce soir", "de": "Heute Abend", "it": "Stasera"}, "answer": "TONIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You walk on it in a room", "tr": "Zemin", "es": "Suelo", "pt": "Chão", "fr": "Sol", "de": "Boden", "it": "Pavimento"}, "answer": "FLOOR", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Small bag sewn into trousers", "tr": "Cep", "es": "Bolsillo", "pt": "Bolso", "fr": "Poche", "de": "Tasche", "it": "Tasca"}, "answer": "POCKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Color of an elephant", "tr": "Gri", "es": "Gris", "pt": "Cinza", "fr": "Gris", "de": "Grau", "it": "Grigio"}, "answer": "GRAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Two people can sit on it", "tr": "İki kişilik koltuk", "es": "Asiento del salón", "pt": "Assento da sala", "fr": "Meuble du salon", "de": "Polstermöbel", "it": "Divano"}, "answer": "SOFA", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w06", "clues": {"en": "Building where things are made", "tr": "Fabrika", "es": "Fábrica", "pt": "Fábrica", "fr": "Usine", "de": "Fabrik", "it": "Fabbrica"}, "picture": "🏭", "answer": "FACTORY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w07", "clues": {"en": "Number, 16", "tr": "On altı", "es": "Dieciséis", "pt": "Dezesseis", "fr": "Seize", "de": "Sechzehn", "it": "Sedici"}, "answer": "SIXTEEN", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w08", "clues": {"en": "Make a hole in the ground", "tr": "Kazmak", "es": "Cavar", "pt": "Cavar", "fr": "Creuser", "de": "Graben", "it": "Scavare"}, "answer": "DIG", "direction": "DOWN", "cluePosition": {"row": 5, "column": 6}, "startPosition": {"row": 5, "column": 7}},
+    {"id": "w09", "clues": {"en": "Not old", "tr": "Genç", "es": "Joven", "pt": "Jovem", "fr": "Jeune", "de": "Jung", "it": "Giovane"}, "answer": "YOUNG", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}}
   ]
 }

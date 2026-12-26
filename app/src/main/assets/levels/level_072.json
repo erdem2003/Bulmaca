@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 72,
-  "difficulty": 4,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Natural skill", "tr": "Yetenek", "es": "Talento", "pt": "Talento", "fr": "Talent", "de": "Talent", "it": "Talento"}, "answer": "TALENT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "Living together in peace", "tr": "Uyum", "es": "Armonía", "pt": "Harmonia", "fr": "Harmonie", "de": "Harmonie", "it": "Armonia"}, "answer": "HARMONY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Words you send to someone", "tr": "Mesaj", "es": "Mensaje", "pt": "Mensagem", "fr": "Message", "de": "Nachricht", "it": "Messaggio"}, "answer": "MESSAGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
-    {"id": "w04", "clues": {"en": "Deep understanding", "tr": "Kavrayış", "es": "Perspicacia", "pt": "Percepção", "fr": "Perspicacité", "de": "Einsicht", "it": "Intuizione"}, "answer": "INSIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w05", "clues": {"en": "Hot in your mouth, like chili", "tr": "Acılı", "es": "Picante", "pt": "Picante", "fr": "Épicé", "de": "Scharf", "it": "Piccante"}, "picture": "🌶️", "answer": "SPICY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
-    {"id": "w06", "clues": {"en": "Long flat stick for drawing lines", "tr": "Cetvel", "es": "Regla", "pt": "Régua", "fr": "Règle", "de": "Lineal", "it": "Righello"}, "picture": "📏", "answer": "RULER", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w07", "clues": {"en": "Person who works in a school", "tr": "Öğretmen", "es": "Maestro", "pt": "Professor", "fr": "Enseignant", "de": "Lehrer", "it": "Insegnante"}, "answer": "TEACHER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Stay in one place in the air", "tr": "Havada asılı kalmak", "es": "Flotar", "pt": "Pairar", "fr": "Voltiger", "de": "Schweben", "it": "Librarsi"}, "answer": "HOVER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Where two streets meet", "tr": "Köşe", "es": "Esquina", "pt": "Esquina", "fr": "Coin", "de": "Ecke", "it": "Angolo"}, "answer": "CORNER", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}}
+    {"id": "w01", "clues": {"en": "The hottest season", "tr": "Yaz mevsimi", "es": "Verano", "pt": "Verão", "fr": "Été", "de": "Heiße Jahreszeit", "it": "Estate"}, "answer": "SUMMER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Push off the ground with your legs", "tr": "Zıplamak", "es": "Saltar", "pt": "Pular", "fr": "Sauter", "de": "Springen", "it": "Saltare"}, "answer": "JUMP", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Red or green fruit", "tr": "Elma", "es": "Manzana", "pt": "Maçã", "fr": "Pomme", "de": "Apfel", "it": "Mela"}, "picture": "🍎", "answer": "APPLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Not interesting", "tr": "Sıkıcı", "es": "Aburrido", "pt": "Chato", "fr": "Ennuyeux", "de": "Langweilig", "it": "Noioso"}, "answer": "BORING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Two of something", "tr": "Çift", "es": "Dos cosas iguales", "pt": "Dupla", "fr": "Deux choses ensemble", "de": "Zwei Stück", "it": "Due cose insieme"}, "answer": "PAIR", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 2}, "startPosition": {"row": 2, "column": 3}},
+    {"id": "w06", "clues": {"en": "High body heat when you are ill", "tr": "Ateş", "es": "Fiebre", "pt": "Febre", "fr": "Fièvre", "de": "Fieber", "it": "Febbre"}, "picture": "🤒", "answer": "FEVER", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Go on a horse or bike", "tr": "Ata binmek", "es": "Montar", "pt": "Andar a cavalo", "fr": "Monter à cheval", "de": "Reiten", "it": "Cavalcare"}, "picture": "🏇", "answer": "RIDE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w08", "clues": {"en": "Big bird, bigger than a chicken", "tr": "Hindi", "es": "Pavo", "pt": "Peru", "fr": "Dinde", "de": "Truthahn", "it": "Tacchino"}, "answer": "TURKEY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

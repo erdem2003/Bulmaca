@@ -1,19 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 17,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Ship broken on the rocks", "tr": "Enkaz", "es": "Naufragio", "pt": "Naufrágio", "fr": "Épave", "de": "Wrack", "it": "Relitto"}, "answer": "WRECK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Keep safe", "tr": "Korumak", "es": "Proteger", "pt": "Proteger", "fr": "Protéger", "de": "Schützen", "it": "Proteggere"}, "answer": "PROTECT", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Break completely", "tr": "Yıkmak", "es": "Destruir", "pt": "Destruir", "fr": "Détruire", "de": "Zerstören", "it": "Distruggere"}, "answer": "DESTROY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "Small bag sewn into trousers", "tr": "Cep", "es": "Bolsillo", "pt": "Bolso", "fr": "Poche", "de": "Tasche", "it": "Tasca"}, "answer": "POCKET", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w05", "clues": {"en": "The opposite of a friend", "tr": "Düşman", "es": "Enemigo", "pt": "Inimigo", "fr": "Ennemi", "de": "Feind", "it": "Nemico"}, "answer": "ENEMY", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w06", "clues": {"en": "You eat soup with it", "tr": "Kaşık", "es": "Cuchara", "pt": "Colher", "fr": "Cuillère", "de": "Löffel", "it": "Cucchiaio"}, "picture": "🥄", "answer": "SPOON", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w07", "clues": {"en": "Turn from ice into water", "tr": "Erimek", "es": "Derretir", "pt": "Derreter", "fr": "Fondre", "de": "Schmelzen", "it": "Sciogliersi"}, "answer": "MELT", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w08", "clues": {"en": "Going up very sharply", "tr": "Dik", "es": "Empinado", "pt": "Íngreme", "fr": "Raide", "de": "Steil", "it": "Ripido"}, "answer": "STEEP", "direction": "DOWN", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w09", "clues": {"en": "Run away from danger", "tr": "Kaçmak", "es": "Huir", "pt": "Fugir", "fr": "Fuir", "de": "Fliehen", "it": "Fuggire"}, "answer": "FLEE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w10", "clues": {"en": "With nothing inside", "tr": "Boş", "es": "Vacío", "pt": "Vazio", "fr": "Vide", "de": "Leer", "it": "Vuoto"}, "answer": "EMPTY", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 8, "column": 3}}
+    {"id": "w01", "clues": {"en": "Not different", "tr": "Aynı", "es": "Igual", "pt": "Igual", "fr": "Pareil", "de": "Gleich", "it": "Uguale"}, "answer": "SAME", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w02", "clues": {"en": "Not weak", "tr": "Güçlü", "es": "Fuerte", "pt": "Forte", "fr": "Fort", "de": "Stark", "it": "Forte"}, "answer": "STRONG", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
+    {"id": "w03", "clues": {"en": "You say it for a gift", "tr": "Teşekkürler", "es": "Gracias", "pt": "Obrigado", "fr": "Merci", "de": "Danke", "it": "Grazie"}, "answer": "THANKS", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Learns quickly", "tr": "Zeki", "es": "Listo, inteligente", "pt": "Esperto", "fr": "Malin", "de": "Schlau", "it": "Furbo"}, "answer": "CLEVER", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w05", "clues": {"en": "Not open it but shut it", "tr": "Kapatmak", "es": "Cerrar", "pt": "Fechar", "fr": "Fermer", "de": "Zumachen", "it": "Chiudere"}, "answer": "CLOSE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Loud, unpleasant sound", "tr": "Gürültü", "es": "Ruido", "pt": "Barulho", "fr": "Bruit", "de": "Lärm", "it": "Rumore"}, "answer": "NOISE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Use your eyes", "tr": "Görmek", "es": "Ver", "pt": "Ver", "fr": "Voir", "de": "Mit den Augen merken", "it": "Vedere"}, "answer": "SEE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w08", "clues": {"en": "Say it again", "tr": "Tekrar etmek", "es": "Decir otra vez", "pt": "Dizer outra vez", "fr": "Redire", "de": "Wiederholen", "it": "Dire di nuovo"}, "answer": "REPEAT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
   ]
 }

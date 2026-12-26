@@ -1,18 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 81,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Green precious stone", "tr": "Zümrüt", "es": "Esmeralda", "pt": "Esmeralda", "fr": "Émeraude", "de": "Smaragd", "it": "Smeraldo"}, "answer": "EMERALD", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w02", "clues": {"en": "Woman on her wedding day", "tr": "Gelin", "es": "Novia", "pt": "Noiva", "fr": "Mariée", "de": "Braut", "it": "Sposa"}, "picture": "👰", "answer": "BRIDE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "With no light", "tr": "Karanlık", "es": "Oscuro", "pt": "Escuro", "fr": "Sombre", "de": "Dunkel", "it": "Buio"}, "answer": "DARK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
-    {"id": "w04", "clues": {"en": "Show the way", "tr": "Rehberlik etmek", "es": "Guiar", "pt": "Guiar", "fr": "Guider", "de": "Führen", "it": "Guidare"}, "answer": "GUIDE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w05", "clues": {"en": "The only one of its kind", "tr": "Eşsiz", "es": "Único", "pt": "Único", "fr": "Unique", "de": "Einzigartig", "it": "Unico"}, "answer": "UNIQUE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 1}, "startPosition": {"row": 3, "column": 1}},
-    {"id": "w06", "clues": {"en": "White shape in scary stories", "tr": "Hayalet", "es": "Fantasma", "pt": "Fantasma", "fr": "Fantôme", "de": "Gespenst", "it": "Fantasma"}, "picture": "👻", "answer": "GHOST", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
-    {"id": "w07", "clues": {"en": "Small wooden house", "tr": "Kulübe", "es": "Cabaña", "pt": "Cabana", "fr": "Cabane", "de": "Hütte", "it": "Capanna"}, "answer": "CABIN", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w08", "clues": {"en": "Hole an animal lives in", "tr": "İn", "es": "Madriguera", "pt": "Toca", "fr": "Terrier", "de": "Bau", "it": "Tana"}, "answer": "BURROW", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Baby cat", "tr": "Yavru kedi", "es": "Gatito", "pt": "Gatinho", "fr": "Chaton", "de": "Kätzchen", "it": "Gattino"}, "answer": "KITTEN", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 2}, "startPosition": {"row": 9, "column": 2}}
+    {"id": "w01", "clues": {"en": "Tennis or football", "tr": "Futbol, tenis, yüzme", "es": "Tenis o fútbol", "pt": "Esporte", "fr": "Tennis ou foot", "de": "Tennis oder Fußball", "it": "Tennis o calcio"}, "answer": "SPORT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Get a ball in the air", "tr": "Yakalamak", "es": "Atrapar", "pt": "Pegar", "fr": "Attraper", "de": "Fangen", "it": "Prendere al volo"}, "answer": "CATCH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "Very big town", "tr": "Şehir", "es": "Ciudad", "pt": "Cidade", "fr": "Ville", "de": "Stadt", "it": "Città"}, "picture": "🏙️", "answer": "CITY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Lunch on the grass", "tr": "Piknik", "es": "Comida en el campo", "pt": "Refeição no parque", "fr": "Repas sur l'herbe", "de": "Essen im Grünen", "it": "Pranzo sul prato"}, "picture": "🧺", "answer": "PICNIC", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Nice to look at", "tr": "Güzel", "es": "Bonito", "pt": "Bonito", "fr": "Joli", "de": "Hübsch", "it": "Grazioso"}, "answer": "PRETTY", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Want to do it and start", "tr": "Denemek", "es": "Intentar", "pt": "Tentar", "fr": "Essayer", "de": "Versuchen", "it": "Provare"}, "answer": "TRY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 5, "column": 6}},
+    {"id": "w07", "clues": {"en": "Not long or tall", "tr": "Kısa", "es": "Corto", "pt": "Curto", "fr": "Court", "de": "Kurz", "it": "Corto"}, "answer": "SHORT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w08", "clues": {"en": "Fun thing in your free time", "tr": "Boş zaman uğraşı", "es": "Afición", "pt": "Passatempo", "fr": "Passe-temps", "de": "Freizeitspaß", "it": "Passatempo"}, "answer": "HOBBY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 1001,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
+  "words": [
+    {"id": "w01", "clues": {"en": "Costs little money", "tr": "Ucuz", "es": "Barato", "pt": "Barato", "fr": "Bon marché", "de": "Billig", "it": "Economico"}, "answer": "CHEAP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "What you do at night", "tr": "Uyumak", "es": "Dormir", "pt": "Dormir", "fr": "Dormir", "de": "Schlafen", "it": "Dormire"}, "answer": "SLEEP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Small grey animal with a long tail", "tr": "Fare", "es": "Ratón", "pt": "Rato", "fr": "Souris", "de": "Maus", "it": "Topo"}, "answer": "MOUSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "You wear it on your foot", "tr": "Ayakkabı", "es": "Zapato", "pt": "Sapato", "fr": "Chaussure", "de": "Schuh", "it": "Scarpa"}, "picture": "👟", "answer": "SHOE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "King of the animals", "tr": "Aslan", "es": "León", "pt": "Leão", "fr": "Roi des animaux", "de": "Löwe", "it": "Leone"}, "answer": "LION", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 2}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w06", "clues": {"en": "It gives light on a desk", "tr": "Lamba", "es": "Lámpara", "pt": "Luminária", "fr": "Lampe", "de": "Lampe", "it": "Lampada"}, "answer": "LAMP", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w07", "clues": {"en": "Red or green fruit", "tr": "Elma", "es": "Manzana", "pt": "Maçã", "fr": "Pomme", "de": "Apfel", "it": "Mela"}, "picture": "🍎", "answer": "APPLE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
+    {"id": "w08", "clues": {"en": "Feeling good", "tr": "Mutlu", "es": "Feliz", "pt": "Feliz", "fr": "Heureux", "de": "Glücklich", "it": "Felice"}, "picture": "😊", "answer": "HAPPY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
+  ]
+}

@@ -5,12 +5,11 @@
   "rows": 6,
   "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "It cuts food", "tr": "Bıçak", "es": "Cuchillo", "pt": "Faca", "fr": "Couteau", "de": "Messer", "it": "Coltello"}, "answer": "KNIFE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "You see with it", "tr": "Göz", "es": "Ojo", "pt": "Olho", "fr": "Œil", "de": "Auge", "it": "Occhio"}, "picture": "👁️", "answer": "EYE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "It carries its house", "tr": "Salyangoz", "es": "Caracol", "pt": "Caracol", "fr": "Escargot", "de": "Schnecke", "it": "Lumaca"}, "picture": "🐌", "answer": "SNAIL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 1, "column": 6}},
-    {"id": "w04", "clues": {"en": "Your father's brother", "tr": "Amca", "es": "Tío", "pt": "Tio", "fr": "Oncle", "de": "Onkel", "it": "Zio"}, "answer": "UNCLE", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
-    {"id": "w05", "clues": {"en": "Not no", "tr": "Evet", "es": "Sí", "pt": "Sim", "fr": "Oui", "de": "Ja", "it": "Sì"}, "answer": "YES", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 1, "column": 4}},
-    {"id": "w06", "clues": {"en": "Water with land around", "tr": "Göl", "es": "Lago", "pt": "Lago", "fr": "Lac", "de": "Binnengewässer", "it": "Lago"}, "answer": "LAKE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
-    {"id": "w07", "clues": {"en": "6 + 1", "tr": "6 + 1", "es": "6 + 1", "pt": "6 + 1", "fr": "6 + 1", "de": "6 + 1", "it": "6 + 1"}, "answer": "SEVEN", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}}
+    {"id": "w01", "clues": {"en": "You paint with it", "tr": "Fırça", "es": "Pincel", "pt": "Pincel", "fr": "Pinceau", "de": "Pinsel", "it": "Pennello"}, "picture": "🖌️", "answer": "BRUSH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Clothes for a girl", "tr": "Elbise", "es": "Vestido", "pt": "Vestido", "fr": "Robe", "de": "Kleid", "it": "Vestito"}, "picture": "👗", "answer": "DRESS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "You eat it with a spoon", "tr": "Çorba", "es": "Sopa", "pt": "Sopa", "fr": "Potage", "de": "Suppe", "it": "Zuppa"}, "answer": "SOUP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "You hear music and news on it", "tr": "Müzik ve haber dinlenir", "es": "Oyes música y noticias", "pt": "Toca música e notícias", "fr": "On y écoute les infos", "de": "Man hört Musik damit", "it": "Ci ascolti le notizie"}, "picture": "📻", "answer": "RADIO", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "It gives us wool", "tr": "Koyun", "es": "Oveja", "pt": "Ovelha", "fr": "Mouton", "de": "Schaf", "it": "Pecora"}, "answer": "SHEEP", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Not well", "tr": "Hasta", "es": "Enfermo", "pt": "Doente", "fr": "Malade", "de": "Krank", "it": "Malato"}, "answer": "SICK", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}}
   ]
 }

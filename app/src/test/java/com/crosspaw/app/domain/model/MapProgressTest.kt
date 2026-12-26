@@ -56,4 +56,43 @@ class MapProgressTest {
         assertEquals(2, p.record(1, 1).starsOf(1))
         assertEquals(p, p.record(5, 3))
     }
+
+    @Test
+    fun `cities are stamped, current or locked`() {
+        val progress = MapProgress(List(13) { 2 })
+        assertEquals(
+            listOf(LevelState.COMPLETED, LevelState.CURRENT, LevelState.LOCKED),
+            (0..2).map(progress::stateOfWorld),
+        )
+        assertEquals(listOf(10, 3, 0), (0..2).map(progress::completedInWorld))
+        assertEquals(listOf(20, 6, 0), (0..2).map(progress::starsOfWorld))
+        assertEquals(4, MapProgress.numberInWorld(progress.currentLevel))
+    }
+
+    @Test
+    fun `cities without levels stay locked after the tour is finished`() {
+        val done = MapProgress(List(10) { 3 }, levelCount = 10)
+        assertTrue(done.isFinished)
+        assertEquals(LevelState.COMPLETED, done.stateOfWorld(0))
+        assertEquals(LevelState.LOCKED, done.stateOfWorld(1))
+        assertEquals(LevelState.LOCKED, done.stateOf(11))
+        assertEquals(listOf(true, false), (0..1).map(done::hasLevels))
+    }
+
+    @Test
+    fun `tours find their levels`() {
+        assertEquals(Tour.A1, Tour.ofLevel(100))
+        Tour.entries.forEach {
+            assertEquals(it, Tour.ofLevel(it.levelId(1)))
+            assertEquals(LevelState.CURRENT, MapProgress(levelCount = it.levelCount).stateOf(1))
+        }
+    }
+
+    @Test
+    fun `the last city is stamped when all levels are done`() {
+        val done = MapProgress(List(MapProgress.LEVEL_COUNT) { if (it == 94) 1 else 3 })
+        assertEquals(LevelState.COMPLETED, done.stateOfWorld(MapProgress.WORLD_COUNT - 1))
+        assertEquals(95, done.nextToImprove(9))
+        assertEquals(1, done.nextToImprove(0))
+    }
 }

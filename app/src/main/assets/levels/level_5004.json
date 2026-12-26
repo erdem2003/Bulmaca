@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 5004,
+  "difficulty": 5,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Throw in many directions", "tr": "Saçmak", "es": "Esparcir", "pt": "Espalhar", "fr": "Éparpiller", "de": "Verstreuen", "it": "Spargere"}, "answer": "SCATTER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Very brave", "tr": "Yiğit", "es": "Valiente", "pt": "Valente", "fr": "Vaillant", "de": "Tapfer", "it": "Valoroso"}, "answer": "VALIANT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Accepting pain without complaint", "tr": "Acıya sessizce katlanan", "es": "Imperturbable", "pt": "Imperturbável", "fr": "Imperturbable", "de": "Unerschütterlich", "it": "Imperturbabile"}, "answer": "STOIC", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Safe place from rain or danger", "tr": "Sığınak", "es": "Refugio", "pt": "Abrigo", "fr": "Abri", "de": "Unterschlupf", "it": "Rifugio"}, "answer": "SHELTER", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w05", "clues": {"en": "Draw out an answer", "tr": "Ağzından almak", "es": "Sonsacar", "pt": "Suscitar", "fr": "Susciter", "de": "Entlocken", "it": "Suscitare"}, "answer": "ELICIT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w06", "clues": {"en": "Short and full of meaning", "tr": "Özlü", "es": "Breve y sustancioso", "pt": "Breve e expressivo", "fr": "Bref et percutant", "de": "Kurz und treffend", "it": "Breve e incisivo"}, "answer": "PITHY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w07", "clues": {"en": "Amused in a dry way", "tr": "İnce alaylı", "es": "Socarrón", "pt": "Sarcástico", "fr": "Ironique", "de": "Trocken-ironisch", "it": "Ironico"}, "answer": "WRY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w08", "clues": {"en": "Understood without words", "tr": "Sözsüz, örtük", "es": "Sin palabras", "pt": "Sem palavras", "fr": "Sous-entendu", "de": "Stillschweigend", "it": "Sottinteso"}, "answer": "TACIT", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w09", "clues": {"en": "Very high", "tr": "Yüce", "es": "Elevado", "pt": "Elevado", "fr": "Élevé", "de": "Erhaben", "it": "Elevato"}, "answer": "LOFTY", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 8, "column": 3}}
+  ]
+}

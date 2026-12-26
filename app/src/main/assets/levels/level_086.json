@@ -1,20 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 86,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Path around a planet", "tr": "Yörünge", "es": "Órbita", "pt": "Órbita", "fr": "Orbite", "de": "Umlaufbahn", "it": "Orbita"}, "answer": "ORBIT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Many cars on the road", "tr": "Trafik", "es": "Tráfico", "pt": "Trânsito", "fr": "Circulation", "de": "Verkehr", "it": "Traffico"}, "picture": "🚦", "answer": "TRAFFIC", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Being known by many people", "tr": "Şöhret", "es": "Fama", "pt": "Fama", "fr": "Célébrité", "de": "Ruhm", "it": "Fama"}, "answer": "FAME", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 1, "column": 4}},
-    {"id": "w04", "clues": {"en": "Hardest shiny stone", "tr": "Elmas", "es": "Diamante", "pt": "Diamante", "fr": "Diamant", "de": "Diamant", "it": "Diamante"}, "answer": "DIAMOND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "Small shaking of the ground", "tr": "Sarsıntı", "es": "Temblor", "pt": "Tremor", "fr": "Secousse", "de": "Beben", "it": "Scossa"}, "answer": "TREMOR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 4, "column": 2}},
-    {"id": "w06", "clues": {"en": "Reason for doing something", "tr": "Amaç", "es": "Propósito", "pt": "Propósito", "fr": "Objectif", "de": "Zweck", "it": "Scopo"}, "answer": "PURPOSE", "direction": "DOWN", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w07", "clues": {"en": "Confused", "tr": "Şaşkın", "es": "Perplejo", "pt": "Confuso", "fr": "Perplexe", "de": "Verwirrt", "it": "Perplesso"}, "picture": "🤔", "answer": "PUZZLED", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w08", "clues": {"en": "Not win", "tr": "Kaybetmek", "es": "Perder", "pt": "Perder", "fr": "Perdre", "de": "Verlieren", "it": "Perdere"}, "answer": "LOSE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w09", "clues": {"en": "Taste of a lemon", "tr": "Ekşi", "es": "Ácido", "pt": "Azedo", "fr": "Acide", "de": "Sauer", "it": "Aspro"}, "answer": "SOUR", "direction": "DOWN", "cluePosition": {"row": 7, "column": 6}, "startPosition": {"row": 8, "column": 6}},
-    {"id": "w10", "clues": {"en": "Keep going", "tr": "Israr etmek", "es": "Persistir", "pt": "Persistir", "fr": "Persister", "de": "Beharren", "it": "Persistere"}, "answer": "PERSIST", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
-    {"id": "w11", "clues": {"en": "Bring a parcel to a house", "tr": "Teslim etmek", "es": "Entregar", "pt": "Entregar", "fr": "Livrer", "de": "Liefern", "it": "Consegnare"}, "answer": "DELIVER", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 11, "column": 0}}
+    {"id": "w01", "clues": {"en": "January or May", "tr": "Ay, 30 gün", "es": "Mes", "pt": "Mês", "fr": "Mois", "de": "Monat", "it": "Mese"}, "answer": "MONTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Person in charge", "tr": "Lider", "es": "Líder", "pt": "Líder", "fr": "Chef", "de": "Anführer", "it": "Capo"}, "answer": "LEADER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Day after Thursday", "tr": "Cuma", "es": "Viernes", "pt": "Sexta-feira", "fr": "Vendredi", "de": "Freitag", "it": "Venerdì"}, "answer": "FRIDAY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "Red fruit used in salads", "tr": "Domates", "es": "Tomate", "pt": "Tomate", "fr": "Tomate", "de": "Tomate", "it": "Pomodoro"}, "answer": "TOMATO", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "Person who trains a team", "tr": "Antrenör", "es": "Entrenador", "pt": "Treinador", "fr": "Entraîneur", "de": "Trainer", "it": "Allenatore"}, "answer": "COACH", "direction": "DOWN", "cluePosition": {"row": 1, "column": 4}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w06", "clues": {"en": "Put more, plus", "tr": "Eklemek", "es": "Añadir", "pt": "Adicionar", "fr": "Ajouter", "de": "Hinzufügen", "it": "Aggiungere"}, "picture": "➕", "answer": "ADD", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "People pray there on Sunday", "tr": "Kilise", "es": "Iglesia", "pt": "Igreja", "fr": "Église", "de": "Kirche", "it": "Chiesa"}, "picture": "⛪", "answer": "CHURCH", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Use scissors", "tr": "Kesmek", "es": "Cortar", "pt": "Cortar", "fr": "Couper", "de": "Schneiden", "it": "Tagliare"}, "picture": "✂️", "answer": "CUT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 4}, "startPosition": {"row": 5, "column": 4}},
+    {"id": "w09", "clues": {"en": "You post it", "tr": "Mektup", "es": "Carta", "pt": "Carta", "fr": "Courrier", "de": "Brief", "it": "Lettera"}, "answer": "LETTER", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

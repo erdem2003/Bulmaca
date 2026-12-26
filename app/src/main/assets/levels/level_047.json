@@ -1,21 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 47,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Huge group of stars", "tr": "Galaksi", "es": "Galaxia", "pt": "Galáxia", "fr": "Galaxie", "de": "Galaxie", "it": "Galassia"}, "picture": "🌌", "answer": "GALAXY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
-    {"id": "w02", "clues": {"en": "It shows the days and months", "tr": "Takvim", "es": "Calendario", "pt": "Calendário", "fr": "Calendrier", "de": "Kalender", "it": "Calendario"}, "picture": "📅", "answer": "CALENDAR", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
-    {"id": "w03", "clues": {"en": "Soft thick cloth", "tr": "Kadife", "es": "Terciopelo", "pt": "Veludo", "fr": "Velours", "de": "Samt", "it": "Velluto"}, "answer": "VELVET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w04", "clues": {"en": "Small case for your money", "tr": "Cüzdan", "es": "Cartera", "pt": "Carteira", "fr": "Portefeuille", "de": "Geldbörse", "it": "Portafoglio"}, "answer": "WALLET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w05", "clues": {"en": "Cut wood into a shape", "tr": "Oymak", "es": "Tallar", "pt": "Esculpir", "fr": "Sculpter", "de": "Schnitzen", "it": "Intagliare"}, "answer": "CARVE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Back of your foot", "tr": "Topuk", "es": "Talón", "pt": "Calcanhar", "fr": "Talon", "de": "Ferse", "it": "Tallone"}, "answer": "HEEL", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w07", "clues": {"en": "You bite with it", "tr": "Diş", "es": "Diente", "pt": "Dente", "fr": "Dent", "de": "Zahn", "it": "Dente"}, "picture": "🦷", "answer": "TOOTH", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
-    {"id": "w08", "clues": {"en": "People watching a show", "tr": "Seyirci", "es": "Público", "pt": "Plateia", "fr": "Public", "de": "Publikum", "it": "Pubblico"}, "answer": "AUDIENCE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w09", "clues": {"en": "Flour and water before baking", "tr": "Hamur", "es": "Masa", "pt": "Massa", "fr": "Pâte", "de": "Teig", "it": "Impasto"}, "answer": "DOUGH", "direction": "DOWN", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}},
-    {"id": "w10", "clues": {"en": "Middle of your arm", "tr": "Dirsek", "es": "Codo", "pt": "Cotovelo", "fr": "Coude", "de": "Ellbogen", "it": "Gomito"}, "answer": "ELBOW", "direction": "DOWN", "cluePosition": {"row": 6, "column": 4}, "startPosition": {"row": 7, "column": 4}},
-    {"id": "w11", "clues": {"en": "Not proud of yourself", "tr": "Alçakgönüllü", "es": "Humilde", "pt": "Humilde", "fr": "Humble", "de": "Bescheiden", "it": "Umile"}, "answer": "HUMBLE", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 9, "column": 1}},
-    {"id": "w12", "clues": {"en": "Cover a present with paper", "tr": "Sarmak", "es": "Envolver", "pt": "Embrulhar", "fr": "Emballer", "de": "Einpacken", "it": "Incartare"}, "answer": "WRAP", "direction": "RIGHT", "cluePosition": {"row": 11, "column": 3}, "startPosition": {"row": 11, "column": 4}}
+    {"id": "w01", "clues": {"en": "Farm bird, also meat", "tr": "Tavuk", "es": "Pollo", "pt": "Frango", "fr": "Poulet", "de": "Huhn", "it": "Pollo"}, "picture": "🐔", "answer": "CHICKEN", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Time before night", "tr": "Akşam", "es": "Final de la tarde", "pt": "Fim da tarde", "fr": "Soir", "de": "Abend", "it": "Sera"}, "answer": "EVENING", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w03", "clues": {"en": "You send it by phone", "tr": "Mesaj", "es": "Mensaje", "pt": "Mensagem", "fr": "Texto envoyé", "de": "Nachricht", "it": "Messaggio"}, "answer": "MESSAGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w04", "clues": {"en": "Make the same again", "tr": "Aynısını yapmak", "es": "Hacer igual", "pt": "Fazer igual", "fr": "Faire pareil", "de": "Nachmachen", "it": "Fare uguale"}, "answer": "COPY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Thick white part of milk", "tr": "Krema", "es": "Nata", "pt": "Creme", "fr": "Crème", "de": "Sahne", "it": "Panna"}, "answer": "CREAM", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w06", "clues": {"en": "Time from birth on", "tr": "Hayat", "es": "Vida", "pt": "Vida", "fr": "Vie", "de": "Leben", "it": "Vita"}, "answer": "LIFE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w07", "clues": {"en": "Nervous with new people", "tr": "Utangaç", "es": "Vergonzoso", "pt": "Envergonhado", "fr": "Réservé", "de": "Scheu", "it": "Riservato"}, "answer": "SHY", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w08", "clues": {"en": "Pictures and paintings", "tr": "Sanat", "es": "Arte", "pt": "Arte", "fr": "Peinture et dessin", "de": "Kunst", "it": "Arte"}, "answer": "ART", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w09", "clues": {"en": "Answer without knowing", "tr": "Tahmin etmek", "es": "Adivinar", "pt": "Adivinhar", "fr": "Deviner", "de": "Raten", "it": "Indovinare"}, "answer": "GUESS", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}}
   ]
 }

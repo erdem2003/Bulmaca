@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "id": 90,
-  "difficulty": 5,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 10,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Very hard grey stone", "tr": "Granit", "es": "Granito", "pt": "Granito", "fr": "Granit", "de": "Granit", "it": "Granito"}, "answer": "GRANITE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Break into small bits", "tr": "Ufalanmak", "es": "Desmoronarse", "pt": "Esfarelar", "fr": "S'effriter", "de": "Zerbröckeln", "it": "Sbriciolarsi"}, "answer": "CRUMBLE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Full of light", "tr": "Parlak", "es": "Brillante", "pt": "Brilhante", "fr": "Lumineux", "de": "Hell", "it": "Luminoso"}, "answer": "BRIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
-    {"id": "w04", "clues": {"en": "Grow bigger", "tr": "Genişlemek", "es": "Expandir", "pt": "Expandir", "fr": "Agrandir", "de": "Ausdehnen", "it": "Espandere"}, "answer": "EXPAND", "direction": "DOWN", "cluePosition": {"row": 0, "column": 7}, "startPosition": {"row": 1, "column": 7}},
-    {"id": "w05", "clues": {"en": "Very small lake", "tr": "Gölet", "es": "Estanque", "pt": "Laguinho", "fr": "Étang", "de": "Teich", "it": "Stagno"}, "answer": "POND", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Big wild animal", "tr": "Canavar", "es": "Bestia", "pt": "Fera", "fr": "Bête", "de": "Bestie", "it": "Bestia"}, "answer": "BEAST", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 1}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w07", "clues": {"en": "Land at the edge of the sea", "tr": "Kıyı", "es": "Orilla", "pt": "Orla", "fr": "Rivage", "de": "Ufer", "it": "Riva"}, "answer": "SHORE", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w08", "clues": {"en": "Light that guides ships", "tr": "İşaret ateşi", "es": "Baliza", "pt": "Farol", "fr": "Balise", "de": "Leuchtfeuer", "it": "Faro"}, "answer": "BEACON", "direction": "DOWN", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
-    {"id": "w09", "clues": {"en": "Stay until something happens", "tr": "Beklemek", "es": "Aguardar", "pt": "Aguardar", "fr": "Attendre", "de": "Warten", "it": "Aspettare"}, "answer": "WAIT", "direction": "DOWN", "cluePosition": {"row": 7, "column": 5}, "startPosition": {"row": 7, "column": 6}},
-    {"id": "w10", "clues": {"en": "Colored lights in the polar sky", "tr": "Kutup ışıkları", "es": "Aurora", "pt": "Aurora", "fr": "Aurore", "de": "Polarlicht", "it": "Aurora"}, "answer": "AURORA", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}},
-    {"id": "w11", "clues": {"en": "Gather things as a hobby", "tr": "Biriktirmek", "es": "Coleccionar", "pt": "Colecionar", "fr": "Collectionner", "de": "Sammeln", "it": "Collezionare"}, "answer": "COLLECT", "direction": "RIGHT", "cluePosition": {"row": 9, "column": 0}, "startPosition": {"row": 10, "column": 0}}
+    {"id": "w01", "clues": {"en": "With no other people", "tr": "Yalnız, tek başına", "es": "Solo", "pt": "Sozinho", "fr": "Seul", "de": "Allein", "it": "Da solo"}, "answer": "ALONE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
+    {"id": "w02", "clues": {"en": "High, like a giraffe", "tr": "Uzun boylu", "es": "Alto", "pt": "Alto", "fr": "Grand", "de": "Groß", "it": "Alto"}, "answer": "TALL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Every time", "tr": "Her zaman", "es": "Siempre", "pt": "Sempre", "fr": "Toujours", "de": "Immer", "it": "Sempre"}, "answer": "ALWAYS", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Number, 20", "tr": "Yirmi", "es": "Veinte", "pt": "Vinte", "fr": "Vingt", "de": "Zwanzig", "it": "Venti"}, "answer": "TWENTY", "direction": "DOWN", "cluePosition": {"row": 1, "column": 7}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w05", "clues": {"en": "Sad to be without friends", "tr": "Yalnız (üzgün)", "es": "Solitario", "pt": "Solitário", "fr": "Solitaire", "de": "Einsam", "it": "Solitario"}, "answer": "LONELY", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Twelve months", "tr": "Yıl", "es": "Año", "pt": "Ano", "fr": "Année", "de": "Jahr", "it": "Anno"}, "answer": "YEAR", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "Lesson with numbers", "tr": "Sayılar dersi", "es": "Clase de números", "pt": "Aula de números", "fr": "Cours avec des nombres", "de": "Fach mit Zahlen", "it": "Lezione con i numeri"}, "picture": "🧮", "answer": "MATH", "direction": "DOWN", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Come with something", "tr": "Getirmek", "es": "Traer", "pt": "Trazer", "fr": "Apporter", "de": "Mitnehmen, holen", "it": "Portare"}, "answer": "BRING", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "It grows on your head", "tr": "Saç", "es": "Pelo", "pt": "Cabelo", "fr": "Cheveux", "de": "Haare", "it": "Capelli"}, "answer": "HAIR", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
+    {"id": "w10", "clues": {"en": "You think with it", "tr": "Beyin", "es": "Cerebro", "pt": "Cérebro", "fr": "Cerveau", "de": "Gehirn", "it": "Cervello"}, "picture": "🧠", "answer": "BRAIN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w11", "clues": {"en": "Make different", "tr": "Değiştirmek", "es": "Cambiar", "pt": "Mudar", "fr": "Changer", "de": "Ändern", "it": "Cambiare"}, "answer": "CHANGE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}}
   ]
 }

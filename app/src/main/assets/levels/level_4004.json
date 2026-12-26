@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 4004,
+  "difficulty": 4,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Quick and energetic", "tr": "Tempolu", "es": "Enérgico", "pt": "Enérgico", "fr": "Alerte", "de": "Flott", "it": "Svelto"}, "answer": "BRISK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Pirates look for it", "tr": "Hazine", "es": "Tesoro", "pt": "Tesouro", "fr": "Trésor", "de": "Schatz", "it": "Tesoro"}, "picture": "💰", "answer": "TREASURE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Exactly right", "tr": "Kesin", "es": "Preciso", "pt": "Preciso", "fr": "Précis", "de": "Genau", "it": "Preciso"}, "answer": "ACCURATE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Wanting what others have", "tr": "Kıskanç", "es": "Celoso", "pt": "Ciumento", "fr": "Jaloux", "de": "Eifersüchtig", "it": "Geloso"}, "answer": "JEALOUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w05", "clues": {"en": "Friend who helps you in a fight", "tr": "Müttefik", "es": "Aliado", "pt": "Aliado", "fr": "Allié", "de": "Verbündeter", "it": "Alleato"}, "answer": "ALLY", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Move on hands and knees", "tr": "Emeklemek", "es": "Gatear", "pt": "Engatinhar", "fr": "Ramper", "de": "Krabbeln", "it": "Gattonare"}, "answer": "CRAWL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 2}, "startPosition": {"row": 3, "column": 3}},
+    {"id": "w07", "clues": {"en": "Very deep place in the sea", "tr": "Dipsiz derinlik", "es": "Abismo", "pt": "Abismo", "fr": "Abîme", "de": "Abgrund", "it": "Abisso"}, "answer": "ABYSS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}},
+    {"id": "w08", "clues": {"en": "Narrow crack in a rock", "tr": "Yarık", "es": "Hendidura", "pt": "Fenda", "fr": "Crevasse", "de": "Spalte", "it": "Fessura"}, "answer": "CREVICE", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 8, "column": 1}}
+  ]
+}

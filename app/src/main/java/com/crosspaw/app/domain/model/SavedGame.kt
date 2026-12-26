@@ -10,7 +10,9 @@ data class SavedBoard(
 
 /** Everything the player keeps between launches. */
 data class SavedGame(
-    val progress: MapProgress = MapProgress(),
+    val tours: Map<Tour, MapProgress> = Tour.entries.associateWith { MapProgress(levelCount = it.levelCount) },
+    /** The tour the player looked at last. */
+    val selected: Tour = Tour.A1,
     val hints: Int = STARTING_HINTS,
     val board: SavedBoard? = null,
 ) {

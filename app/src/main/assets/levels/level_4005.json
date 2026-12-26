@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 4005,
+  "difficulty": 4,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Blow it to make a high sound", "tr": "Düdük", "es": "Silbato", "pt": "Apito", "fr": "Sifflet", "de": "Pfeife", "it": "Fischietto"}, "answer": "WHISTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Break into many pieces", "tr": "Paramparça olmak", "es": "Romperse", "pt": "Estilhaçar", "fr": "Éclater", "de": "Zersplittern", "it": "Frantumarsi"}, "answer": "SHATTER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Strong, not easy to break", "tr": "Sağlam", "es": "Robusto", "pt": "Robusto", "fr": "Robuste", "de": "Stabil", "it": "Robusto"}, "answer": "STURDY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Eat very hungrily", "tr": "Silip süpürmek", "es": "Devorar", "pt": "Devorar", "fr": "Dévorer", "de": "Verschlingen", "it": "Divorare"}, "answer": "DEVOUR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "Sudden rush forward", "tr": "Kabarma", "es": "Oleada", "pt": "Surto", "fr": "Déferlement", "de": "Woge", "it": "Ondata"}, "answer": "SURGE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 7}, "startPosition": {"row": 3, "column": 7}},
+    {"id": "w06", "clues": {"en": "Not joking", "tr": "Ciddi", "es": "Serio", "pt": "Sério", "fr": "Sérieux", "de": "Ernst", "it": "Serio"}, "answer": "SERIOUS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Soft earth for making pots", "tr": "Kil", "es": "Arcilla", "pt": "Argila", "fr": "Argile", "de": "Ton", "it": "Argilla"}, "answer": "CLAY", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Deep narrow valley", "tr": "Sarp vadi", "es": "Barranco", "pt": "Ravina", "fr": "Ravin", "de": "Schlucht", "it": "Burrone"}, "answer": "RAVINE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
+  ]
+}

@@ -1,20 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 94,
-  "difficulty": 4,
-  "rows": 11,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Paper you need to get on a train", "tr": "Bilet", "es": "Billete", "pt": "Bilhete", "fr": "Billet", "de": "Fahrkarte", "it": "Biglietto"}, "picture": "🎫", "answer": "TICKET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Very large", "tr": "Muazzam", "es": "Inmenso", "pt": "Imenso", "fr": "Immense", "de": "Ungeheuer", "it": "Immenso"}, "answer": "IMMENSE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
-    {"id": "w03", "clues": {"en": "Like a king or a queen", "tr": "Haşmetli", "es": "Regio", "pt": "Régio", "fr": "Majestueux", "de": "Majestätisch", "it": "Regale"}, "answer": "REGAL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
-    {"id": "w04", "clues": {"en": "It shines at night", "tr": "Yıldız", "es": "Estrella", "pt": "Estrela", "fr": "Étoile", "de": "Stern", "it": "Stella"}, "picture": "⭐", "answer": "STAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Violent storm", "tr": "Kasırga", "es": "Tempestad", "pt": "Tormenta", "fr": "Tourmente", "de": "Unwetter", "it": "Burrasca"}, "answer": "TEMPEST", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w06", "clues": {"en": "Start a small fire", "tr": "Tutuşturmak", "es": "Encender", "pt": "Acender", "fr": "Allumer", "de": "Entfachen", "it": "Accendere"}, "answer": "KINDLE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 4, "column": 1}},
-    {"id": "w07", "clues": {"en": "Full of clouds", "tr": "Bulutlu", "es": "Nublado", "pt": "Nublado", "fr": "Nuageux", "de": "Bewölkt", "it": "Nuvoloso"}, "picture": "☁️", "answer": "CLOUDY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 7}, "startPosition": {"row": 5, "column": 7}},
-    {"id": "w08", "clues": {"en": "Turn the wheel of a car", "tr": "Yönlendirmek", "es": "Conducir", "pt": "Conduzir", "fr": "Diriger", "de": "Lenken", "it": "Sterzare"}, "answer": "STEER", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w09", "clues": {"en": "Person you compete with", "tr": "Rakip", "es": "Rival", "pt": "Rival", "fr": "Rival", "de": "Rivale", "it": "Rivale"}, "answer": "RIVAL", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
-    {"id": "w10", "clues": {"en": "Part of a shirt for your arm", "tr": "Elbise kolu", "es": "Manga", "pt": "Manga", "fr": "Manche", "de": "Ärmel", "it": "Manica"}, "answer": "SLEEVE", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 8, "column": 0}},
-    {"id": "w11", "clues": {"en": "Saying sorry", "tr": "Özür", "es": "Disculpa", "pt": "Desculpa", "fr": "Excuse", "de": "Entschuldigung", "it": "Scuse"}, "answer": "APOLOGY", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 0}, "startPosition": {"row": 10, "column": 1}}
+    {"id": "w01", "clues": {"en": "You hit it to make music", "tr": "Davul", "es": "Tambor", "pt": "Tambor", "fr": "Tambour", "de": "Trommel", "it": "Tamburo"}, "picture": "🥁", "answer": "DRUM", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Person you like and trust", "tr": "Arkadaş", "es": "Amigo", "pt": "Amigo", "fr": "Ami", "de": "Freund", "it": "Amico"}, "answer": "FRIEND", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Big furry forest animal", "tr": "Ayı", "es": "Oso", "pt": "Urso", "fr": "Ours", "de": "Großes Tier, liebt Honig", "it": "Orso"}, "picture": "🐻", "answer": "BEAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Person who drives a car", "tr": "Şoför", "es": "Conductor", "pt": "Motorista", "fr": "Conducteur", "de": "Fahrer", "it": "Autista"}, "answer": "DRIVER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 1, "column": 5}},
+    {"id": "w05", "clues": {"en": "Full of light", "tr": "Parlak", "es": "Brillante", "pt": "Brilhante", "fr": "Lumineux", "de": "Hell", "it": "Luminoso"}, "answer": "BRIGHT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w06", "clues": {"en": "Early part of the day", "tr": "Sabah", "es": "Mañana", "pt": "Manhã", "fr": "Matin", "de": "Morgen", "it": "Mattina"}, "answer": "MORNING", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Pet that says meow", "tr": "Kedi", "es": "Gato", "pt": "Gato", "fr": "Chat", "de": "Katze", "it": "Gatto"}, "picture": "🐱", "answer": "CAT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 1}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w08", "clues": {"en": "Right, no mistakes", "tr": "Doğru", "es": "Sin errores", "pt": "Sem erros", "fr": "Juste, sans erreur", "de": "Richtig", "it": "Giusto"}, "answer": "CORRECT", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "Yellow car you pay for", "tr": "Ücretli sarı araba", "es": "Coche con conductor", "pt": "Carro com motorista", "fr": "Voiture avec chauffeur", "de": "Auto mit Fahrer", "it": "Auto con autista"}, "answer": "TAXI", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 0}, "startPosition": {"row": 7, "column": 1}}
   ]
 }

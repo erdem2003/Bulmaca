@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": 1010,
+  "difficulty": 1,
+  "rows": 10,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Warm wool top", "tr": "Kazak", "es": "Suéter", "pt": "Suéter", "fr": "Pull", "de": "Pullover", "it": "Maglione"}, "answer": "SWEATER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Color of snow", "tr": "Beyaz", "es": "Blanco", "pt": "Branco", "fr": "Blanc", "de": "Weiß", "it": "Bianco"}, "answer": "WHITE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Your dad", "tr": "Baba", "es": "Padre", "pt": "Pai", "fr": "Père", "de": "Vater", "it": "Padre"}, "answer": "FATHER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "You post it", "tr": "Mektup", "es": "Carta", "pt": "Carta", "fr": "Courrier", "de": "Brief", "it": "Lettera"}, "answer": "LETTER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w05", "clues": {"en": "It lives in water", "tr": "Balık", "es": "Pez", "pt": "Peixe", "fr": "Poisson", "de": "Fisch", "it": "Pesce"}, "picture": "🐟", "answer": "FISH", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Warm cover for your bed", "tr": "Battaniye", "es": "Manta", "pt": "Cobertor", "fr": "Couverture", "de": "Decke", "it": "Coperta"}, "answer": "BLANKET", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 2, "column": 7}},
+    {"id": "w07", "clues": {"en": "Big furry forest animal", "tr": "Ayı", "es": "Oso", "pt": "Urso", "fr": "Ours", "de": "Großes Tier, liebt Honig", "it": "Orso"}, "picture": "🐻", "answer": "BEAR", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w08", "clues": {"en": "Very cross", "tr": "Kızgın", "es": "Enfadado", "pt": "Bravo", "fr": "Fâché", "de": "Wütend", "it": "Arrabbiato"}, "picture": "😠", "answer": "ANGRY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 5, "column": 2}},
+    {"id": "w09", "clues": {"en": "Move very fast", "tr": "Koşmak", "es": "Correr", "pt": "Correr", "fr": "Courir", "de": "Rennen", "it": "Correre"}, "answer": "RUN", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w10", "clues": {"en": "Between head and shoulders", "tr": "Boyun", "es": "Cuello", "pt": "Pescoço", "fr": "Cou", "de": "Hals", "it": "Collo"}, "answer": "NECK", "direction": "DOWN", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 6, "column": 4}},
+    {"id": "w11", "clues": {"en": "It flies into space", "tr": "Roket", "es": "Cohete", "pt": "Foguete", "fr": "Fusée", "de": "Rakete", "it": "Razzo"}, "answer": "ROCKET", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 1}, "startPosition": {"row": 8, "column": 2}}
+  ]
+}

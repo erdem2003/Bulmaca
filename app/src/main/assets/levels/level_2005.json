@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": 2005,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Person you do not know", "tr": "Yabancı", "es": "Desconocido", "pt": "Desconhecido", "fr": "Inconnu", "de": "Fremder", "it": "Sconosciuto"}, "answer": "STRANGER", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w02", "clues": {"en": "Go to other places", "tr": "Seyahat etmek", "es": "Viajar", "pt": "Viajar", "fr": "Voyager", "de": "Reisen", "it": "Viaggiare"}, "answer": "TRAVEL", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w03", "clues": {"en": "Colorful bird that can talk", "tr": "Papağan", "es": "Loro", "pt": "Papagaio", "fr": "Perroquet", "de": "Papagei", "it": "Pappagallo"}, "picture": "🦜", "answer": "PARROT", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Green fruit shaped like a bell", "tr": "Armut", "es": "Pera", "pt": "Pera", "fr": "Poire", "de": "Birne", "it": "Pera"}, "picture": "🍐", "answer": "PEAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "You bake bread in it", "tr": "Fırın", "es": "Horno", "pt": "Forno", "fr": "Four", "de": "Ofen", "it": "Forno"}, "answer": "OVEN", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "You dry yourself with it", "tr": "Havlu", "es": "Toalla", "pt": "Toalha", "fr": "Serviette", "de": "Handtuch", "it": "Asciugamano"}, "answer": "TOWEL", "direction": "DOWN", "cluePosition": {"row": 2, "column": 7}, "startPosition": {"row": 3, "column": 7}},
+    {"id": "w07", "clues": {"en": "Place where planes land", "tr": "Havalimanı", "es": "Aeropuerto", "pt": "Aeroporto", "fr": "Aéroport", "de": "Flughafen", "it": "Aeroporto"}, "answer": "AIRPORT", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w08", "clues": {"en": "Insect with a hard shiny back", "tr": "Böcek", "es": "Escarabajo", "pt": "Besouro", "fr": "Scarabée", "de": "Käfer", "it": "Scarabeo"}, "answer": "BEETLE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}}
+  ]
+}

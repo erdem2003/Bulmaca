@@ -1,19 +1,18 @@
 {
   "schemaVersion": 2,
   "id": 56,
-  "difficulty": 4,
-  "rows": 12,
+  "difficulty": 2,
+  "rows": 8,
   "columns": 8,
   "words": [
-    {"id": "w01", "clues": {"en": "Outside top layer", "tr": "Yüzey", "es": "Superficie", "pt": "Superfície", "fr": "Surface", "de": "Oberfläche", "it": "Superficie"}, "answer": "SURFACE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w02", "clues": {"en": "Wild and dangerous", "tr": "Vahşi", "es": "Feroz", "pt": "Feroz", "fr": "Féroce", "de": "Wild", "it": "Feroce"}, "answer": "FIERCE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "Sentence that asks something", "tr": "Soru", "es": "Pregunta", "pt": "Pergunta", "fr": "Question", "de": "Frage", "it": "Domanda"}, "picture": "❓", "answer": "QUESTION", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "Not joking", "tr": "Ciddi", "es": "Serio", "pt": "Sério", "fr": "Sérieux", "de": "Ernst", "it": "Serio"}, "answer": "SERIOUS", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Moving forward", "tr": "İlerleme", "es": "Progreso", "pt": "Progresso", "fr": "Progrès", "de": "Fortschritt", "it": "Progresso"}, "answer": "PROGRESS", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Small sign pinned on your shirt", "tr": "Rozet", "es": "Insignia", "pt": "Crachá", "fr": "Badge", "de": "Abzeichen", "it": "Distintivo"}, "answer": "BADGE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w07", "clues": {"en": "Black and white bird that cannot fly", "tr": "Penguen", "es": "Pingüino", "pt": "Pinguim", "fr": "Pingouin", "de": "Pinguin", "it": "Pinguino"}, "picture": "🐧", "answer": "PENGUIN", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
-    {"id": "w08", "clues": {"en": "You invite them home", "tr": "Misafir", "es": "Invitado", "pt": "Convidado", "fr": "Invité", "de": "Gast", "it": "Ospite"}, "answer": "GUEST", "direction": "DOWN", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w09", "clues": {"en": "School work you do at home", "tr": "Ödev", "es": "Deberes", "pt": "Lição de casa", "fr": "Devoirs", "de": "Hausaufgaben", "it": "Compiti"}, "answer": "HOMEWORK", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
-    {"id": "w10", "clues": {"en": "You boil water in it", "tr": "Çaydanlık", "es": "Hervidor", "pt": "Chaleira", "fr": "Bouilloire", "de": "Wasserkocher", "it": "Bollitore"}, "answer": "KETTLE", "direction": "RIGHT", "cluePosition": {"row": 10, "column": 1}, "startPosition": {"row": 11, "column": 1}}
+    {"id": "w01", "clues": {"en": "Seat in the bathroom", "tr": "Tuvalet", "es": "Inodoro", "pt": "Vaso sanitário", "fr": "Les WC", "de": "Klo", "it": "Gabinetto"}, "picture": "🚽", "answer": "TOILET", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "Give all your attention", "tr": "Odaklanmak", "es": "Concentrarse", "pt": "Concentrar-se", "fr": "Se concentrer", "de": "Sich konzentrieren", "it": "Concentrarsi"}, "answer": "FOCUS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Green place in the city", "tr": "Şehirde yeşil alan", "es": "Lugar verde en la ciudad", "pt": "Lugar verde na cidade", "fr": "Lieu vert en ville", "de": "Grüner Ort in der Stadt", "it": "Zona verde in città"}, "picture": "🏞️", "answer": "PARK", "direction": "DOWN", "cluePosition": {"row": 0, "column": 4}, "startPosition": {"row": 0, "column": 5}},
+    {"id": "w04", "clues": {"en": "Ball game with goals", "tr": "Amerika'da futbol", "es": "Fútbol, en EE. UU.", "pt": "Futebol, nos EUA", "fr": "Foot, aux États-Unis", "de": "Fußball in den USA", "it": "Calcio, negli USA"}, "answer": "SOCCER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "You drink water from it", "tr": "Bardak", "es": "Vaso", "pt": "Copo", "fr": "Verre", "de": "Trinkglas", "it": "Bicchiere"}, "answer": "GLASS", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w06", "clues": {"en": "Make music with your voice", "tr": "Şarkı söylemek", "es": "Cantar", "pt": "Cantar", "fr": "Chanter", "de": "Singen", "it": "Cantare"}, "answer": "SING", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w07", "clues": {"en": "Move quickly up and down", "tr": "Sallamak", "es": "Agitar", "pt": "Sacudir", "fr": "Secouer", "de": "Schütteln", "it": "Scuotere"}, "answer": "SHAKE", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 3, "column": 7}},
+    {"id": "w08", "clues": {"en": "Small city", "tr": "Kasaba", "es": "Pueblo", "pt": "Cidade pequena", "fr": "Petite ville", "de": "Kleine Stadt", "it": "Cittadina"}, "answer": "TOWN", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 6, "column": 1}},
+    {"id": "w09", "clues": {"en": "Chess or football", "tr": "Oyun", "es": "Juego", "pt": "Jogo", "fr": "Jeu", "de": "Spiel", "it": "Gioco"}, "picture": "🎮", "answer": "GAME", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 3}, "startPosition": {"row": 7, "column": 4}}
   ]
 }

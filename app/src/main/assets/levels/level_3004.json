@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 3004,
+  "difficulty": 3,
+  "rows": 9,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Take quickly", "tr": "Kapmak", "es": "Arrebatar", "pt": "Arrebatar", "fr": "Arracher", "de": "Schnappen", "it": "Strappare"}, "answer": "SNATCH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Family member who lived long ago", "tr": "Ata", "es": "Antepasado", "pt": "Antepassado", "fr": "Ancêtre", "de": "Vorfahr", "it": "Antenato"}, "answer": "ANCESTOR", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "You can trust it", "tr": "Güvenilir", "es": "Fiable", "pt": "Confiável", "fr": "Fiable", "de": "Zuverlässig", "it": "Affidabile"}, "answer": "RELIABLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "Great happiness", "tr": "Neşe", "es": "Alegría", "pt": "Alegria", "fr": "Joie", "de": "Glück", "it": "Gioia"}, "answer": "JOY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Steps between floors", "tr": "Basamaklar", "es": "Escaleras", "pt": "Escada", "fr": "Escalier", "de": "Treppe", "it": "Scale"}, "answer": "STAIRS", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w06", "clues": {"en": "Spring, summer, autumn or winter", "tr": "Mevsim", "es": "Temporada", "pt": "Temporada", "fr": "Saison", "de": "Jahreszeit", "it": "Stagione"}, "answer": "SEASON", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w07", "clues": {"en": "Old and bad, said of food", "tr": "Çürük", "es": "Podrido", "pt": "Podre", "fr": "Pourri", "de": "Faul", "it": "Marcio"}, "answer": "ROTTEN", "direction": "DOWN", "cluePosition": {"row": 3, "column": 6}, "startPosition": {"row": 3, "column": 7}},
+    {"id": "w08", "clues": {"en": "Talk proudly about yourself", "tr": "Övünmek", "es": "Presumir", "pt": "Gabar-se", "fr": "Se vanter", "de": "Prahlen", "it": "Vantarsi"}, "answer": "BOAST", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 2}, "startPosition": {"row": 5, "column": 3}},
+    {"id": "w09", "clues": {"en": "Far away from towns", "tr": "Uzak", "es": "Remoto", "pt": "Remoto", "fr": "Isolé", "de": "Abgelegen", "it": "Remoto"}, "answer": "REMOTE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 7, "column": 2}}
+  ]
+}

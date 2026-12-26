@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 1008,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "It has eight legs", "tr": "Örümcek", "es": "Araña", "pt": "Aranha", "fr": "Araignée", "de": "Spinne", "it": "Ragno"}, "answer": "SPIDER", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "You see with it", "tr": "Göz", "es": "Ojo", "pt": "Olho", "fr": "Œil", "de": "Auge", "it": "Occhio"}, "picture": "👁️", "answer": "EYE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
+    {"id": "w03", "clues": {"en": "Person who helps sick people", "tr": "Doktor", "es": "Médico", "pt": "Médico", "fr": "Médecin", "de": "Arzt", "it": "Medico"}, "answer": "DOCTOR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
+    {"id": "w04", "clues": {"en": "A girl in your family", "tr": "Kız kardeş", "es": "Hermana", "pt": "Irmã", "fr": "Sœur", "de": "Schwester", "it": "Sorella"}, "answer": "SISTER", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 2, "column": 0}},
+    {"id": "w05", "clues": {"en": "Paper you need to get on a train", "tr": "Bilet", "es": "Billete", "pt": "Bilhete", "fr": "Billet", "de": "Fahrkarte", "it": "Biglietto"}, "answer": "TICKET", "direction": "DOWN", "cluePosition": {"row": 1, "column": 3}, "startPosition": {"row": 2, "column": 3}},
+    {"id": "w06", "clues": {"en": "You write and draw with it", "tr": "Kurşun kalem", "es": "Lápiz", "pt": "Lápis", "fr": "Crayon", "de": "Bleistift", "it": "Matita"}, "picture": "✏️", "answer": "PENCIL", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 4, "column": 0}},
+    {"id": "w07", "clues": {"en": "Not right", "tr": "Sağın zıttı", "es": "Izquierda", "pt": "Esquerda", "fr": "Gauche", "de": "Links", "it": "Sinistra"}, "answer": "LEFT", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 4, "column": 5}},
+    {"id": "w08", "clues": {"en": "You hear with it", "tr": "Kulak", "es": "Oreja", "pt": "Orelha", "fr": "Oreille", "de": "Ohr", "it": "Orecchio"}, "picture": "👂", "answer": "EAR", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 4}, "startPosition": {"row": 5, "column": 5}},
+    {"id": "w09", "clues": {"en": "Vegetable you make chips from", "tr": "Patates", "es": "Patata", "pt": "Batata", "fr": "Pomme de terre", "de": "Kartoffel", "it": "Patata"}, "answer": "POTATO", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}}
+  ]
+}

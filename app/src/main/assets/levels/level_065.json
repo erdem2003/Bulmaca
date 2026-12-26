@@ -1,20 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 65,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 2,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "Person who saw what happened", "tr": "Tanık", "es": "Testigo", "pt": "Testemunha", "fr": "Témoin", "de": "Zeuge", "it": "Testimone"}, "answer": "WITNESS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "Animal with a very long neck", "tr": "Zürafa", "es": "Jirafa", "pt": "Girafa", "fr": "Girafe", "de": "Giraffe", "it": "Giraffa"}, "answer": "GIRAFFE", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w03", "clues": {"en": "Glass pot for jam", "tr": "Kavanoz", "es": "Tarro", "pt": "Pote", "fr": "Bocal", "de": "Einmachglas", "it": "Barattolo"}, "answer": "JAR", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w04", "clues": {"en": "Not ill, in good shape", "tr": "Sağlıklı", "es": "Sano", "pt": "Saudável", "fr": "Sain", "de": "Gesund", "it": "Sano"}, "answer": "HEALTHY", "direction": "DOWN", "cluePosition": {"row": 0, "column": 6}, "startPosition": {"row": 0, "column": 7}},
-    {"id": "w05", "clues": {"en": "Make curved", "tr": "Bükmek", "es": "Curvar", "pt": "Curvar", "fr": "Courber", "de": "Biegen", "it": "Curvare"}, "answer": "BEND", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
-    {"id": "w06", "clues": {"en": "Taste of sugar", "tr": "Şekerli", "es": "Dulce", "pt": "Doce", "fr": "Sucré", "de": "Süß", "it": "Dolce"}, "answer": "SWEET", "direction": "DOWN", "cluePosition": {"row": 3, "column": 4}, "startPosition": {"row": 3, "column": 5}},
-    {"id": "w07", "clues": {"en": "It makes your body strong", "tr": "Kas", "es": "Músculo", "pt": "Músculo", "fr": "Muscle", "de": "Muskel", "it": "Muscolo"}, "answer": "MUSCLE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
-    {"id": "w08", "clues": {"en": "Farm bird that lays eggs", "tr": "Tavuk", "es": "Gallina", "pt": "Galinha", "fr": "Poule", "de": "Huhn", "it": "Gallina"}, "picture": "🐔", "answer": "HEN", "direction": "DOWN", "cluePosition": {"row": 6, "column": 1}, "startPosition": {"row": 7, "column": 1}},
-    {"id": "w09", "clues": {"en": "Very big town", "tr": "Şehir", "es": "Ciudad", "pt": "Cidade", "fr": "Ville", "de": "Stadt", "it": "Città"}, "picture": "🏙️", "answer": "CITY", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 3}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w10", "clues": {"en": "Farm animal, gives milk", "tr": "İnek", "es": "Vaca", "pt": "Vaca", "fr": "Vache", "de": "Kuh", "it": "Mucca"}, "picture": "🐄", "answer": "COW", "direction": "DOWN", "cluePosition": {"row": 7, "column": 2}, "startPosition": {"row": 7, "column": 3}},
-    {"id": "w11", "clues": {"en": "It follows a question", "tr": "Cevap", "es": "Respuesta", "pt": "Resposta", "fr": "Réponse", "de": "Antwort", "it": "Risposta"}, "answer": "ANSWER", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}}
+    {"id": "w01", "clues": {"en": "English is one", "tr": "Dil, lisan", "es": "Idioma", "pt": "Idioma", "fr": "Langue", "de": "Sprache", "it": "Lingua"}, "answer": "LANGUAGE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Hold and take somewhere", "tr": "Taşımak", "es": "Llevar", "pt": "Carregar", "fr": "Porter", "de": "Tragen", "it": "Portare"}, "answer": "CARRY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Daughter of a king", "tr": "Prenses", "es": "Hija del rey", "pt": "Filha do rei", "fr": "Fille du roi", "de": "Königstochter", "it": "Figlia del re"}, "answer": "PRINCESS", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w04", "clues": {"en": "You say it when you meet", "tr": "Merhaba", "es": "Hola", "pt": "Olá", "fr": "Bonjour", "de": "Guten Tag", "it": "Ciao"}, "picture": "👋", "answer": "HELLO", "direction": "DOWN", "cluePosition": {"row": 1, "column": 5}, "startPosition": {"row": 2, "column": 5}},
+    {"id": "w05", "clues": {"en": "Sweet food for a birthday", "tr": "Pasta", "es": "Pastel", "pt": "Bolo", "fr": "Gâteau", "de": "Torte", "it": "Torta"}, "picture": "🎂", "answer": "CAKE", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w06", "clues": {"en": "Phone somebody", "tr": "Telefon etmek", "es": "Llamar", "pt": "Ligar", "fr": "Appeler", "de": "Anrufen", "it": "Chiamare"}, "answer": "CALL", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
+    {"id": "w07", "clues": {"en": "What happened today, on TV", "tr": "Haberler", "es": "Noticias", "pt": "Notícias", "fr": "Actualités", "de": "Nachrichten", "it": "Notizie"}, "picture": "📰", "answer": "NEWS", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}},
+    {"id": "w08", "clues": {"en": "Let somebody see", "tr": "Göstermek", "es": "Mostrar", "pt": "Mostrar", "fr": "Montrer", "de": "Zeigen", "it": "Mostrare"}, "answer": "SHOW", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 2}, "startPosition": {"row": 6, "column": 3}}
   ]
 }

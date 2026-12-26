@@ -1,21 +1,17 @@
 {
   "schemaVersion": 2,
   "id": 10,
-  "difficulty": 3,
-  "rows": 10,
-  "columns": 8,
+  "difficulty": 1,
+  "rows": 8,
+  "columns": 7,
   "words": [
-    {"id": "w01", "clues": {"en": "You wash hands with it", "tr": "Sabun", "es": "Jabón", "pt": "Sabão", "fr": "Savon", "de": "Seife", "it": "Sapone"}, "picture": "🧼", "answer": "SOAP", "direction": "DOWN", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 0, "column": 2}},
-    {"id": "w02", "clues": {"en": "The opposite of a lie", "tr": "Gerçek (yalan değil)", "es": "Verdad", "pt": "Verdade", "fr": "Vérité", "de": "Wahrheit", "it": "Verità"}, "answer": "TRUTH", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 0, "column": 4}},
-    {"id": "w03", "clues": {"en": "The opposite of war", "tr": "Barış", "es": "Paz", "pt": "Paz", "fr": "Paix", "de": "Frieden", "it": "Pace"}, "answer": "PEACE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
-    {"id": "w04", "clues": {"en": "A long trip", "tr": "Yolculuk", "es": "Viaje largo", "pt": "Viagem longa", "fr": "Long voyage", "de": "Lange Reise", "it": "Lungo viaggio"}, "answer": "JOURNEY", "direction": "RIGHT", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
-    {"id": "w05", "clues": {"en": "Takes what is not theirs", "tr": "Hırsız", "es": "Ladrón", "pt": "Ladrão", "fr": "Voleur", "de": "Dieb", "it": "Ladro"}, "answer": "THIEF", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 3}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w06", "clues": {"en": "A new thought", "tr": "Fikir", "es": "Ocurrencia", "pt": "Pensamento novo", "fr": "Pensée nouvelle", "de": "Einfall", "it": "Pensiero nuovo"}, "answer": "IDEA", "direction": "DOWN", "cluePosition": {"row": 3, "column": 5}, "startPosition": {"row": 4, "column": 5}},
-    {"id": "w07", "clues": {"en": "Not remember", "tr": "Unutmak", "es": "Olvidar", "pt": "Esquecer", "fr": "Oublier", "de": "Vergessen", "it": "Dimenticare"}, "answer": "FORGET", "direction": "DOWN", "cluePosition": {"row": 3, "column": 7}, "startPosition": {"row": 4, "column": 7}},
-    {"id": "w08", "clues": {"en": "This day", "tr": "Bugün", "es": "Hoy", "pt": "Hoje", "fr": "Aujourd'hui", "de": "Heute", "it": "Oggi"}, "answer": "TODAY", "direction": "DOWN", "cluePosition": {"row": 4, "column": 2}, "startPosition": {"row": 4, "column": 3}},
-    {"id": "w09", "clues": {"en": "It runs on rails", "tr": "Tren", "es": "Va por las vías", "pt": "Trem", "fr": "Il roule sur des rails", "de": "Zug", "it": "Treno"}, "picture": "🚆", "answer": "TRAIN", "direction": "DOWN", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
-    {"id": "w10", "clues": {"en": "You cross a river on it", "tr": "Köprü", "es": "Puente", "pt": "Ponte", "fr": "Pont", "de": "Brücke", "it": "Ponte"}, "answer": "BRIDGE", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 6, "column": 0}},
-    {"id": "w11", "clues": {"en": "Tiny hard-working insect", "tr": "Karınca", "es": "Hormiga", "pt": "Formiga", "fr": "Fourmi", "de": "Ameise", "it": "Formica"}, "picture": "🐜", "answer": "ANT", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 0}, "startPosition": {"row": 9, "column": 0}},
-    {"id": "w12", "clues": {"en": "A bird's home", "tr": "Kuş yuvası", "es": "Nido", "pt": "Ninho", "fr": "Nid", "de": "Zuhause der Vögel", "it": "Nido"}, "answer": "NEST", "direction": "RIGHT", "cluePosition": {"row": 8, "column": 4}, "startPosition": {"row": 9, "column": 4}}
+    {"id": "w01", "clues": {"en": "White winter weather", "tr": "Karlı", "es": "Nevado", "pt": "Com neve", "fr": "Enneigé", "de": "Verschneit", "it": "Nevoso"}, "answer": "SNOWY", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 1}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w02", "clues": {"en": "You live there", "tr": "Yuva, ev", "es": "Hogar", "pt": "Lar", "fr": "Chez soi", "de": "Zuhause", "it": "Casa"}, "answer": "HOME", "direction": "DOWN", "cluePosition": {"row": 0, "column": 2}, "startPosition": {"row": 0, "column": 3}},
+    {"id": "w03", "clues": {"en": "Long animal with no legs", "tr": "Yılan", "es": "Serpiente", "pt": "Cobra", "fr": "Serpent", "de": "Schlange", "it": "Serpente"}, "answer": "SNAKE", "direction": "DOWN", "cluePosition": {"row": 1, "column": 0}, "startPosition": {"row": 1, "column": 1}},
+    {"id": "w04", "clues": {"en": "Sweet food for a birthday", "tr": "Pasta", "es": "Pastel", "pt": "Bolo", "fr": "Gâteau", "de": "Torte", "it": "Torta"}, "picture": "🎂", "answer": "CAKE", "direction": "RIGHT", "cluePosition": {"row": 2, "column": 0}, "startPosition": {"row": 3, "column": 0}},
+    {"id": "w05", "clues": {"en": "White thing in the sky", "tr": "Bulut", "es": "Nube", "pt": "Nuvem", "fr": "Nuage", "de": "Wolke", "it": "Nuvola"}, "picture": "☁️", "answer": "CLOUD", "direction": "DOWN", "cluePosition": {"row": 2, "column": 6}, "startPosition": {"row": 3, "column": 6}},
+    {"id": "w06", "clues": {"en": "You say it when you meet", "tr": "Merhaba", "es": "Hola", "pt": "Olá", "fr": "Bonjour", "de": "Guten Tag", "it": "Ciao"}, "answer": "HELLO", "direction": "RIGHT", "cluePosition": {"row": 4, "column": 0}, "startPosition": {"row": 5, "column": 0}},
+    {"id": "w07", "clues": {"en": "Round dish for soup", "tr": "Kase", "es": "Cuenco", "pt": "Tigela", "fr": "Bol", "de": "Schüssel", "it": "Ciotola"}, "picture": "🥣", "answer": "BOWL", "direction": "DOWN", "cluePosition": {"row": 4, "column": 3}, "startPosition": {"row": 4, "column": 4}},
+    {"id": "w08", "clues": {"en": "Dish of cold vegetables", "tr": "Salata", "es": "Ensalada", "pt": "Salada", "fr": "Salade", "de": "Salat", "it": "Insalata"}, "answer": "SALAD", "direction": "RIGHT", "cluePosition": {"row": 7, "column": 1}, "startPosition": {"row": 7, "column": 2}}
   ]
 }

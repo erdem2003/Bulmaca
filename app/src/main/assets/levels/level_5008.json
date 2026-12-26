@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": 5008,
+  "difficulty": 5,
+  "rows": 8,
+  "columns": 8,
+  "words": [
+    {"id": "w01", "clues": {"en": "Not easy to notice", "tr": "Belli belirsiz", "es": "Sutil", "pt": "Sutil", "fr": "Subtil", "de": "Subtil", "it": "Sottile"}, "answer": "SUBTLE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 0, "column": 1}},
+    {"id": "w02", "clues": {"en": "Long search for something", "tr": "Arayış", "es": "Búsqueda", "pt": "Busca", "fr": "Quête", "de": "Suche", "it": "Ricerca"}, "answer": "QUEST", "direction": "RIGHT", "cluePosition": {"row": 0, "column": 0}, "startPosition": {"row": 1, "column": 0}},
+    {"id": "w03", "clues": {"en": "Stay alive", "tr": "Hayatta kalmak", "es": "Sobrevivir", "pt": "Sobreviver", "fr": "Survivre", "de": "Überleben", "it": "Sopravvivere"}, "answer": "SURVIVE", "direction": "DOWN", "cluePosition": {"row": 0, "column": 3}, "startPosition": {"row": 1, "column": 3}},
+    {"id": "w04", "clues": {"en": "Main idea", "tr": "Ana fikir", "es": "Idea principal", "pt": "Ideia principal", "fr": "Idée principale", "de": "Kernaussage", "it": "Succo del discorso"}, "answer": "GIST", "direction": "DOWN", "cluePosition": {"row": 0, "column": 5}, "startPosition": {"row": 0, "column": 6}},
+    {"id": "w05", "clues": {"en": "Bring a feeling to mind", "tr": "Çağrıştırmak", "es": "Hacer recordar", "pt": "Trazer à mente", "fr": "Rappeler", "de": "Wachrufen", "it": "Richiamare alla mente"}, "answer": "EVOKE", "direction": "DOWN", "cluePosition": {"row": 2, "column": 5}, "startPosition": {"row": 3, "column": 5}},
+    {"id": "w06", "clues": {"en": "Small tower on a castle", "tr": "Kulecik", "es": "Torreta", "pt": "Torreão", "fr": "Tourelle", "de": "Türmchen", "it": "Torretta"}, "answer": "TURRET", "direction": "RIGHT", "cluePosition": {"row": 3, "column": 0}, "startPosition": {"row": 3, "column": 1}},
+    {"id": "w07", "clues": {"en": "Quick and skillful", "tr": "Eli çabuk", "es": "Diestro", "pt": "Destro", "fr": "Adroit", "de": "Flink", "it": "Destro"}, "answer": "DEFT", "direction": "DOWN", "cluePosition": {"row": 4, "column": 6}, "startPosition": {"row": 4, "column": 7}},
+    {"id": "w08", "clues": {"en": "Perfect example", "tr": "Mükemmel örnek", "es": "Personificación", "pt": "Personificação", "fr": "Exemple parfait", "de": "Inbegriff", "it": "Esempio perfetto"}, "answer": "EPITOME", "direction": "RIGHT", "cluePosition": {"row": 5, "column": 0}, "startPosition": {"row": 5, "column": 1}},
+    {"id": "w09", "clues": {"en": "Improve a skill", "tr": "Beceriyi geliştirmek", "es": "Perfeccionar", "pt": "Aprimorar", "fr": "Perfectionner", "de": "Verfeinern", "it": "Perfezionare"}, "answer": "HONE", "direction": "RIGHT", "cluePosition": {"row": 6, "column": 0}, "startPosition": {"row": 7, "column": 0}}
+  ]
+}
