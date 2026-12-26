@@ -5,8 +5,6 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -22,10 +20,12 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
@@ -67,6 +67,9 @@ import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import com.crosspaw.app.R
 import com.crosspaw.app.domain.model.MapProgress
 
@@ -80,19 +83,22 @@ private val PlaneRed = Color(0xFFE4432F)
 
 /**
  * The flight to a new city: the finished city is stamped, the plane flies over the map and the
- * new city's card comes up. A tap skips to the end; [onOpen] leaves the scene.
+ * new city's card comes up. The flight always plays to its end: taps and the back button do
+ * nothing before that, and it goes on where it was after the app was in the background.
+ * [onOpen] leaves the scene.
  */
 @Composable
 fun FlightScene(from: City, to: City, onOpen: () -> Unit, modifier: Modifier = Modifier) {
-    BackHandler(onBack = onOpen)
     val context = LocalContext.current
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
     val timeline = remember(from, to) { FlightTimeline(from.point, to.point) }
-    var time by remember(from, to) { mutableFloatStateOf(0f) }
+    var time by rememberSaveable(from, to) { mutableFloatStateOf(0f) }
+    val landed by remember(timeline) { derivedStateOf { time >= timeline.totalMs } }
+    BackHandler { if (landed) onOpen() }
     BoxWithConstraints(
         modifier
             .fillMaxSize()
-            .background(Brush.verticalGradient(listOf(SeaTop, SeaBottom)))
-            .clickable(remember { MutableInteractionSource() }, indication = null) { time = timeline.totalMs },
+            .background(Brush.verticalGradient(listOf(SeaTop, SeaBottom))),
     ) {
         val u = remember(maxWidth, maxHeight) { DesignUnits.fit(maxWidth, maxHeight) }
         val left = (maxWidth - u(DesignUnits.WIDTH)) / 2
@@ -107,11 +113,14 @@ fun FlightScene(from: City, to: City, onOpen: () -> Unit, modifier: Modifier = M
         LaunchedEffect(ready, timeline) {
             if (!ready) return@LaunchedEffect
             if (coroutineContext[MotionDurationScale]?.scaleFactor == 0f) time = timeline.totalMs
-            var last = withFrameNanos { it }
-            while (time < timeline.totalMs) {
-                withFrameNanos { now ->
-                    time = (time + (now - last) / 1_000_000f).coerceAtMost(timeline.totalMs)
-                    last = now
+            // Stands still while the app is not in front.
+            lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+                var last = withFrameNanos { it }
+                while (time < timeline.totalMs) {
+                    withFrameNanos { now ->
+                        time = timeline.advance(time, (now - last) / 1_000_000f)
+                        last = now
+                    }
                 }
             }
         }

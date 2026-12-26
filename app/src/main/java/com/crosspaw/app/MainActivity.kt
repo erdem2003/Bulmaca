@@ -1,5 +1,6 @@
 package com.crosspaw.app
 
+import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -19,6 +20,7 @@ import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import com.crosspaw.app.core.locale.AppLanguage
 import com.crosspaw.app.presentation.home.HomeScreen
 import com.crosspaw.app.presentation.home.preloadHomePictures
 import com.crosspaw.app.presentation.splash.SplashScreen
@@ -31,6 +33,8 @@ import com.crosspaw.app.presentation.splash.rememberSplashSound
 class MainActivity : ComponentActivity() {
     /** Home is composed; the system splash stays until then. */
     private var homeReady by mutableStateOf(false)
+
+    override fun attachBaseContext(newBase: Context) = super.attachBaseContext(AppLanguage.wrap(newBase))
 
     override fun onCreate(savedInstanceState: Bundle?) {
         val systemSplash = installSplashScreen()  // Android'in sistem Splash Screen özelliğini etkinleştirir. Uygulama açılırken görünen başlangıç ekranını yönetir.

@@ -22,9 +22,14 @@ private const val STAR_POINTS = 5
 private const val STAR_INNER_RATIO = 0.5f
 private const val STAR_OUTLINE_RATIO = 0.07f
 
+/** Fill and outline of a [Star]. */
+data class StarColors(val earned: List<Color>, val earnedOutline: Color, val empty: Color, val emptyOutline: Color)
+
+private val DefaultColors = StarColors(listOf(StarTop, StarBottom), StarOutline, StarEmpty, StarOutline)
+
 /** Golden star, or a pale one when not [earned]. */
 @Composable
-fun Star(earned: Boolean, size: Dp, modifier: Modifier = Modifier) {
+fun Star(earned: Boolean, size: Dp, modifier: Modifier = Modifier, colors: StarColors = DefaultColors) {
     Canvas(modifier = modifier.size(size)) {
         val outline = this.size.width * STAR_OUTLINE_RATIO
         val outer = this.size.width / 2 - outline
@@ -37,7 +42,7 @@ fun Star(earned: Boolean, size: Dp, modifier: Modifier = Modifier) {
             if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)
         }
         path.close()
-        drawPath(path, StarOutline, style = Stroke(width = outline * 2, join = StrokeJoin.Round))
-        drawPath(path, Brush.verticalGradient(if (earned) listOf(StarTop, StarBottom) else listOf(StarEmpty, StarEmpty)))
+        drawPath(path, if (earned) colors.earnedOutline else colors.emptyOutline, style = Stroke(width = outline * 2, join = StrokeJoin.Round))
+        drawPath(path, Brush.verticalGradient(if (earned) colors.earned else listOf(colors.empty, colors.empty)))
     }
 }

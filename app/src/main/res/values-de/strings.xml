@@ -120,4 +120,21 @@
         <item quantity="one">Du hast %1$d Buchstaben aufgedeckt</item>
         <item quantity="other">Du hast %1$d Buchstaben aufgedeckt</item>
     </plurals>
+    <string name="settings_music">Musik</string>
+    <string name="settings_effects">Effekte</string>
+    <string name="settings_keyboard">Tastatur</string>
+    <string name="settings_keyboard_light">Hell</string>
+    <string name="settings_keyboard_glass">Glas</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_phone">Sprache des Telefons</string>
+    <string name="settings_language_now">Zurzeit: %1$s</string>
+    <string name="settings_about">Über die App</string>
+    <string name="settings_back">Zurück zu den Einstellungen</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_pictures">Städtebilder</string>
+    <string name="about_words">Wortliste</string>
+    <string name="about_map">Weltkarte</string>
+    <string name="game_city_finished">Stadt geschafft!</string>
+    <string name="game_city_stamp">Du hast den Stempel dieser Stadt</string>
+    <string name="game_fly">Weiterfliegen</string>
 </resources>

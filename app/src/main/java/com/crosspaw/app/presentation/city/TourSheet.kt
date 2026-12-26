@@ -15,6 +15,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -72,7 +73,29 @@ fun TourSheet(
     onSelect: (Tour) -> Unit,
     onClose: () -> Unit,
 ) {
-    BackHandler(enabled = visible, onBack = onClose)
+    CitySheet(visible, u, Color.White, 30, onClose) {
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.width(u(960)).padding(bottom = u(20))) {
+            CityText(stringResource(R.string.tour_choose), u(92), CityColors.Ink, Modifier.weight(1f))
+            CloseButton(u, onClose)
+        }
+        Tour.entries.forEach { tour ->
+            TourRow(tour, progress.getValue(tour), tour == selected, u) { onSelect(tour) }
+        }
+    }
+}
+
+/** A window that slides up from the bottom over a darkened screen. A tap beside it or back closes it. */
+@Composable
+fun CitySheet(
+    visible: Boolean,
+    u: DesignUnits,
+    color: Color,
+    spacing: Int,
+    onClose: () -> Unit,
+    onBack: () -> Unit = onClose,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    BackHandler(enabled = visible, onBack = onBack)
     Box(Modifier.fillMaxSize()) {
         AnimatedVisibility(visible, enter = fadeIn(), exit = fadeOut()) {
             Box(
@@ -87,25 +110,18 @@ fun TourSheet(
             modifier = Modifier.align(Alignment.BottomCenter),
         ) {
             Column(
-                verticalArrangement = Arrangement.spacedBy(u(30)),
+                verticalArrangement = Arrangement.spacedBy(u(spacing)),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .background(Color.White, RoundedCornerShape(topStart = u(90), topEnd = u(90)))
+                    .background(color, RoundedCornerShape(topStart = u(90), topEnd = u(90)))
                     // Keeps taps between the rows from closing the sheet.
                     .clickable(remember { MutableInteractionSource() }, indication = null) {}
                     .navigationBarsPadding()
                     .verticalScroll(rememberScrollState())
                     .padding(top = u(50), bottom = u(50)),
-            ) {
-                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.width(u(960)).padding(bottom = u(20))) {
-                    CityText(stringResource(R.string.tour_choose), u(92), CityColors.Ink, Modifier.weight(1f))
-                    CloseButton(u, onClose)
-                }
-                Tour.entries.forEach { tour ->
-                    TourRow(tour, progress.getValue(tour), tour == selected, u) { onSelect(tour) }
-                }
-            }
+                content = content,
+            )
         }
     }
 }

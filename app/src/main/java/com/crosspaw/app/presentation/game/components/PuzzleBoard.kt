@@ -268,10 +268,16 @@ private fun ClueText(text: String, step: Dp, max: Dp) {
         val style = remember(text, max, constraints, density) {
             val full = with(density) { max.toSp() }
             val style = TextStyle(Color.White, full, FontWeight.Bold, textAlign = TextAlign.Center)
-            val longest = text.split(' ', '-').maxOf { measurer.measure(it, style, softWrap = false).size.width }
-            // One percent of slack for rounding.
-            val share = min(1f, constraints.maxWidth * 0.99f / longest.coerceAtLeast(1))
-            style.copy(fontSize = full * share)
+            // A hyphen stays at the end of its line, so it is measured with the part before it.
+            val parts = text.replace("-", "- ").split(' ')
+            // Letters do not shrink exactly with the font size, so the result is measured again.
+            var fitted = style
+            repeat(3) {
+                val longest = parts.maxOf { measurer.measure(it, fitted, softWrap = false).size.width }
+                val share = min(1f, constraints.maxWidth * 0.98f / longest.coerceAtLeast(1))
+                fitted = fitted.copy(fontSize = fitted.fontSize * share)
+            }
+            fitted
         }
         val smallest = with(density) { (step * BoardMetrics.MIN_CLUE).toSp() }
         BasicText(

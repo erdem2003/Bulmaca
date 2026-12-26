@@ -39,13 +39,16 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.crosspaw.app.R
 import com.crosspaw.app.WordAlaApp
+import com.crosspaw.app.domain.model.GameSettings
 import com.crosspaw.app.domain.model.MapProgress
 import com.crosspaw.app.domain.model.SavedGame
 import com.crosspaw.app.domain.repository.ProgressRepository
+import com.crosspaw.app.domain.repository.SettingsRepository
 import com.crosspaw.app.presentation.city.CityColors
 import com.crosspaw.app.presentation.city.CityScreen
 import com.crosspaw.app.presentation.city.FlightScene
 import com.crosspaw.app.presentation.city.cities
+import com.crosspaw.app.presentation.game.CityResult
 import com.crosspaw.app.presentation.game.GameScreen
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -65,16 +68,18 @@ private const val MESSAGE_MS = 1_800L
  */
 @Composable
 fun HomeScreen(modifier: Modifier = Modifier, onReady: () -> Unit = {}) {
-    val repository = (LocalContext.current.applicationContext as WordAlaApp).container.progress
-    val saved by produceState<SavedGame?>(null) { value = repository.game.first() }
-    val game = saved
-    if (game == null) {
+    val container = (LocalContext.current.applicationContext as WordAlaApp).container
+    val game by produceState<SavedGame?>(null) { value = container.progress.game.first() }
+    val settings by produceState<GameSettings?>(null) { value = container.settings.settings.first() }
+    val savedGame = game
+    val savedSettings = settings
+    if (savedGame == null || savedSettings == null) {
         Box(modifier.fillMaxSize().background(CityColors.Blue))
         return
     }
     val currentOnReady by rememberUpdatedState(onReady)
     LaunchedEffect(Unit) { currentOnReady() }
-    HomeContent(game, repository, modifier)
+    HomeContent(savedGame, container.progress, savedSettings, container.settings, modifier)
 }
 
 /**
@@ -89,7 +94,15 @@ suspend fun preloadHomePictures(context: Context): List<Drawable> = withContext(
 }
 
 @Composable
-private fun HomeContent(saved: SavedGame, repository: ProgressRepository, modifier: Modifier) {
+private fun HomeContent(
+    saved: SavedGame,
+    repository: ProgressRepository,
+    savedSettings: GameSettings,
+    settingsRepository: SettingsRepository,
+    modifier: Modifier,
+) {
+    var settings by remember { mutableStateOf(savedSettings) }
+    LaunchedEffect(settings) { settingsRepository.save(settings) }
     var tours by remember { mutableStateOf(saved.tours) }
     var tour by remember { mutableStateOf(saved.selected) }
     val progress = tours.getValue(tour)
@@ -118,6 +131,9 @@ private fun HomeContent(saved: SavedGame, repository: ProgressRepository, modifi
     if (playing > 0) {
         GameScreen(
             level = playing,
+            city = CityResult.of(progress, playing - tour.levelId(0)),
+            settings = settings,
+            onSettings = { settings = it },
             hints = hints,
             savedBoard = board?.takeIf { it.levelId == playing },
             onBoardChanged = { board = it },
@@ -149,6 +165,8 @@ private fun HomeContent(saved: SavedGame, repository: ProgressRepository, modifi
             pager = pager,
             onPlay = { playing = tour.levelId(it) },
             onTour = { tour = it },
+            settings = settings,
+            onSettings = { settings = it },
             onMessage = { message = it },
             onSoon = { message = resources.getString(R.string.map_coming_soon) },
         )

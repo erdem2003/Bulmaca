@@ -120,4 +120,21 @@
         <item quantity="one">Tu as révélé %1$d lettre</item>
         <item quantity="other">Tu as révélé %1$d lettres</item>
     </plurals>
+    <string name="settings_music">Musique</string>
+    <string name="settings_effects">Effets</string>
+    <string name="settings_keyboard">Clavier</string>
+    <string name="settings_keyboard_light">Clair</string>
+    <string name="settings_keyboard_glass">Verre</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_phone">Langue du téléphone</string>
+    <string name="settings_language_now">Actuellement : %1$s</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_back">Retour aux paramètres</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_pictures">Images des villes</string>
+    <string name="about_words">Liste de mots</string>
+    <string name="about_map">Carte du monde</string>
+    <string name="game_city_finished">Ville terminée !</string>
+    <string name="game_city_stamp">Vous avez le tampon de cette ville</string>
+    <string name="game_fly">S\'envoler</string>
 </resources>

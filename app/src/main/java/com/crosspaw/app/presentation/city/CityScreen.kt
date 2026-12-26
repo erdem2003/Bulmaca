@@ -44,10 +44,13 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.style.TextAlign
 import com.crosspaw.app.R
+import com.crosspaw.app.domain.model.GameSettings
 import com.crosspaw.app.domain.model.LevelState
 import com.crosspaw.app.domain.model.MapProgress
 import com.crosspaw.app.domain.model.Tour
+import com.crosspaw.app.presentation.common.NavigationBarIcons
 import com.crosspaw.app.presentation.common.Star
+import com.crosspaw.app.presentation.settings.SettingsSheet
 import kotlin.math.abs
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -63,7 +66,7 @@ private const val READY_NEIGHBORS = 3
 
 /**
  * Home screen: one card per city, swiped sideways, with the button that continues the game
- * (approved "Şehir kartı" design). [onSoon] is called for buttons whose screens do not exist yet.
+ * (approved "Şehir kartı" design). The gear opens the settings window. [onSoon] is called for buttons whose screens do not exist yet.
  */
 @Composable
 fun CityScreen(
@@ -74,11 +77,15 @@ fun CityScreen(
     onMessage: (String) -> Unit,
     onSoon: () -> Unit,
     onTour: (Tour) -> Unit,
+    settings: GameSettings,
+    onSettings: (GameSettings) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val progress = tours.getValue(tour)
     val cities = tour.cities
     var choosing by rememberSaveable { mutableStateOf(false) }
+    var inSettings by rememberSaveable { mutableStateOf(false) }
+    NavigationBarIcons(dark = choosing || inSettings)
     val scope = rememberCoroutineScope()
     val resources = LocalResources.current
     BoxWithConstraints(modifier.fillMaxSize().background(CityColors.Blue)) {
@@ -142,7 +149,7 @@ fun CityScreen(
             align = TextAlign.Center,
             modifier = Modifier.offset(left + u(60), top + u(1950) - lift).width(u(960)),
         )
-        TopBar(tour, tours.values.sumOf { it.totalStars }, u, onSoon, { choosing = true }, Modifier.offset(left, top + u(120)))
+        TopBar(tour, tours.values.sumOf { it.totalStars }, u, { inSettings = true }, { choosing = true }, Modifier.offset(left, top + u(120)))
         val button = Modifier.offset(left + u(110), top + u(2125) - lift).size(u(860), u(200))
         when {
             progress.isFinished && viewed <= open -> {
@@ -172,6 +179,7 @@ fun CityScreen(
             },
             onClose = { choosing = false },
         )
+        SettingsSheet(inSettings, settings, onSettings, u, onClose = { inSettings = false })
     }
 }
 
@@ -186,9 +194,9 @@ private fun Dots(viewed: Int, open: Int, u: DesignUnits, modifier: Modifier) {
 }
 
 @Composable
-private fun TopBar(tour: Tour, stars: Int, u: DesignUnits, onSoon: () -> Unit, onTour: () -> Unit, modifier: Modifier) {
+private fun TopBar(tour: Tour, stars: Int, u: DesignUnits, onSettings: () -> Unit, onTour: () -> Unit, modifier: Modifier) {
     Box(modifier.size(u(DesignUnits.WIDTH), u(128))) {
-        WhitePlate(stringResource(R.string.top_bar_settings), u, Modifier.offset(u(56)).size(u(128)), onSoon) { BlueGear(u) }
+        WhitePlate(stringResource(R.string.top_bar_settings), u, Modifier.offset(u(56)).size(u(128)), onSettings) { BlueGear(u) }
         WhitePlate(stringResource(R.string.city_tour, tour.name), u, Modifier.align(Alignment.Center).size(u(280), u(128)), onTour) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(u(18))) {
                 CityText(tour.name, u(62), CityColors.Ink)

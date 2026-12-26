@@ -124,6 +124,7 @@ fun CityButton(
     modifier: Modifier = Modifier,
     subtitle: String? = null,
     secondary: Boolean = false,
+    titleSize: Int = if (secondary) 66 else 100,
 ) {
     val interaction = remember { MutableInteractionSource() }
     val pressed by interaction.collectIsPressedAsState()
@@ -150,7 +151,7 @@ fun CityButton(
             }
             .padding(horizontal = u(40)),
     ) {
-        CityText(title, u(if (secondary) 66 else 100), CityColors.Ink, align = TextAlign.Center)
+        CityText(title, u(titleSize), CityColors.Ink, align = TextAlign.Center)
         if (subtitle != null) CityText(subtitle, u(46), CityColors.Ink, align = TextAlign.Center)
     }
 }

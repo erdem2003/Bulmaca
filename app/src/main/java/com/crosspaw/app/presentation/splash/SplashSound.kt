@@ -4,6 +4,7 @@ import android.content.Context
 import android.media.AudioAttributes
 import android.media.AudioManager
 import android.media.SoundPool
+import androidx.annotation.RawRes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -14,8 +15,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.LifecycleStartEffect
 import com.crosspaw.app.R
+import com.crosspaw.app.WordAlaApp
+import com.crosspaw.app.domain.model.GameSettings
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withTimeoutOrNull
 
 /**
@@ -28,6 +32,9 @@ fun rememberSplashSound(finished: Boolean): SplashSound? {
     var sound by remember { mutableStateOf(if (finished) null else SplashSound(context)) }
     val current = sound ?: return null
     DisposableEffect(current) { onDispose { current.release() } }
+    LaunchedEffect(current) {
+        current.load((context.applicationContext as WordAlaApp).container.settings.settings.first())
+    }
     LifecycleStartEffect(current) { onStopOrDispose { current.pause() } }
     LaunchedEffect(finished) {
         if (finished) {
@@ -44,18 +51,21 @@ fun rememberSplashSound(finished: Boolean): SplashSound? {
  * tiles even when a slow phone falls behind the music.
  *
  * Stays silent when the phone is muted or set to vibrate, and when the user is already
- * listening to something.
+ * listening to something, or has turned music and effects off.
  */
-class SplashSound(context: Context) {
-    private val pool: SoundPool?
+class SplashSound(private val context: Context) {
+    private var pool: SoundPool? = null
+    private var released = false
     private val loaded = CompletableDeferred<Boolean>()
     private var scene = 0
     private var opening = 0
     private var playing = false
 
-    init {
+    /** Loads the recording that fits the [settings]. */
+    fun load(settings: GameSettings) {
+        val recording = Recording.of(settings)
         val audio = context.getSystemService(AudioManager::class.java)
-        if (mayPlay(audio.ringerMode, audio.isMusicActive)) {
+        if (!released && recording != null && mayPlay(audio.ringerMode, audio.isMusicActive)) {
             val attributes = AudioAttributes.Builder()
                 .setUsage(AudioAttributes.USAGE_GAME)
                 .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
@@ -65,11 +75,10 @@ class SplashSound(context: Context) {
                 setOnLoadCompleteListener { _, _, status ->
                     if (status != 0) loaded.complete(false) else if (--waiting == 0) loaded.complete(true)
                 }
-                scene = load(context, R.raw.splash_scene, 1)
-                opening = load(context, R.raw.splash_opening, 1)
+                scene = load(context, recording.scene, 1)
+                opening = load(context, recording.opening, 1)
             }
         } else {
-            pool = null
             loaded.complete(false)
         }
     }
@@ -92,7 +101,26 @@ class SplashSound(context: Context) {
     }
 
     fun release() {
+        released = true
         pool?.release()
+        pool = null
+    }
+
+    /** The same scene with music and effects, or with only one of them. */
+    enum class Recording(@RawRes val scene: Int, @RawRes val opening: Int) {
+        FULL(R.raw.splash_scene, R.raw.splash_opening),
+        MUSIC(R.raw.splash_scene_music, R.raw.splash_opening_music),
+        EFFECTS(R.raw.splash_scene_effects, R.raw.splash_opening_effects),
+        ;
+
+        companion object {
+            fun of(settings: GameSettings): Recording? = when {
+                settings.music && settings.effects -> FULL
+                settings.music -> MUSIC
+                settings.effects -> EFFECTS
+                else -> null
+            }
+        }
     }
 
     companion object {

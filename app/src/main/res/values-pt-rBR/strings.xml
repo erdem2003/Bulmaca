@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="splash_loading_description">Crosspaw, Carregando</string>
-    <string name="map_level_title">Nível %1$d</string>
+    <string name="map_level_title">Fase %1$d</string>
     <string name="map_play">JOGAR</string>
     <string name="map_replay">JOGAR DE NOVO</string>
-    <string name="map_level_locked">Bloqueado! Termine antes o nível %1$d</string>
+    <string name="map_level_locked">Bloqueado! Termine antes a fase %1$d</string>
     <string name="map_coming_soon">Em breve</string>
-    <string name="map_level_completed_description">Nível %1$d, concluído, estrelas: %2$d</string>
-    <string name="map_level_locked_description">Nível %1$d, bloqueado</string>
+    <string name="map_level_completed_description">Fase %1$d, concluída, estrelas: %2$d</string>
+    <string name="map_level_locked_description">Fase %1$d, bloqueada</string>
     <string name="top_bar_settings">Configurações</string>
     <string name="top_bar_stars">Estrelas: %1$d</string>
     <string name="city_london">Londres</string>
@@ -108,7 +108,7 @@
     <string name="game_some_wrong">Algumas letras estão erradas. Toque em Verificar.</string>
     <string name="game_no_hints">Você não tem mais dicas</string>
     <string name="game_word_already_right">Esta palavra já está certa</string>
-    <string name="game_load_failed">Não foi possível carregar o nível.</string>
+    <string name="game_load_failed">Não foi possível carregar a fase.</string>
     <string name="game_win_title">Ótimo!</string>
     <string name="game_win_no_help">Resolvido sem ajuda!</string>
     <string name="game_continue">Continuar</string>
@@ -120,4 +120,21 @@
         <item quantity="one">Você revelou %1$d letra</item>
         <item quantity="other">Você revelou %1$d letras</item>
     </plurals>
+    <string name="settings_music">Música</string>
+    <string name="settings_effects">Efeitos</string>
+    <string name="settings_keyboard">Teclado</string>
+    <string name="settings_keyboard_light">Claro</string>
+    <string name="settings_keyboard_glass">Vidro</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_phone">Idioma do telefone</string>
+    <string name="settings_language_now">Agora: %1$s</string>
+    <string name="settings_about">Sobre</string>
+    <string name="settings_back">Voltar às configurações</string>
+    <string name="about_version">Versão %1$s</string>
+    <string name="about_pictures">Imagens das cidades</string>
+    <string name="about_words">Lista de palavras</string>
+    <string name="about_map">Mapa-múndi</string>
+    <string name="game_city_finished">Cidade concluída!</string>
+    <string name="game_city_stamp">Você ganhou o carimbo desta cidade</string>
+    <string name="game_fly">Voar</string>
 </resources>

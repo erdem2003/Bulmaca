@@ -31,6 +31,14 @@ class FlightTimelineTest {
     }
 
     @Test
+    fun `a pause in the middle does not skip the rest of the flight`() {
+        val t = timeline(legs.first())
+        assertEquals(1000f + FlightTimeline.MAX_FRAME_MS, t.advance(1000f, 60_000f), 0.001f)
+        assertEquals(1016f, t.advance(1000f, 16f), 0.001f)
+        assertEquals(t.totalMs, t.advance(t.totalMs - 1f, 16f), 0.001f)
+    }
+
+    @Test
     fun `title and card are off screen at the start`() {
         val start = timeline(legs.first()).at(0f)
         assertTrue(start.title <= 0.001f)

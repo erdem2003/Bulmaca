@@ -55,6 +55,12 @@ class FlightTimeline(val from: MapPoint, target: MapPoint) {
     private val groundZoom = (620f / distance).coerceIn(1.7f, 3f)
     private val airZoom = (820f / distance).coerceIn(0.62f, 2.2f)
 
+    /**
+     * The time after a frame that took [frameMs]. A long gap (a slow start, or the app was in the
+     * background) counts as one short frame, so no part of the flight is skipped.
+     */
+    fun advance(ms: Float, frameMs: Float): Float = (ms + frameMs.coerceIn(0f, MAX_FRAME_MS)).coerceAtMost(totalMs)
+
     fun at(ms: Float): FlightFrame {
         val f = easeInOut(((ms - TAKE_OFF_MS) / flightMs).coerceIn(0f, 1f))
         val v = 1 - f
@@ -90,6 +96,7 @@ class FlightTimeline(val from: MapPoint, target: MapPoint) {
     companion object {
         const val TAKE_OFF_MS = 1500f
         const val LANDING_MS = 1000f
+        const val MAX_FRAME_MS = 50f
         const val SMALL_PIN = 0.75f
         private const val BEND = 0.18f
 

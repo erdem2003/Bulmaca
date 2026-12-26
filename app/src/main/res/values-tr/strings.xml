@@ -120,4 +120,21 @@
         <item quantity="one">%1$d harf açtın</item>
         <item quantity="other">%1$d harf açtın</item>
     </plurals>
+    <string name="settings_music">Müzik</string>
+    <string name="settings_effects">Efektler</string>
+    <string name="settings_keyboard">Klavye</string>
+    <string name="settings_keyboard_light">Açık</string>
+    <string name="settings_keyboard_glass">Cam</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_phone">Telefonun dili</string>
+    <string name="settings_language_now">Şu an: %1$s</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="settings_back">Ayarlara dön</string>
+    <string name="about_version">Sürüm %1$s</string>
+    <string name="about_pictures">Şehir resimleri</string>
+    <string name="about_words">Kelime listesi</string>
+    <string name="about_map">Dünya haritası</string>
+    <string name="game_city_finished">Şehir bitti!</string>
+    <string name="game_city_stamp">Bu şehrin damgasını aldın</string>
+    <string name="game_fly">Uçuşa geç</string>
 </resources>
