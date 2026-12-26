@@ -1,5 +1,6 @@
 package com.voyaword.app.presentation.game
 
+import androidx.compose.runtime.saveable.Saver
 import com.voyaword.app.domain.model.MapProgress
 
 /**
@@ -11,6 +12,11 @@ import com.voyaword.app.domain.model.MapProgress
  */
 data class CityResult(val solved: Int, val finished: Boolean, val flight: Boolean) {
     companion object {
+        val Saver = Saver<CityResult, List<Any>>(
+            save = { listOf(it.solved, it.finished, it.flight) },
+            restore = { CityResult(it[0] as Int, it[1] as Boolean, it[2] as Boolean) },
+        )
+
         /** [level] counts from 1 inside the tour of [progress]. */
         fun of(progress: MapProgress, level: Int): CityResult {
             val world = MapProgress.worldOf(level)

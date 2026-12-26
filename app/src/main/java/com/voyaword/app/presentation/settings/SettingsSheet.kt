@@ -66,6 +66,7 @@ import com.voyaword.app.presentation.city.DesignUnits
 import com.voyaword.app.presentation.city.drawCheck
 import com.voyaword.app.presentation.game.components.ChevronSide
 import com.voyaword.app.presentation.game.components.KeyboardStyle
+import com.voyaword.app.presentation.game.restartIcon
 
 private val Sheet = Color(0xFFF3F8FF)
 private val Muted = Color(0xFF4A68B0)
@@ -96,10 +97,10 @@ private val Credits = listOf(
 /**
  * Settings window (approved "Ayarlar" design), opened by the gear of the city cards and of the
  * puzzle. Every change counts at once and is passed to [onChange]; the language rebuilds the
- * screen, after which the window is still open.
+ * screen, after which the window is still open. [onRestart] adds a row that empties the puzzle.
  */
 @Composable
-fun SettingsSheet(visible: Boolean, settings: GameSettings, onChange: (GameSettings) -> Unit, u: DesignUnits, onClose: () -> Unit) {
+fun SettingsSheet(visible: Boolean, settings: GameSettings, onChange: (GameSettings) -> Unit, u: DesignUnits, onClose: () -> Unit, onRestart: (() -> Unit)? = null) {
     var page by rememberSaveable { mutableStateOf(Page.MAIN) }
     val close = {
         page = Page.MAIN
@@ -109,7 +110,7 @@ fun SettingsSheet(visible: Boolean, settings: GameSettings, onChange: (GameSetti
         when (page) {
             Page.MAIN -> {
                 Header(R.string.top_bar_settings, u, close)
-                MainPage(settings, onChange, u) { page = it }
+                MainPage(settings, onChange, u, onRestart) { page = it }
             }
             Page.LANGUAGE -> {
                 Header(R.string.settings_language, u, close) { page = Page.MAIN }
@@ -159,7 +160,7 @@ private fun SquareButton(description: String, u: DesignUnits, onClick: () -> Uni
 }
 
 @Composable
-private fun MainPage(settings: GameSettings, onChange: (GameSettings) -> Unit, u: DesignUnits, onPage: (Page) -> Unit) {
+private fun MainPage(settings: GameSettings, onChange: (GameSettings) -> Unit, u: DesignUnits, onRestart: (() -> Unit)?, onPage: (Page) -> Unit) {
     val context = LocalContext.current
     val language = remember(context) { AppLanguage.chosen(context) ?: AppLanguage.ofPhone(context) }
     Plate(u) {
@@ -177,6 +178,10 @@ private fun MainPage(settings: GameSettings, onChange: (GameSettings) -> Unit, u
     }
     Box(Modifier.height(u(44)))
     Plate(u) {
+        if (onRestart != null) {
+            PageRow(R.string.restart_confirm, u, DrawScope::restartIcon, onClick = onRestart)
+            Line(u)
+        }
         PageRow(R.string.settings_language, u, DrawScope::languageIcon, language.ownName) { onPage(Page.LANGUAGE) }
         Line(u)
         PageRow(R.string.settings_about, u, DrawScope::aboutIcon) { onPage(Page.ABOUT) }

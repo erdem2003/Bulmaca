@@ -6,4 +6,6 @@ data class GameSettings(
     val effects: Boolean = true,
     /** True for the see-through keyboard, false for the light one. */
     val glassKeyboard: Boolean = false,
+    /** The explanations on the first puzzle were read. */
+    val coachDone: Boolean = false,
 )

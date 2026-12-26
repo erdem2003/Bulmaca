@@ -45,8 +45,10 @@ import com.voyaword.app.presentation.city.CityStamp
 import com.voyaword.app.presentation.city.CityText
 import com.voyaword.app.presentation.city.DesignUnits
 import com.voyaword.app.presentation.city.uppercaseFor
+import com.voyaword.app.presentation.common.AdBanner
 import com.voyaword.app.presentation.common.Star
 import com.voyaword.app.presentation.common.StarColors
+import com.voyaword.app.presentation.common.rememberBanner
 
 private val Scrim = Color(0x9E061860)
 private val Text = Color(0xFF4A68B0)
@@ -81,11 +83,13 @@ fun WinWindow(level: Int, stars: Int, hintsUsed: Int, result: CityResult, onCont
         contentAlignment = Alignment.Center,
         modifier = Modifier.fillMaxSize().background(Scrim).clickable(remember { MutableInteractionSource() }, indication = null) {},
     ) {
-        val u = DesignUnits.fit(maxWidth, maxHeight * (DesignUnits.HEIGHT / WINDOW_SPACE))
+        val banner = rememberBanner()
+        val u = DesignUnits.fit(maxWidth, (maxHeight - banner.height) * (DesignUnits.HEIGHT / WINDOW_SPACE))
         val shape = RoundedCornerShape(u(72))
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier = Modifier
+                .padding(bottom = banner.height)
                 .width(u(940))
                 .shadow(u(36), shape, ambientColor = CityColors.Shadow, spotColor = CityColors.Shadow)
                 .background(CityColors.WhiteLip, shape)
@@ -132,6 +136,7 @@ fun WinWindow(level: Int, stars: Int, hintsUsed: Int, result: CityResult, onCont
                 titleSize = 72,
             )
         }
+        AdBanner(banner, Modifier.align(Alignment.BottomCenter))
     }
 }
 

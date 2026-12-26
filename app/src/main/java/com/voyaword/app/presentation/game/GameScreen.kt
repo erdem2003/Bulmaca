@@ -1,6 +1,7 @@
 package com.voyaword.app.presentation.game
 
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -23,11 +24,11 @@ import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
@@ -37,19 +38,22 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.BiasAlignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
-import androidx.compose.ui.unit.sp
 import com.voyaword.app.R
-import com.voyaword.app.WordAlaApp
+import com.voyaword.app.VoyawordApp
+import com.voyaword.app.core.ads.RewardedState
 import com.voyaword.app.domain.engine.AnswerChecker
 import com.voyaword.app.domain.engine.GameAction
 import com.voyaword.app.domain.engine.GameEngine
@@ -63,6 +67,7 @@ import com.voyaword.app.domain.model.PuzzleCell
 import com.voyaword.app.domain.model.PuzzleGrid
 import com.voyaword.app.domain.model.SavedBoard
 import com.voyaword.app.domain.model.Selection
+import com.voyaword.app.domain.monetization.HintWallet
 import com.voyaword.app.presentation.city.City
 import com.voyaword.app.presentation.city.CityText
 import com.voyaword.app.presentation.city.DesignUnits
@@ -83,6 +88,7 @@ import com.voyaword.app.presentation.game.components.frostedGlass
 import com.voyaword.app.presentation.game.components.rememberCityBlur
 import com.voyaword.app.presentation.settings.SettingsSheet
 import kotlinx.coroutines.delay
+import java.util.TimeZone
 
 /** Pause between the last correct letter and the win window, so the full board can be seen. */
 private const val WIN_DELAY_MS = 600L
@@ -116,10 +122,14 @@ private sealed interface Loading {
  *
  * @param city what solving this level means for its city, shown in the win window.
  * @param settings the player's choices; [onSettings] gets every change made in the settings window.
- * @param hints the player's hint balance; [onHintUsed] is called for each hint spent.
+ * @param wallet the player's hints; [onHintUsed] is called for each hint spent and [onRewarded]
+ *   when an ad was watched to its reward.
  * @param savedBoard this level's unfinished board, if any; [onBoardChanged] gets every change
  *   (null once the level is solved).
- * @param onSolved called with the stars when the player leaves the win window.
+ * @param onSolved called with the stars as soon as the last letter is right, so the result is kept
+ *   even if the app is closed in the win window. May be called again after the screen is recreated.
+ * @param onContinue called when the player leaves the win window.
+ * @param showCoach explains the game over the board, for a player who has never solved a level.
  */
 @Composable
 fun GameScreen(
@@ -127,22 +137,27 @@ fun GameScreen(
     city: CityResult,
     settings: GameSettings,
     onSettings: (GameSettings) -> Unit,
-    hints: Int,
+    wallet: HintWallet,
     savedBoard: SavedBoard?,
     onBoardChanged: (SavedBoard?) -> Unit,
     onHintUsed: () -> Unit,
+    onRewarded: () -> Unit,
     onSolved: (stars: Int) -> Unit,
+    onContinue: () -> Unit,
     onExit: () -> Unit,
+    showCoach: Boolean,
     modifier: Modifier = Modifier,
 ) {
     BackHandler(onBack = onExit)
     val keyboardStyle = if (settings.glassKeyboard) KeyboardStyle.GLASS else KeyboardStyle.LIGHT
     var inSettings by rememberSaveable { mutableStateOf(false) }
+    var restarting by rememberSaveable { mutableStateOf(false) }
     NavigationBarIcons(dark = inSettings || keyboardStyle == KeyboardStyle.LIGHT)
     val context = LocalContext.current
     val language = LocalConfiguration.current.locales[0].language
-    val repository = remember { (context.applicationContext as WordAlaApp).container.levels }
-    val loading by produceState<Loading>(Loading.InProgress, level, language) {
+    val repository = remember { (context.applicationContext as VoyawordApp).container.levels }
+    var attempt by remember { mutableIntStateOf(0) }
+    val loading by produceState<Loading>(Loading.InProgress, level, language, attempt) {
         value = repository.load(level, language).fold({ Loading.Ready(it) }, { Loading.Failed })
     }
     val picture = City.ofLevel(level).picture
@@ -155,27 +170,24 @@ fun GameScreen(
         CityBackdrop(picture, blur, pictureHeight)
         when (val l = loading) {
             Loading.InProgress -> TopBar(level, u, onExit)
-            Loading.Failed -> Column {
-                TopBar(level, u, onExit)
-                Text(
-                    stringResource(R.string.game_load_failed),
-                    color = GameColors.Ink,
-                    fontSize = 18.sp,
-                    fontWeight = FontWeight.Bold,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier
-                        .padding(32.dp)
-                        .fillMaxWidth()
-                        .background(GameColors.Plate, RoundedCornerShape(16.dp))
-                        .padding(24.dp),
-                )
-            }
+            Loading.Failed -> LoadFailedWindow(onRetry = { attempt++ }, onExit = onExit)
             is Loading.Ready -> Board(
-                level, city, l.grid, hints, savedBoard, onBoardChanged, onHintUsed, onSolved, onExit, { inSettings = true }, u, landscape, keyboardStyle,
+                level, city, l.grid, wallet, savedBoard, onBoardChanged, onHintUsed, onRewarded, onSolved, onContinue, onExit, { inSettings = true }, u, landscape, keyboardStyle,
+                restarting = restarting,
+                onRestartClosed = { restarting = false },
+                showCoach = showCoach && !landscape,
+                onCoachDone = { onSettings(settings.copy(coachDone = true)) },
                 glass = { frostedGlass(blur, screen, u(BoardMetrics.PANEL_CORNER), u(BoardMetrics.PANEL_EDGE)) },
             )
         }
-        SettingsSheet(inSettings, settings, onSettings, u, onClose = { inSettings = false })
+        SettingsSheet(
+            inSettings, settings, onSettings, u,
+            onClose = { inSettings = false },
+            onRestart = {
+                inSettings = false
+                restarting = true
+            }.takeIf { savedBoard != null },
+        )
     }
 }
 
@@ -184,16 +196,22 @@ private fun Board(
     level: Int,
     city: CityResult,
     grid: PuzzleGrid,
-    hints: Int,
+    wallet: HintWallet,
     savedBoard: SavedBoard?,
     onBoardChanged: (SavedBoard?) -> Unit,
     onHintUsed: () -> Unit,
+    onRewarded: () -> Unit,
     onSolved: (Int) -> Unit,
+    onContinue: () -> Unit,
     onExit: () -> Unit,
     onSettings: () -> Unit,
     u: DesignUnits,
     landscape: Boolean,
     keyboardStyle: KeyboardStyle,
+    restarting: Boolean,
+    onRestartClosed: () -> Unit,
+    showCoach: Boolean,
+    onCoachDone: () -> Unit,
     glass: @Composable Modifier.() -> Modifier,
 ) {
     var state by rememberSaveable(grid, stateSaver = boardSaver(grid)) { mutableStateOf(resume(grid, savedBoard)) }
@@ -209,6 +227,14 @@ private fun Board(
         )
     }
     var notice by remember { mutableStateOf<String?>(null) }
+    var hintWindow by rememberSaveable { mutableStateOf(false) }
+    var hintsEarned by rememberSaveable { mutableStateOf(false) }
+    val activity = LocalActivity.current
+    val ads = (LocalContext.current.applicationContext as VoyawordApp).container.ads
+    val rewardedAd by ads.rewarded.collectAsState()
+    var panelBounds by remember { mutableStateOf(Rect.Zero) }
+    var hintBounds by remember { mutableStateOf(Rect.Zero) }
+    var keyboardBounds by remember { mutableStateOf(Rect.Zero) }
     var showWin by rememberSaveable { mutableStateOf(false) }
     val resources = LocalResources.current
 
@@ -220,6 +246,7 @@ private fun Board(
     }
     LaunchedEffect(state.isCompleted) {
         if (state.isCompleted) {
+            onSolved(StarCalculator.starsFor(state.hintsUsed))
             delay(WIN_DELAY_MS)
             showWin = true
         }
@@ -241,6 +268,7 @@ private fun Board(
             glass = glass,
             modifier = mod,
             alignment = BoardAlignment,
+            panelModifier = Modifier.onGloballyPositioned { panelBounds = it.boundsInRoot() },
         )
     }
     val clueBar: @Composable (Modifier) -> Unit = { mod ->
@@ -248,7 +276,7 @@ private fun Board(
     }
     val actions: @Composable (Modifier) -> Unit = { mod ->
         GameActions(
-            hints = hints,
+            hints = wallet.hints,
             u = u,
             onCheck = {
                 play(GameAction.Check)
@@ -261,7 +289,10 @@ private fun Board(
             },
             onHint = {
                 when {
-                    hints <= 0 -> notice = resources.getString(R.string.game_no_hints)
+                    wallet.hints <= 0 -> {
+                        activity?.let(ads::start)
+                        hintWindow = true
+                    }
                     !GameEngine.canReveal(state) -> notice = resources.getString(R.string.game_word_already_right)
                     else -> {
                         play(GameAction.RevealLetter)
@@ -270,10 +301,14 @@ private fun Board(
                 }
             },
             modifier = mod,
+            hintModifier = Modifier.onGloballyPositioned { hintBounds = it.boundsInRoot() },
         )
     }
     val keyboard: @Composable () -> Unit = {
-        GameKeyboard(u, keyboardStyle, onLetter = { play(GameAction.InputLetter(it)) }, onDelete = { play(GameAction.Delete) })
+        GameKeyboard(
+            u, keyboardStyle, onLetter = { play(GameAction.InputLetter(it)) }, onDelete = { play(GameAction.Delete) },
+            modifier = Modifier.onGloballyPositioned { keyboardBounds = it.boundsInRoot() },
+        )
     }
 
     Box(Modifier.fillMaxSize()) {
@@ -299,10 +334,47 @@ private fun Board(
             }
         }
         Notice(notice, onShown = { notice = null }, modifier = Modifier.align(Alignment.TopCenter).padding(top = 110.dp))
+        if (showCoach && !panelBounds.isEmpty && !hintBounds.isEmpty && !keyboardBounds.isEmpty) {
+            val around = with(LocalDensity.current) { u(22).toPx() }
+            Coach(listOf(clueBounds(state, panelBounds), keyboardBounds, hintBounds).map { it.inflate(around) }, u, onCoachDone)
+        }
+        if (restarting) {
+            RestartWindow(
+                onKeep = onRestartClosed,
+                onRestart = {
+                    play(GameAction.Restart)
+                    onRestartClosed()
+                },
+            )
+        }
+        if (hintWindow) {
+            HintWindow(
+                offer = when {
+                    hintsEarned -> HintOffer.EARNED
+                    !wallet.canWatchAd(today()) -> HintOffer.DAY_LIMIT
+                    else -> when (rewardedAd) {
+                        RewardedState.READY -> HintOffer.READY
+                        RewardedState.LOADING -> HintOffer.LOADING
+                        RewardedState.OFFLINE -> HintOffer.OFFLINE
+                        RewardedState.NONE -> HintOffer.NO_AD
+                    }
+                },
+                onWatch = {
+                    activity?.let {
+                        ads.showRewarded(it) {
+                            onRewarded()
+                            hintsEarned = true
+                        }
+                    }
+                },
+                onClose = {
+                    hintWindow = false
+                    hintsEarned = false
+                },
+            )
+        }
         if (showWin) {
-            WinWindow(level, StarCalculator.starsFor(state.hintsUsed), state.hintsUsed, city) {
-                onSolved(StarCalculator.starsFor(state.hintsUsed))
-            }
+            WinWindow(level, StarCalculator.starsFor(state.hintsUsed), state.hintsUsed, city, onContinue)
         }
     }
 }
@@ -334,6 +406,26 @@ private fun TopBar(level: Int, u: DesignUnits, onBack: () -> Unit, onSettings: (
         }
     }
 }
+
+/** The part of the board [panel] with the selected clue and the start of its word, at most [COACH_ROWS] rows. */
+private fun clueBounds(state: BoardState, panel: Rect): Rect {
+    val word = state.selectedWord
+    val rows = word.cells.map { it.row } + word.cluePosition.row
+    val first = rows.min()
+    val last = rows.max().coerceAtMost(first + COACH_ROWS - 1)
+    val height = panel.height / state.grid.puzzle.rows
+    return Rect(panel.left, panel.top + first * height, panel.right, panel.top + (last + 1) * height)
+}
+
+private const val COACH_ROWS = 3
+
+/** The number of the current day in the phone's time zone, see [HintWallet]. */
+internal fun today(): Long {
+    val now = System.currentTimeMillis()
+    return (now + TimeZone.getDefault().getOffset(now)) / MS_PER_DAY
+}
+
+private const val MS_PER_DAY = 24 * 60 * 60 * 1000L
 
 /** Continues a saved board. A board that does not fit this grid was left on an older version of the level: start again. */
 private fun resume(grid: PuzzleGrid, saved: SavedBoard?): BoardState {

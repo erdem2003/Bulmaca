@@ -131,13 +131,13 @@ fun ChevronSide(size: Dp, pointsLeft: Boolean) {
 
 /** "Check" and the hint button with the hint balance. */
 @Composable
-fun GameActions(hints: Int, u: DesignUnits, onCheck: () -> Unit, onHint: () -> Unit, modifier: Modifier = Modifier) {
+fun GameActions(hints: Int, u: DesignUnits, onCheck: () -> Unit, onHint: () -> Unit, modifier: Modifier = Modifier, hintModifier: Modifier = Modifier) {
     Row(horizontalArrangement = Arrangement.spacedBy(u(36)), modifier = modifier.fillMaxWidth().height(u(128))) {
         CheckButton(u, onCheck, Modifier.weight(1f).fillMaxHeight())
         val description = stringResource(R.string.game_hint_description, hints)
         val shape = RoundedCornerShape(u(38))
         Box(
-            Modifier
+            hintModifier
                 .width(u(156))
                 .fillMaxHeight()
                 .clickable(remember { MutableInteractionSource() }, indication = null, role = Role.Button, onClick = onHint)

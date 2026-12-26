@@ -1,5 +1,7 @@
 package com.voyaword.app.domain.model
 
+import com.voyaword.app.domain.monetization.HintWallet
+
 /** A level left unfinished: the letters typed, the cells opened with hints and the hints spent. */
 data class SavedBoard(
     val levelId: Int,
@@ -13,11 +15,6 @@ data class SavedGame(
     val tours: Map<Tour, MapProgress> = Tour.entries.associateWith { MapProgress(levelCount = it.levelCount) },
     /** The tour the player looked at last. */
     val selected: Tour = Tour.A1,
-    val hints: Int = STARTING_HINTS,
+    val wallet: HintWallet = HintWallet(),
     val board: SavedBoard? = null,
-) {
-    companion object {
-        /** Hints a new player starts with (docs/MONETIZATION.md §4). */
-        const val STARTING_HINTS = 3
-    }
-}
+)

@@ -23,6 +23,7 @@ class DataStoreSettingsRepository(private val store: DataStore<Preferences>) : S
                 music = prefs[MUSIC] ?: default.music,
                 effects = prefs[EFFECTS] ?: default.effects,
                 glassKeyboard = prefs[GLASS_KEYBOARD] ?: default.glassKeyboard,
+                coachDone = prefs[COACH_DONE] ?: default.coachDone,
             )
         }
 
@@ -31,6 +32,7 @@ class DataStoreSettingsRepository(private val store: DataStore<Preferences>) : S
             it[MUSIC] = settings.music
             it[EFFECTS] = settings.effects
             it[GLASS_KEYBOARD] = settings.glassKeyboard
+            it[COACH_DONE] = settings.coachDone
         }
     }
 
@@ -38,5 +40,6 @@ class DataStoreSettingsRepository(private val store: DataStore<Preferences>) : S
         val MUSIC = booleanPreferencesKey("music")
         val EFFECTS = booleanPreferencesKey("effects")
         val GLASS_KEYBOARD = booleanPreferencesKey("glass_keyboard")
+        val COACH_DONE = booleanPreferencesKey("coach_done")
     }
 }

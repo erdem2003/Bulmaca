@@ -188,4 +188,10 @@ class GameEngineTest {
         assertTrue(done.isCompleted)
         assertEquals(done, done.play(Delete, InputLetter('A'), RevealLetter, Check))
     }
+
+    @Test
+    fun `starting over empties the board but keeps the used hints`() {
+        val played = start.copy(hintsUsed = 2, revealed = setOf(Position(1, 1))).type("SX")
+        assertEquals(start.copy(hintsUsed = 2), played.play(GameAction.Restart))
+    }
 }

@@ -10,11 +10,17 @@ import android.graphics.ColorMatrixColorFilter
 import android.graphics.Matrix
 import android.graphics.Paint
 import android.graphics.Shader
+import android.graphics.drawable.Drawable
 import android.os.Build
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.vector.PathParser
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.Dp
 import com.voyaword.app.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
@@ -34,10 +40,23 @@ class FlightArt(
     val target: Path,
     /** Round city pictures of the tour; cities not reached yet are gray. */
     val cities: List<ImageBitmap>,
+    /** Kept so the picture on the arrival card is already decoded when the card is first drawn. */
+    val arrival: Drawable?,
 )
 
 private const val PIN_PICTURE = 160
 private const val SAMPLES = 40
+
+/** The art of the flight between two cities on a screen of this size; null until it is loaded. */
+@Composable
+fun rememberFlightArt(from: City, to: City, width: Dp, height: Dp): FlightArt? {
+    val context = LocalContext.current
+    val art by produceState<FlightArt?>(null, from, to, width, height) {
+        val u = DesignUnits.fit(width, height)
+        value = loadFlightArt(context, from, to, FlightTimeline(from.point, to.point), width / u(1), height / u(1))
+    }
+    return art
+}
 
 /** Decodes only the map tiles the camera passes over, away from the main thread. */
 internal suspend fun loadFlightArt(context: Context, from: City, to: City, timeline: FlightTimeline, widthUnits: Float, heightUnits: Float): FlightArt =
@@ -54,6 +73,7 @@ internal suspend fun loadFlightArt(context: Context, from: City, to: City, timel
                 stamped = to.tour.cities.filter { it <= from }.map(::outline),
                 target = outline(to),
                 cities = cities.awaitAll(),
+                arrival = context.getDrawable(to.picture),
             )
         }
     }
@@ -71,7 +91,7 @@ internal fun visibleTiles(timeline: FlightTimeline, widthUnits: Float, heightUni
     }
 }
 
-private fun decode(context: Context, id: Int, hardware: Boolean = false, sample: Int = 1): Bitmap {
+internal fun decode(context: Context, id: Int, hardware: Boolean = false, sample: Int = 1): Bitmap {
     val options = BitmapFactory.Options().apply {
         inScaled = false
         inSampleSize = sample
@@ -80,7 +100,7 @@ private fun decode(context: Context, id: Int, hardware: Boolean = false, sample:
     return requireNotNull(BitmapFactory.decodeResource(context.resources, id, options)) { "Picture could not be read" }
 }
 
-private fun roundPicture(context: Context, city: City, gray: Boolean): ImageBitmap {
+internal fun roundPicture(context: Context, city: City, gray: Boolean): ImageBitmap {
     val source = decode(context, city.picture, sample = 2)
     val result = Bitmap.createBitmap(PIN_PICTURE, PIN_PICTURE, Bitmap.Config.ARGB_8888)
     val scale = PIN_PICTURE.toFloat() / source.height

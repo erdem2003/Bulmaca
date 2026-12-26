@@ -43,7 +43,13 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
 import com.voyaword.app.R
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.navigationBars
+import com.voyaword.app.presentation.common.AdBanner
+import com.voyaword.app.presentation.common.rememberBanner
 import com.voyaword.app.domain.model.GameSettings
 import com.voyaword.app.domain.model.LevelState
 import com.voyaword.app.domain.model.MapProgress
@@ -59,6 +65,10 @@ import kotlinx.coroutines.withContext
 private const val CARD_WIDTH = 944
 private const val CARD_HEIGHT = 1540
 private const val CARD_GAP = 24
+
+/** With a banner the card gives up [BANNER_LIFT], so the screen needs only [HEIGHT_OVER_BANNER] above it. */
+private const val BANNER_LIFT = 120
+private const val HEIGHT_OVER_BANNER = 2280
 private const val CARD_START = 44
 
 /** Cities on each side of the card in the middle whose pictures stay decoded. */
@@ -66,7 +76,7 @@ private const val READY_NEIGHBORS = 3
 
 /**
  * Home screen: one card per city, swiped sideways, with the button that continues the game
- * (approved "Şehir kartı" design). The gear opens the settings window. [onSoon] is called for buttons whose screens do not exist yet.
+ * (approved "Şehir kartı" design). The gear opens the settings window. The globe calls [onMap].
  */
 @Composable
 fun CityScreen(
@@ -75,7 +85,7 @@ fun CityScreen(
     pager: PagerState,
     onPlay: (level: Int) -> Unit,
     onMessage: (String) -> Unit,
-    onSoon: () -> Unit,
+    onMap: () -> Unit,
     onTour: (Tour) -> Unit,
     settings: GameSettings,
     onSettings: (GameSettings) -> Unit,
@@ -89,10 +99,15 @@ fun CityScreen(
     val scope = rememberCoroutineScope()
     val resources = LocalResources.current
     BoxWithConstraints(modifier.fillMaxSize().background(CityColors.Blue)) {
-        val u = remember(maxWidth, maxHeight) { DesignUnits.fit(maxWidth, maxHeight) }
+        val banner = rememberBanner()
+        val sheetUnits = remember(maxWidth, maxHeight) { DesignUnits.fit(maxWidth, maxHeight) }
+        val withBanner = banner.height > 0.dp
+        val free = maxHeight - banner.height - if (withBanner) WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding() else 0.dp
+        // Above a banner the design is squeezed as far as it goes before it is made smaller.
+        val u = if (withBanner) DesignUnits.fit(maxWidth, free * (DesignUnits.HEIGHT / HEIGHT_OVER_BANNER)) else sheetUnits
         val left = (maxWidth - u(DesignUnits.WIDTH)) / 2
-        val top = (maxHeight - u(DesignUnits.HEIGHT)) / 2
-        val lift = navigationLift(maxHeight - top - u(2347), u)
+        val top = if (withBanner) 0.dp else (maxHeight - u(DesignUnits.HEIGHT)) / 2
+        val lift = if (withBanner) (u(HEIGHT_OVER_BANNER + BANNER_LIFT) - free).coerceIn(0.dp, u(BANNER_LIFT)) else navigationLift(maxHeight - top - u(2347), u)
         val open = progress.openWorld
         val viewed = pager.currentPage
 
@@ -121,7 +136,7 @@ fun CityScreen(
                             else -> onMessage(resources.getString(R.string.map_level_locked, MapProgress.numberInWorld(progress.currentLevel)))
                         }
                     },
-                    onMapClick = onSoon,
+                    onMapClick = onMap,
                     modifier = Modifier.size(u(CARD_WIDTH), u(CARD_HEIGHT) - lift),
                 )
                 if (page != viewed) {
@@ -168,18 +183,20 @@ fun CityScreen(
                 { scope.launch { pager.animateScrollToPage(open) } }, button, secondary = true,
             )
         }
+        // The windows cover the whole screen; an ad must not lie under them.
+        if (!choosing && !inSettings) AdBanner(banner, Modifier.align(Alignment.BottomCenter))
         TourSheet(
             visible = choosing,
             selected = tour,
             progress = tours,
-            u = u,
+            u = sheetUnits,
             onSelect = {
                 choosing = false
                 onTour(it)
             },
             onClose = { choosing = false },
         )
-        SettingsSheet(inSettings, settings, onSettings, u, onClose = { inSettings = false })
+        SettingsSheet(inSettings, settings, onSettings, sheetUnits, onClose = { inSettings = false })
     }
 }
 

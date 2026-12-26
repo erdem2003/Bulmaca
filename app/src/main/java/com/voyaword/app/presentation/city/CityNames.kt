@@ -20,3 +20,10 @@ internal fun Resources.flightTitle(city: City): String {
     val turkish = ConfigurationCompat.getLocales(configuration)[0]?.language == "tr"
     return getString(R.string.flight_title, if (turkish) turkishDative(name) else name)
 }
+
+/** "A card from Istanbul!" in the language of the app. */
+internal fun Resources.postcardTitle(city: City): String {
+    val name = getString(city.title)
+    val turkish = ConfigurationCompat.getLocales(configuration)[0]?.language == "tr"
+    return getString(R.string.postcard_title, if (turkish) turkishAblative(name) else name)
+}

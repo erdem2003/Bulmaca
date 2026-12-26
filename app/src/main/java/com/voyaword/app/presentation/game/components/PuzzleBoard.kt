@@ -76,6 +76,7 @@ object BoardMetrics {
  * on the edge between the clue and the first letter.
  *
  * @param glass draws the panel behind the cells.
+ * @param panelModifier is applied to the panel itself, not to the space around it.
  */
 @Composable
 fun PuzzleBoard(
@@ -86,6 +87,7 @@ fun PuzzleBoard(
     glass: @Composable Modifier.() -> Modifier,
     modifier: Modifier = Modifier,
     alignment: Alignment = Alignment.Center,
+    panelModifier: Modifier = Modifier,
 ) {
     val puzzle = state.grid.puzzle
     val solved = remember(state.grid, state.entries) {
@@ -98,7 +100,7 @@ fun PuzzleBoard(
         val byWidth = (maxWidth - padding * 2) / puzzle.columns
         val byHeight = (maxHeight - padding * 2) / puzzle.rows
         val step = min(u(BoardMetrics.MAX_STEP), min(byWidth, byHeight))
-        Box(Modifier.glass().padding(padding)) {
+        Box(panelModifier.glass().padding(padding)) {
             Column {
                 state.grid.cells.forEach { row ->
                     Row {

@@ -15,7 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.LifecycleStartEffect
 import com.voyaword.app.R
-import com.voyaword.app.WordAlaApp
+import com.voyaword.app.VoyawordApp
 import com.voyaword.app.domain.model.GameSettings
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.delay
@@ -33,7 +33,7 @@ fun rememberSplashSound(finished: Boolean): SplashSound? {
     val current = sound ?: return null
     DisposableEffect(current) { onDispose { current.release() } }
     LaunchedEffect(current) {
-        current.load((context.applicationContext as WordAlaApp).container.settings.settings.first())
+        current.load((context.applicationContext as VoyawordApp).container.settings.settings.first())
     }
     LifecycleStartEffect(current) { onStopOrDispose { current.pause() } }
     LaunchedEffect(finished) {

@@ -36,6 +36,7 @@ object GameEngine {
     fun reduce(state: BoardState, action: GameAction, mode: CheckMode = CheckMode.ON_COMPLETE): BoardState {
         if (state.isCompleted) return state
         return when (action) {
+            GameAction.Restart -> start(state.grid, hintsUsed = state.hintsUsed)
             is GameAction.SelectClue -> selectClue(state, action.position, action.index)
             is GameAction.SelectCell -> selectCell(state, action.position)
             is GameAction.InputLetter -> inputLetter(state, action.letter.uppercaseChar(), mode)

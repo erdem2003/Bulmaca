@@ -23,7 +23,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
-import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -38,6 +37,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
@@ -53,7 +53,6 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.painterResource
@@ -73,11 +72,15 @@ import androidx.lifecycle.repeatOnLifecycle
 import com.voyaword.app.R
 import com.voyaword.app.domain.model.MapProgress
 
-private val SeaTop = Color(0xFF3AA6F8)
-private val SeaBottom = Color(0xFF1B7FE8)
+/** Colors of the world map, shared by the flight, the map and the passport. */
+internal object FlightColors {
+    val SeaTop = Color(0xFF3AA6F8)
+    val SeaBottom = Color(0xFF1B7FE8)
+    val StampedCountry = Color(0xFFFFCB1C)
+    val TargetCountry = Color(0xFFFF8A3D)
+}
+
 private val HeaderBlue = Color(0xFF0746C8)
-private val StampedCountry = Color(0xFFFFCB1C)
-private val TargetCountry = Color(0xFFFF8A3D)
 private val Subtitle = Color(0xFFFFE37A)
 private val PlaneRed = Color(0xFFE4432F)
 
@@ -85,11 +88,10 @@ private val PlaneRed = Color(0xFFE4432F)
  * The flight to a new city: the finished city is stamped, the plane flies over the map and the
  * new city's card comes up. The flight always plays to its end: taps and the back button do
  * nothing before that, and it goes on where it was after the app was in the background.
- * [onOpen] leaves the scene.
+ * It waits for [art], see [rememberFlightArt]. [onOpen] leaves the scene.
  */
 @Composable
-fun FlightScene(from: City, to: City, onOpen: () -> Unit, modifier: Modifier = Modifier) {
-    val context = LocalContext.current
+fun FlightScene(from: City, to: City, art: FlightArt?, onOpen: () -> Unit, modifier: Modifier = Modifier) {
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     val timeline = remember(from, to) { FlightTimeline(from.point, to.point) }
     var time by rememberSaveable(from, to) { mutableFloatStateOf(0f) }
@@ -98,17 +100,12 @@ fun FlightScene(from: City, to: City, onOpen: () -> Unit, modifier: Modifier = M
     BoxWithConstraints(
         modifier
             .fillMaxSize()
-            .background(Brush.verticalGradient(listOf(SeaTop, SeaBottom))),
+            .background(Brush.verticalGradient(listOf(FlightColors.SeaTop, FlightColors.SeaBottom))),
     ) {
         val u = remember(maxWidth, maxHeight) { DesignUnits.fit(maxWidth, maxHeight) }
         val left = (maxWidth - u(DesignUnits.WIDTH)) / 2
         val top = (maxHeight - u(DesignUnits.HEIGHT)) / 2
         val lift = navigationLift(maxHeight - top - u(2277), u)
-        val widthUnits = maxWidth / u(1)
-        val heightUnits = maxHeight / u(1)
-        val art by produceState<FlightArt?>(null, from, to, widthUnits, heightUnits) {
-            value = loadFlightArt(context, from, to, timeline, widthUnits, heightUnits)
-        }
         val ready = art != null
         LaunchedEffect(ready, timeline) {
             if (!ready) return@LaunchedEffect
@@ -221,8 +218,8 @@ private fun MapLayer(art: FlightArt, from: City, to: City, timeline: FlightTimel
             // The sea goes on beyond the upper and lower edge of the map in the same color.
             val sea = Size(size.width / zoom, size.height / zoom)
             val seaLeft = -origin.x / zoom
-            drawRect(SeaTop, Offset(seaLeft, 1f - sea.height), sea)
-            drawRect(SeaBottom, Offset(seaLeft, WorldMap.HEIGHT - 1f), sea)
+            drawRect(FlightColors.SeaTop, Offset(seaLeft, 1f - sea.height), sea)
+            drawRect(FlightColors.SeaBottom, Offset(seaLeft, WorldMap.HEIGHT - 1f), sea)
             drawIntoCanvas { canvas ->
                 art.tiles.forEach {
                     canvas.nativeCanvas.drawBitmap(it.bitmap, it.column * WorldMap.TILE_WIDTH, it.row * WorldMap.TILE_HEIGHT, tilePaint)
@@ -230,12 +227,12 @@ private fun MapLayer(art: FlightArt, from: City, to: City, timeline: FlightTimel
             }
             val border = Stroke(3.4f, join = StrokeJoin.Round)
             art.stamped.forEach {
-                drawPath(it, StampedCountry)
+                drawPath(it, FlightColors.StampedCountry)
                 drawPath(it, Color.White, style = border)
             }
             if (f.arrival > 0f) {
                 translate(left = shift) {
-                    drawPath(art.target, TargetCountry, alpha = f.arrival)
+                    drawPath(art.target, FlightColors.TargetCountry, alpha = f.arrival)
                     drawPath(art.target, Color.White, alpha = f.arrival, style = border)
                 }
             }
@@ -260,13 +257,20 @@ private fun MapLayer(art: FlightArt, from: City, to: City, timeline: FlightTimel
         to.tour.cities.sortedBy { it == to }.forEach { city ->
             val point = if (city == to) timeline.to else city.point
             val scale = (if (city == to) f.pinScale else FlightTimeline.SMALL_PIN) * unit
-            pin(screen(point), scale, unit, city, from, to, art, labels.firstOrNull { it.city == city }, shapes)
+            pin(
+                screen(point), scale, unit,
+                color = if (city <= from) CityColors.Stamp else if (city == to) CityColors.Gold else Color.White,
+                reached = city <= to,
+                picture = art.cities[city.stop],
+                label = labels.firstOrNull { it.city == city }?.text,
+                shapes = shapes,
+            )
         }
         plane(screen(f.plane), f, unit, shapes)
     }
 }
 
-private class FlightShapes {
+internal class FlightShapes {
     private fun path(data: String) = PathParser().parsePathString(data).toPath()
 
     val pin = path("M50 126C44 108 4 86 4 50A46 46 0 0 1 96 50C96 86 56 108 50 126Z")
@@ -275,32 +279,33 @@ private class FlightShapes {
 }
 
 /** A map pin whose tip is at [tip]; drawn in the 100 x 128 box of the pin shape. */
-private fun DrawScope.pin(
-    tip: Offset, scale: Float, unit: Float, city: City, from: City, to: City, art: FlightArt, label: PinLabel?, shapes: FlightShapes,
+internal fun DrawScope.pin(
+    tip: Offset, scale: Float, unit: Float, color: Color, reached: Boolean, picture: ImageBitmap, label: TextLayoutResult?, shapes: FlightShapes,
+    labelBeside: Boolean = false,
 ) {
     if (tip.x < -200 * unit || tip.x > size.width + 200 * unit) return
     withTransform({
         translate(tip.x - 65 * scale, tip.y - 166 * scale)
         scale(1.3f * scale, 1.3f * scale, Offset.Zero)
     }) {
-        val color = if (city <= from) CityColors.Stamp else if (city == to) CityColors.Gold else Color.White
         drawPath(shapes.pin, color)
-        if (city <= to) drawPath(shapes.pin, Color.White, style = Stroke(5f))
-        drawCircle(if (city <= to) Color.White else Color(0xFFE3EDFB), 42f, Offset(50f, 50f))
+        if (reached) drawPath(shapes.pin, Color.White, style = Stroke(5f))
+        drawCircle(if (reached) Color.White else Color(0xFFE3EDFB), 42f, Offset(50f, 50f))
         translate(10f, 10f) {
-            scale(80f / art.cities[city.stop].width, Offset.Zero) { drawImage(art.cities[city.stop]) }
+            scale(80f / picture.width, Offset.Zero) { drawImage(picture) }
         }
     }
     if (label != null) {
         val s = scale / unit
-        val text = label.text.size
-        translate(tip.x, tip.y + 8 * scale) {
+        val text = label.size
+        val pad = 18 * unit
+        val side = if (labelBeside) (text.width / 2f + pad) * s + 72 * scale else 0f
+        translate(tip.x + side, tip.y + (if (labelBeside) -130 else 8) * scale) {
             scale(s, Offset.Zero) {
-                val pad = 18 * unit
                 drawRoundRect(
                     Color.White, Offset(-text.width / 2f - pad, 0f), Size(text.width + 2 * pad, text.height + 6 * unit), CornerRadius(18 * unit),
                 )
-                drawText(label.text, topLeft = Offset(-text.width / 2f, 3 * unit))
+                drawText(label, topLeft = Offset(-text.width / 2f, 3 * unit))
             }
         }
     }

@@ -4,6 +4,6 @@ import android.app.Application
 import com.voyaword.app.core.di.AppContainer
 
 /** Holds the [AppContainer] for the whole process. */
-class WordAlaApp : Application() {
+class VoyawordApp : Application() {
     val container: AppContainer by lazy { AppContainer(this) }
 }

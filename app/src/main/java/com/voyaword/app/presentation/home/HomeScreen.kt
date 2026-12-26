@@ -8,6 +8,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
@@ -22,6 +23,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -38,21 +40,30 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.voyaword.app.R
-import com.voyaword.app.WordAlaApp
+import com.voyaword.app.VoyawordApp
 import com.voyaword.app.domain.model.GameSettings
 import com.voyaword.app.domain.model.MapProgress
 import com.voyaword.app.domain.model.SavedGame
+import com.voyaword.app.domain.model.Tour
 import com.voyaword.app.domain.repository.ProgressRepository
 import com.voyaword.app.domain.repository.SettingsRepository
+import com.voyaword.app.presentation.city.City
 import com.voyaword.app.presentation.city.CityColors
 import com.voyaword.app.presentation.city.CityScreen
 import com.voyaword.app.presentation.city.FlightScene
+import com.voyaword.app.presentation.city.PassportScreen
+import com.voyaword.app.presentation.city.PostcardScreen
+import com.voyaword.app.presentation.city.TourFinishedScreen
+import com.voyaword.app.presentation.city.WorldMapScreen
 import com.voyaword.app.presentation.city.cities
+import com.voyaword.app.presentation.city.rememberFlightArt
 import com.voyaword.app.presentation.game.CityResult
 import com.voyaword.app.presentation.game.GameScreen
+import com.voyaword.app.presentation.game.today
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 private val MessageBackground = Color(0xF20A2F9E)
@@ -68,7 +79,7 @@ private const val MESSAGE_MS = 1_800L
  */
 @Composable
 fun HomeScreen(modifier: Modifier = Modifier, onReady: () -> Unit = {}) {
-    val container = (LocalContext.current.applicationContext as WordAlaApp).container
+    val container = (LocalContext.current.applicationContext as VoyawordApp).container
     val game by produceState<SavedGame?>(null) { value = container.progress.game.first() }
     val settings by produceState<GameSettings?>(null) { value = container.settings.settings.first() }
     val savedGame = game
@@ -87,11 +98,14 @@ fun HomeScreen(modifier: Modifier = Modifier, onReady: () -> Unit = {}) {
  * are kept, home finds them already decoded and appears without a pause.
  */
 suspend fun preloadHomePictures(context: Context): List<Drawable> = withContext(Dispatchers.IO) {
-    val game = (context.applicationContext as WordAlaApp).container.progress.game.first()
+    val game = (context.applicationContext as VoyawordApp).container.progress.game.first()
     val open = game.tours.getValue(game.selected).openWorld
     val cities = game.selected.cities.filter { it.stop in open - 1..open + 1 }.map { it.picture }
     (cities + R.drawable.city_background).mapNotNull { context.getDrawable(it) }
 }
+
+/** What home shows when no level is played and no plane flies. */
+private enum class Place { CARDS, MAP, PASSPORT, TOUR_FINISHED }
 
 @Composable
 private fun HomeContent(
@@ -110,11 +124,21 @@ private fun HomeContent(
     var playing by rememberSaveable { mutableIntStateOf(0) }
     // Stop of the city the plane is flying to; 0 when there is no flight.
     var flyingTo by rememberSaveable { mutableIntStateOf(0) }
-    var hints by remember { mutableIntStateOf(saved.hints) }
+    // The finished city whose postcard is open.
+    var postcard by rememberSaveable { mutableStateOf<City?>(null) }
+    var place by rememberSaveable { mutableStateOf(Place.CARDS) }
+    // The level being played is solved and its win window is open.
+    var solved by rememberSaveable { mutableStateOf(false) }
+    // Read when the level opens: solving it changes the progress this is worked out from.
+    val result = rememberSaveable(playing, saver = CityResult.Saver) {
+        if (playing > 0) CityResult.of(progress, playing - tour.levelId(0)) else CityResult(0, finished = false, flight = false)
+    }
+    var wallet by remember { mutableStateOf(saved.wallet) }
+    val scope = rememberCoroutineScope()
     var board by remember { mutableStateOf(saved.board) }
     LaunchedEffect(tour, progress) { repository.saveProgress(tour, progress) }
     LaunchedEffect(tour) { repository.saveSelected(tour) }
-    LaunchedEffect(hints) { repository.saveHints(hints) }
+    LaunchedEffect(wallet) { repository.saveWallet(wallet) }
     LaunchedEffect(board) { repository.saveBoard(board) }
     var message by remember { mutableStateOf<String?>(null) }
     val resources = LocalResources.current
@@ -128,49 +152,90 @@ private fun HomeContent(
         }
     }
 
-    if (playing > 0) {
-        GameScreen(
-            level = playing,
-            city = CityResult.of(progress, playing - tour.levelId(0)),
-            settings = settings,
-            onSettings = { settings = it },
-            hints = hints,
-            savedBoard = board?.takeIf { it.levelId == playing },
-            onBoardChanged = { board = it },
-            onHintUsed = { hints = (hints - 1).coerceAtLeast(0) },
-            onSolved = { stars ->
-                val after = progress.record(playing - tour.levelId(0), stars)
-                if (after.openWorld > progress.openWorld) flyingTo = after.openWorld
-                if (after.isFinished && !progress.isFinished) {
-                    val wholeTour = after.levelCount == MapProgress.LEVEL_COUNT
-                    message = resources.getString(if (wholeTour) R.string.city_tour_finished else R.string.city_more_soon)
-                }
-                tours = tours + (tour to after)
-                board = null
-                playing = 0
-            },
-            onExit = { playing = 0 },
-            modifier = modifier,
-        )
-        return
+    fun leaveLevel() {
+        if (solved && result.finished) postcard = tour.cities[MapProgress.worldOf(playing - tour.levelId(0))]
+        if (solved && result.flight) flyingTo = MapProgress.worldOf(playing - tour.levelId(0)) + 1
+        if (solved && result.finished && !result.flight) {
+            val wholeTour = progress.levelCount == MapProgress.LEVEL_COUNT
+            if (wholeTour) place = Place.TOUR_FINISHED else message = resources.getString(R.string.city_more_soon)
+        }
+        solved = false
+        playing = 0
     }
-    if (flyingTo > 0) {
-        FlightScene(tour.cities[flyingTo - 1], tour.cities[flyingTo], onOpen = { flyingTo = 0 }, modifier = modifier)
-        return
-    }
-    Box(modifier.fillMaxSize()) {
-        CityScreen(
-            tour = tour,
-            tours = tours,
-            pager = pager,
-            onPlay = { playing = tour.levelId(it) },
-            onTour = { tour = it },
-            settings = settings,
-            onSettings = { settings = it },
-            onMessage = { message = it },
-            onSoon = { message = resources.getString(R.string.map_coming_soon) },
-        )
-        Message(message, Modifier.align(Alignment.BottomCenter))
+
+    BoxWithConstraints(modifier.fillMaxSize()) {
+        // The next city, from the moment the last level of this one is solved: the pictures of the
+        // flight load behind the win window, so the map is there when the flight starts.
+        val nextStop = when {
+            flyingTo > 0 -> flyingTo
+            playing > 0 && solved && result.flight -> MapProgress.worldOf(playing - tour.levelId(0)) + 1
+            else -> 0
+        }
+        val flightArt = if (nextStop > 0) rememberFlightArt(tour.cities[nextStop - 1], tour.cities[nextStop], maxWidth, maxHeight) else null
+        val shownCard = postcard
+        when {
+            playing > 0 -> GameScreen(
+                level = playing,
+                city = result,
+                settings = settings,
+                onSettings = { settings = it },
+                wallet = wallet,
+                savedBoard = board?.takeIf { it.levelId == playing },
+                onBoardChanged = { board = it },
+                onHintUsed = { wallet = wallet.spend() },
+                onRewarded = {
+                    wallet = wallet.rewarded(today())
+                    // The ad still covers the screen, so effects wait; an earned hint must not.
+                    val earned = wallet
+                    scope.launch { repository.saveWallet(earned) }
+                },
+                onSolved = { stars ->
+                    tours = tours + (tour to progress.record(playing - tour.levelId(0), stars))
+                    board = null
+                    solved = true
+                },
+                onContinue = ::leaveLevel,
+                onExit = ::leaveLevel,
+                showCoach = !settings.coachDone && tours.values.all { it.stars.isEmpty() },
+            )
+            shownCard != null -> PostcardScreen(shownCard, onContinue = { postcard = null })
+            flyingTo > 0 -> FlightScene(tour.cities[flyingTo - 1], tour.cities[flyingTo], flightArt, onOpen = { flyingTo = 0 })
+            place == Place.MAP -> WorldMapScreen(
+                tour, tours,
+                onTour = { tour = it },
+                onPlay = {
+                    place = Place.CARDS
+                    playing = tour.levelId(it)
+                },
+                onPassport = { place = Place.PASSPORT },
+                onBack = { place = Place.CARDS },
+            )
+            place == Place.PASSPORT -> PassportScreen(tour, tours, onPostcard = { postcard = it }, onBack = { place = Place.MAP })
+            place == Place.TOUR_FINISHED -> TourFinishedScreen(
+                tour, progress,
+                onNext = Tour.entries.getOrNull(tour.ordinal + 1)?.let { next ->
+                    {
+                        tour = next
+                        place = Place.CARDS
+                    }
+                },
+                onStay = { place = Place.CARDS },
+            )
+            else -> {
+                CityScreen(
+                    tour = tour,
+                    tours = tours,
+                    pager = pager,
+                    onPlay = { playing = tour.levelId(it) },
+                    onTour = { tour = it },
+                    settings = settings,
+                    onSettings = { settings = it },
+                    onMessage = { message = it },
+                    onMap = { place = Place.MAP },
+                )
+                Message(message, Modifier.align(Alignment.BottomCenter))
+            }
+        }
     }
 }
 

@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "WordAla"
+rootProject.name = "Voyaword"
 include(":app")

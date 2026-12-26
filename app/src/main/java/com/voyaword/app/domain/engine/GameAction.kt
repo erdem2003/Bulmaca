@@ -18,4 +18,7 @@ sealed interface GameAction {
 
     /** Marks the filled cells that are wrong. */
     data object Check : GameAction
+
+    /** Empties the board. Hints that were used still count for the stars. */
+    data object Restart : GameAction
 }

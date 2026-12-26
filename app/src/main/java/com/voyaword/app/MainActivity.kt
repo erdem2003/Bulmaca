@@ -51,6 +51,8 @@ class MainActivity : ComponentActivity() {
             var pictures by remember { mutableStateOf<List<Drawable>?>(null) }
             val context = LocalContext.current
             LaunchedEffect(Unit) { if (!splashDone) pictures = preloadHomePictures(context) }
+            // After the opening scene, which must not stutter.
+            LaunchedEffect(splashDone) { if (splashDone) (application as VoyawordApp).container.ads.start(this@MainActivity) }
             val sound = rememberSplashSound(finished = splashDone)
             Box {
                 // Home is prepared before the scene starts, but stays undrawn and unread by
