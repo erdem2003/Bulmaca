@@ -17,3 +17,6 @@
 
 # Dokümanlar depoya alınmaz
 *.md
+
+# Play Store imza bilgileri
+keystore.properties

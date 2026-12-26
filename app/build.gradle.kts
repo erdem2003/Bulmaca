@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -10,6 +12,12 @@ val TEST_REWARDED = "ca-app-pub-3940256099942544/5224354917"
 val TEST_BANNER = "ca-app-pub-3940256099942544/9214589741"
 val TEST_INTERSTITIAL = "ca-app-pub-3940256099942544/1033173712"
 
+// The upload key of Google Play. Both the key and this file stay out of git; without them the build
+// is unsigned, as before.
+val uploadKey = Properties().apply {
+    rootProject.file("keystore.properties").takeIf { it.exists() }?.inputStream()?.use { load(it) }
+}
+
 android {
     namespace = "com.voyaword.app"
     compileSdk = 37
@@ -19,7 +27,7 @@ android {
         minSdk = 24
         targetSdk = 36
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "1.0.0"
 
         // Google's public test ads, so no build can show or click a real ad by accident. The real
         // ids are in gradle.properties (voyaword.admob.*). Only a release built for the store with
@@ -30,8 +38,20 @@ android {
         buildConfigField("String", "INTERSTITIAL_AD_UNIT", "\"$TEST_INTERSTITIAL\"")
     }
 
+    if (!uploadKey.isEmpty) {
+        signingConfigs {
+            create("upload") {
+                storeFile = file(uploadKey.getProperty("storeFile"))
+                storePassword = uploadKey.getProperty("storePassword")
+                keyAlias = uploadKey.getProperty("keyAlias")
+                keyPassword = uploadKey.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("upload")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(

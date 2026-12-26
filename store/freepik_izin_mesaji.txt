@@ -1,0 +1,23 @@
+Subject: License question: free vectors in a free, ad-supported mobile game
+
+Hello,
+
+I am the developer of Voyaword, a free crossword game for Android. The game is free to download, has no purchases, and earns money only from ads. I would like to confirm that my use of your content is allowed before I release it publicly.
+
+How the pictures are used:
+- 60 illustrations of cities and landmarks from the free vector section. The full list with links is attached.
+- Each picture appears on a city card, as the background of the puzzle screen, and in some store screenshots.
+- The pictures are not sold, and players cannot download them separately.
+- So far I have used the preview images, enlarged and sharpened with an AI upscaling tool. If needed, I will replace them with files downloaded from your site.
+
+My questions:
+1. May I use these pictures in a free, ad-supported game, even though they are clearly visible on the city cards? Do your terms on the "main element" of apps and video games apply to this case?
+2. Some pictures show landmarks and public buildings, such as Big Ben and the Eiffel Tower. Are any of the listed pictures limited to editorial use?
+3. Is enlarging and sharpening the pictures with an AI tool allowed, or should I use only the original files?
+4. The game shows "Designed by Freepik" on its About page. Is this enough, or must I also name each author and add the credit to the Google Play page?
+5. Would a Premium subscription change any of these answers? Would I need to download the files again while subscribed?
+
+Please reply in writing so I can keep your answer with my license records.
+
+Thank you,
+[Your name]

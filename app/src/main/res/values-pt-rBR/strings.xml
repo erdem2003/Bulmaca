@@ -130,6 +130,7 @@
     <string name="about_pictures">Imagens das cidades</string>
     <string name="about_words">Lista de palavras</string>
     <string name="about_map">Mapa-múndi</string>
+    <string name="about_privacy">Política de privacidade</string>
     <string name="game_city_finished">Cidade concluída!</string>
     <string name="game_city_stamp">Você ganhou o carimbo desta cidade</string>
     <string name="game_fly">Voar</string>

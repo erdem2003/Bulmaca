@@ -130,6 +130,7 @@
     <string name="about_pictures">Städtebilder</string>
     <string name="about_words">Wortliste</string>
     <string name="about_map">Weltkarte</string>
+    <string name="about_privacy">Datenschutzerklärung</string>
     <string name="game_city_finished">Stadt geschafft!</string>
     <string name="game_city_stamp">Du hast den Stempel dieser Stadt</string>
     <string name="game_fly">Weiterfliegen</string>

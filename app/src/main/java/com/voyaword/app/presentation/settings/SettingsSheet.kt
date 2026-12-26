@@ -48,6 +48,7 @@ import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -84,6 +85,9 @@ private val GlassPreview = Brush.verticalGradient(listOf(Color(0xFF2F7BEA), Colo
 
 /** Width of everything inside the window, in design units. */
 private const val CONTENT = 968
+
+/** Public page with the privacy policy; Google Play asks for a link to it inside the app too. */
+private const val PRIVACY_POLICY = "https://erdem2003.github.io/voyaword-privacy/"
 
 private enum class Page { MAIN, LANGUAGE, ABOUT }
 
@@ -207,6 +211,7 @@ private fun LanguagePage(u: DesignUnits) {
 @Composable
 private fun AboutPage(u: DesignUnits) {
     val context = LocalContext.current
+    val links = LocalUriHandler.current
     val version = remember(context) { context.packageManager.getPackageInfo(context.packageName, 0).versionName.orEmpty() }
     Row(
         verticalAlignment = Alignment.CenterVertically,
@@ -226,6 +231,15 @@ private fun AboutPage(u: DesignUnits) {
                 CityText(stringResource(use), u(52), CityColors.Ink)
                 CityText(source, u(36), Muted, weight = FontWeight.Medium)
             }
+        }
+        Line(u)
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            // A phone without a browser throws here; the row then does nothing.
+            modifier = Modifier.fillMaxWidth().height(u(150)).clickable(role = Role.Button) { runCatching { links.openUri(PRIVACY_POLICY) } },
+        ) {
+            CityText(stringResource(R.string.about_privacy), u(52), CityColors.Ink, Modifier.weight(1f))
+            ChevronSide(u(48), pointsLeft = false)
         }
     }
 }

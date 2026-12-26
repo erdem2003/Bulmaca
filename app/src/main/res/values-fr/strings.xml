@@ -130,6 +130,7 @@
     <string name="about_pictures">Images des villes</string>
     <string name="about_words">Liste de mots</string>
     <string name="about_map">Carte du monde</string>
+    <string name="about_privacy">Politique de confidentialité</string>
     <string name="game_city_finished">Ville terminée !</string>
     <string name="game_city_stamp">Vous avez le tampon de cette ville</string>
     <string name="game_fly">S\'envoler</string>
